@@ -14,6 +14,7 @@ from document_loader import DocumentLoader
 from vector_store import VectorStore
 from llm_chain import RAGChain
 from util import print_banner, print_source_evidence
+from error_utils import user_friendly_error
 
 
 def get_file_path() -> str:
@@ -83,10 +84,15 @@ def run_conversation(rag_chain: RAGChain, file_name: str) -> None:
         print("\n  Assistant › Thinking...\n")
 
         # RAG query
-        result = rag_chain.query(
-            user_query,
-            conversation_history
-        )
+        try:
+            result = rag_chain.query(
+                user_query,
+                conversation_history
+            )
+        except Exception as exc:  # noqa: BLE001
+            print(f"  Assistant › {user_friendly_error(exc, stage='query')}\n")
+            print("─" * 65)
+            continue
 
         print(
             f"  Assistant › {result['answer']}\n"
@@ -117,29 +123,32 @@ def run_conversation(rag_chain: RAGChain, file_name: str) -> None:
 def main():
     print_banner()
 
-    # Step 1: Get document from user
-    file_path = get_file_path()
+    try:
+        # Step 1: Get document from user
+        file_path = get_file_path()
 
-    print("\n  ⏳  Loading and processing document...")
+        print("\n  ⏳  Loading and processing document...")
 
-    # Step 2: Load and chunk the document
-    loader = DocumentLoader()
-    chunks = loader.load(file_path)
-    print(f"  ✅  Document split into {len(chunks)} chunks.")
+        # Step 2: Load and chunk the document
+        loader = DocumentLoader()
+        chunks = loader.load(file_path)
+        print(f"  ✅  Document split into {len(chunks)} chunks.")
 
-    # Step 3: Build vector store
-    print("  ⏳  Building vector embeddings (this may take a moment)...")
-    vector_store = VectorStore()
-    vector_store.build(chunks)
-    print("  ✅  Vector store ready.")
+        # Step 3: Build vector store
+        print("  ⏳  Building vector embeddings (this may take a moment)...")
+        vector_store = VectorStore()
+        vector_store.build(chunks)
+        print("  ✅  Vector store ready.")
 
-    # Step 4: Initialize the RAG chain
-    print("  ⏳  Initializing LLM chain...")
-    rag_chain = RAGChain(vector_store)
-    print("  ✅  LLM ready.\n")
+        # Step 4: Initialize the RAG chain
+        print("  ⏳  Initializing LLM chain...")
+        rag_chain = RAGChain(vector_store)
+        print("  ✅  LLM ready.\n")
 
-    # Step 5: Run conversation
-    run_conversation(rag_chain, Path(file_path).name)
+        # Step 5: Run conversation
+        run_conversation(rag_chain, Path(file_path).name)
+    except Exception as exc:  # noqa: BLE001
+        print(f"\n  ❌ {user_friendly_error(exc, stage='startup')}\n")
 
 
 if __name__ == "__main__":

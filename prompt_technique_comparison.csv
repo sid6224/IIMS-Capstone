@@ -1,0 +1,6 @@
+technique,latency_ms,prompt_tokens,completion_tokens,total_tokens,rag_confidence,groundedness,citation_coverage,completeness,clarity
+zero_shot,647,710,199,909,0.325,0.277,0.75,0.8,0.9
+few_shot,585,863,168,1031,0.325,0.27,0.75,0.0,0.0
+chain_of_thought,1028,762,219,981,0.325,0.325,0.75,0.8,0.9
+negative_prompting,532,736,192,928,0.325,0.283,0.75,0.0,0.0
+structured_output,712,695,374,1069,0.325,0.217,1.0,0.8,0.9

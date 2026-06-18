@@ -1,0 +1,18 @@
+Context from internal RAG knowledge base:
+{rag_context}
+
+User question:
+{question}
+
+Do not fabricate and if answer is missing, output exactly: "Information not found in internal knowledge base".
+Do not use complex vocabulary in your answers.
+Do not devaite from below response format in your answers.
+
+Required response format:
+Answer: <clear answer>
+Reasoning Summary : <brief high-level steps>
+Evidence:
+- Source Type: RAG
+- Reference: page/row/chunk
+- Confidence: < score between 0.0-1.0 based on how confident you are with your answers>
+- Limitations: <what is missing>

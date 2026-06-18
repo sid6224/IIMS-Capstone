@@ -5,37 +5,21 @@ Set LLM_PROVIDER=groq in .env to switch providers.
 """
 
 import os
+import time
+import re
+from pathlib import Path
 from typing import Dict, List, Any
 
 from langchain_core.documents import Document
 from langchain_core.messages import HumanMessage, AIMessage, SystemMessage
 from vector_store import VectorStore
+from metrics import groundedness_claim_support, llm_rubric_scores
+from prompt_library import PromptLibrary
+from error_utils import user_friendly_error
 
 
-# ─────────────────────────────────────────────────────────────
-# System prompt — defines the assistant's behaviour
-# ─────────────────────────────────────────────────────────────
-SYSTEM_PROMPT = """You are an expert Enterprise Knowledge Assistant for an IIM management course.
-You have been given access to a specific knowledge document that you must use as your primary source.
+PROMPT_DIR = Path(__file__).parent / "prompts"
 
-Your responsibilities:
-1. Answer questions ONLY using information found in the provided document context.
-2. Always cite the SPECIFIC section, page, or passage that supports your answer.
-3. If the answer is not in the document, clearly say so — do NOT fabricate information.
-4. Structure your answers logically: lead with the direct answer, then support with evidence.
-5. For management/business questions, apply analytical frameworks (SWOT, Porter's 5 Forces, etc.) where relevant.
-6. Keep a professional, academic tone suitable for an IIM audience.
-7. Maintain context from previous questions in this conversation for coherent follow-ups.
-
-Format your answer as:
-**Answer:** [Direct, clear answer]
-
-**Evidence from document:**
-- [Quote or paraphrase from source] (Source: [page/section reference])
-- [Additional evidence if relevant]
-
-**Analysis:** [Your logical reasoning that connects the evidence to the answer]
-"""
 
 HUMAN_TEMPLATE = """Based on the following document excerpts, answer the question.
 
@@ -56,7 +40,10 @@ class RAGChain:
     def __init__(self, vector_store: VectorStore):
         self.vector_store = vector_store
         self.llm = self._init_llm()
-        self.retriever = vector_store.as_retriever(k=4)
+        self.prompt_library = PromptLibrary()
+        self.system_prompt = self._load_system_prompt()
+        self._tokenizer = None
+        self._system_prompt_token_count = None
 
     # ─────────────────────────────────────────────
     # LLM Initialisation
@@ -108,6 +95,7 @@ class RAGChain:
         self,
         question: str,
         conversation_history: List[Dict[str, str]] = None,
+        technique: str = "zero_shot",
     ) -> Dict[str, Any]:
         """
         Execute a RAG query.
@@ -121,23 +109,101 @@ class RAGChain:
         """
         conversation_history = conversation_history or []
 
-        # 1. Retrieve relevant document chunks
-        source_docs = self.retriever.invoke(question)
+        started = time.time()
+
+        # 1. Retrieve relevant document chunks with scores
+        try:
+            scored_docs = self.vector_store.similarity_search_with_scores(question, k=4)
+        except Exception as exc:  # noqa: BLE001
+            raise RuntimeError(user_friendly_error(exc, stage="retrieval")) from exc
+
+        source_docs = [doc for doc, _ in scored_docs]
 
         # 2. Format context from retrieved chunks
         context = self._format_context(source_docs)
+        rag_conf = self._average_rag_confidence(scored_docs)
+
+        if not context:
+            return {
+                "answer": "Information not found in internal knowledge base",
+                "source_documents": [],
+                "question": question,
+                "technique": technique,
+                "rag_confidence": 0.0,
+                "latency_ms": int((time.time() - started) * 1000),
+                "token_usage": {
+                    "prompt_tokens": 0,
+                    "prompt_tokens_total": 0,
+                    "system_prompt_tokens": 0,
+                    "user_prompt_tokens": 0,
+                    "completion_tokens": 0,
+                    "total_tokens": 0,
+                },
+                "metrics": {
+                    "groundedness": 0.0,
+                    "completeness": 0.0,
+                    "clarity": 0.0,
+                },
+            }
 
         # 3. Build the prompt with conversation history
-        messages = self._build_messages(question, context, conversation_history)
+        messages = self._build_messages(
+            question,
+            context,
+            conversation_history,
+            technique=technique,
+            rag_conf=rag_conf,
+        )
 
         # 4. Call the LLM
-        response = self.llm.invoke(messages)
+        try:
+            response = self.llm.invoke(messages)
+        except Exception as exc:  # noqa: BLE001
+            raise RuntimeError(user_friendly_error(exc, stage="answer_generation")) from exc
+
         answer = response.content if hasattr(response, "content") else str(response)
+
+        token_usage = self._extract_token_usage(response)
+        latency_ms = int((time.time() - started) * 1000)
+
+        rag_docs_for_metric = [
+            {
+                "content": doc.page_content,
+                "metadata": doc.metadata,
+            }
+            for doc in source_docs
+        ]
+
+        metrics_errors = {}
+
+        try:
+            groundedness_value = groundedness_claim_support(self.llm, answer, rag_docs_for_metric).get("groundedness", 0.0)
+        except Exception as exc:  # noqa: BLE001
+            metrics_errors["groundedness"] = user_friendly_error(exc, stage="groundedness_scoring")
+            groundedness_value = 0.0
+
+        metrics = {
+            "groundedness": groundedness_value,
+        }
+
+        try:
+            metrics.update(llm_rubric_scores(self.llm, question, answer))
+        except Exception as exc:  # noqa: BLE001
+            metrics_errors["rubric"] = user_friendly_error(exc, stage="rubric_scoring")
+            metrics.update({"completeness": 0.0, "clarity": 0.0})
+
+        if metrics_errors:
+            metrics["errors"] = metrics_errors
 
         return {
             "answer": answer,
             "source_documents": source_docs,
             "question": question,
+            "technique": technique,
+            "rag_confidence": float(round(float(rag_conf), 3)),
+            "latency_ms": latency_ms,
+            "token_usage": token_usage,
+            "metrics": metrics,
         }
 
     # ─────────────────────────────────────────────
@@ -159,10 +225,12 @@ class RAGChain:
             question: str,
             context: str,
             history: List[Dict[str, str]],
+            technique: str,
+            rag_conf: float = 1.0,
     ) -> List:
 
         messages = [
-            SystemMessage(content=SYSTEM_PROMPT)
+            SystemMessage(content=self.system_prompt)
         ]
 
         # Add conversation history (last 6 turns to keep within context window)
@@ -172,8 +240,94 @@ class RAGChain:
             else:
                 messages.append(AIMessage(content=turn["content"]))
 
-        # Add current question with retrieved context
-        human_msg = HUMAN_TEMPLATE.format(context=context, question=question)
-        messages.append(HumanMessage(content=human_msg))
+        # Issue 2: inject low-confidence warning into RAG context when retrieval is weak
+        LOW_CONF_THRESHOLD = 0.2
+        if rag_conf < LOW_CONF_THRESHOLD:
+            context = (
+                f"[Note: Retrieved context has low confidence ({rag_conf:.2f}). "
+                "Treat any citations from this context with caution.]\n\n"
+            ) + context
+
+        # Add current question with selected prompt technique
+        prompt_text = self.prompt_library.render(
+            technique=technique,
+            rag_context=context,
+            question=question,
+        )
+        messages.append(HumanMessage(content=prompt_text))
 
         return messages
+
+    def _load_system_prompt(self) -> str:
+        system_prompt_path = PROMPT_DIR / "system_prompt.txt"
+        return system_prompt_path.read_text(encoding="utf-8").strip()
+
+    def _build_token_usage(self, prompt_tokens: int, completion_tokens: int, total_tokens: int) -> Dict[str, int]:
+        if self._system_prompt_token_count is None:
+            self._system_prompt_token_count = self._count_tokens(self.system_prompt)
+
+        system_prompt_tokens = self._system_prompt_token_count
+        user_prompt_tokens = max(int(prompt_tokens) - system_prompt_tokens, 0)
+
+        return {
+            "prompt_tokens": int(prompt_tokens),
+            "prompt_tokens_total": int(prompt_tokens),
+            "system_prompt_tokens": int(system_prompt_tokens),
+            "user_prompt_tokens": int(user_prompt_tokens),
+            "completion_tokens": int(completion_tokens),
+            "total_tokens": int(total_tokens),
+        }
+
+    def _extract_token_usage(self, response) -> Dict[str, int]:
+        metadata = getattr(response, "response_metadata", {}) or {}
+        usage = metadata.get("token_usage", {}) or metadata.get("usage", {}) or {}
+
+        prompt_tokens = usage.get("prompt_tokens") or usage.get("input_tokens") or 0
+        completion_tokens = usage.get("completion_tokens") or usage.get("output_tokens") or 0
+        total_tokens = usage.get("total_tokens") or (prompt_tokens + completion_tokens)
+
+        return self._build_token_usage(prompt_tokens, completion_tokens, total_tokens)
+
+    def _count_tokens(self, text: str) -> int:
+        tokenizer = self._get_tokenizer()
+        if tokenizer is not None:
+            try:
+                return len(tokenizer.encode(text, add_special_tokens=False))
+            except Exception:  # noqa: BLE001
+                pass
+
+        # Fallback estimate when a tokenizer cannot be loaded.
+        return len(re.findall(r"\w+|[^\w\s]", text, flags=re.UNICODE))
+
+    def _get_tokenizer(self):
+        if self._tokenizer is not None:
+            return self._tokenizer
+
+        try:
+            from transformers import AutoTokenizer
+
+            candidates = [
+                os.getenv("GROQ_MODEL_TOKENIZER", "").strip(),
+                "hf-internal-testing/llama-tokenizer",
+                "meta-llama/Meta-Llama-3.1-8B-Instruct",
+            ]
+            for candidate in candidates:
+                if not candidate:
+                    continue
+                try:
+                    self._tokenizer = AutoTokenizer.from_pretrained(candidate, use_fast=True)
+                    return self._tokenizer
+                except Exception:  # noqa: BLE001
+                    continue
+        except Exception:  # noqa: BLE001
+            pass
+
+        self._tokenizer = None
+        return None
+
+    def _average_rag_confidence(self, scored_docs: List[Any]) -> float:
+        if not scored_docs:
+            return 0.0
+        scores = [score for _, score in scored_docs]
+        avg = sum(scores) / len(scores)
+        return float(max(0.0, min(1.0, float(avg))))

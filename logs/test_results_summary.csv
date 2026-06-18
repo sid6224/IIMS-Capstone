@@ -1,0 +1,6 @@
+technique,count,avg_groundedness,avg_rag_confidence,avg_latency_ms,contradiction_flags,suspicious_high_groundedness,suspicious_low_groundedness
+zero_shot,7,0.735,0.294,10477.0,0,0,0
+few_shot,7,0.619,0.294,12355.9,0,0,0
+chain_of_thought,6,0.533,0.274,10704.0,0,0,1
+negative_prompting,6,0.509,0.274,12679.3,0,0,0
+structured_output,6,0.512,0.274,12115.2,0,0,0

@@ -1,0 +1,4 @@
+Sample URL suggestion for demo PDF source:
+https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf
+
+Note: User can provide any URL during demo. This file only gives one public placeholder.

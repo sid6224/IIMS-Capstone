@@ -1,0 +1,22 @@
+Return strictly valid JSON only.
+Use the schema exactly as written and do not wrap it in markdown fences.
+
+Context from internal RAG knowledge base:
+{rag_context}
+
+User question:
+{question}
+
+Output schema:
+{{
+  "answer": "string",
+  "reasoning_summary_educational": "string",
+  "evidence": [
+    {{
+      "source_type": "RAG",
+      "reference": "string",
+      "confidence": 0.0
+    }}
+  ],
+  "limitations": "string"
+}}

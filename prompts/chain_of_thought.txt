@@ -1,0 +1,23 @@
+Context from internal RAG knowledge base:
+{rag_context}
+
+User question:
+{question}
+
+Approach your assessment of the provided knowledge and response in a methodical step by step manner, follwoing below instructions. 
+
+Instructions:
+1) Identify relevant policy statements precisely, closest to the user's question.
+2) Resolve conflicts by relying only on internal RAG policy.
+3) If not found RAG knowledge base, clearly call it out.
+4) Return a concise educational reasoning summary that explains your assessment and response steps
+5) Your response summary should be in plain clear english and strictly following the below format.
+
+Required response format:
+Answer: <clear answer>
+Reasoning Summary : <brief high-level steps>
+Evidence:
+- Source Type: RAG
+- Reference: page/row/chunk
+- Confidence: - Confidence: < score between 0.0-1.0 based on how confident you are with your answers>
+- Limitations: <what is missing>

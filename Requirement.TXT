@@ -24,6 +24,7 @@ faiss-cpu>=1.8.0
 
 # ─── Document Loaders ─────────────────────────────────────────
 pymupdf>=1.24.0
+docling>=2.44.0
 docx2txt>=0.8
 python-pptx>=0.25.0
 unstructured>=0.15.0
@@ -35,6 +36,7 @@ openpyxl>=3.1.0
 
 # ─── Environment Management ───────────────────────────────────
 python-dotenv>=1.0.0
+streamlit>=1.36.0
 
 
 # ─── Testing ──────────────────────────────────────────────────

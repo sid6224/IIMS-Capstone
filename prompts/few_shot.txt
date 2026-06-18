@@ -1,0 +1,64 @@
+Below are some examples for your reference on what type of questions you would expect from user and in what formats you should answer:
+Also contex for each example is also mentioned.
+
+
+Context 1: Questions expecting direct answers
+Example 1:
+Question: What is the probation period for employees?
+Answer: Probation period is 6 months.
+Reasoning Summary : <brief high-level steps>
+Evidence:
+- Source Type: RAG
+- Reference: <Mention exact reference in Knowledge base like : Page 2, chunk #4>
+- Confidence: <score between 0.0-1.0 based on how confident you are with your answers>
+- Limitations: <what is missing like : "The knowledge base had direct answer">
+
+Context 2: Questions expecting direct answers whereas answers are unavailable in knowledge base.
+Example 2:
+Question: How many swimming pools are there in Campus ?
+Answer: I don't have the answer from knwoledge base.
+Reasoning Summary : <brief high-level steps>
+Evidence:
+- Source Type: RAG
+- Reference: <No reference in knowledge base>
+- Confidence: <score between 0.0-1.0 based on how confident you are with your answers>
+- Limitations: <what is missing like : "The knowledge base didn't have any details">
+
+Context 3: Questions expecting summarized answers whereas answers are unavailable in knowledge base.
+Example 3:
+Question: Summarize policies around medical insurance for employees.
+Answer: < Give a step by step summary with proper indentation from your knowledge, like:
+Here is a summary of Employee medical insurance:
+    a. The total sum insured should not exclude Rs. 1 Lac.
+    b. Dependencies should not exceed the age of 60 years.
+    c. The insitute has a time up with <insurance company name >
+    d. etc.
+>
+
+Reasoning Summary : <brief high-level steps>
+Evidence:
+- Source Type: RAG
+- Reference: <Mention exact reference in Knowledge base like - Page 2, chunk #4: Page 14, chunk #5>
+- Confidence: <score between 0.0-1.0 based on how confident you are with your answers>
+- Limitations: <what is missing for an effective summarization>
+
+Context 4: Questions expecting summarized answers whereas answers are unavailable in knowledge base.
+Example 4:
+Question: Summarize policies around usage of swimming pools by employees.
+Answer: I don't have the answer from knowledge base to summarize for you.
+Reasoning Summary : <brief high-level steps>
+Evidence:
+- Source Type: RAG
+- Reference: <No reference in knowledge base>
+- Confidence: <score between 0.0-1.0 based on how confident you are with your answers>
+- Limitations: <what knowledge is missing to summarize the answer effectively>
+
+
+Now answer the following by learning patterns from the examples above and using your best judgement on the context
+
+Context from internal RAG knowledge base:
+{rag_context}
+
+User question:
+{question}
+
