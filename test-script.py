@@ -25,9 +25,11 @@ from __future__ import annotations
 import argparse
 import csv
 import json
+import logging
 import os
 import re
 import signal
+import threading
 import time
 import traceback
 from collections import Counter
@@ -97,6 +99,180 @@ ERROR_PATTERNS = {
 MAX_QUERY_RETRIES = 2
 RETRY_BACKOFF_SECONDS = [30, 90]
 TIMEOUT_RETRY_BACKOFF_SECONDS = [10, 20]
+
+
+class StageProbe:
+    def __init__(self, heartbeat_seconds: int = 15):
+        self.heartbeat_seconds = heartbeat_seconds
+        self._lock = threading.Lock()
+        self._stats: Dict[str, Dict[str, float]] = {}
+        self._active: Dict[str, Tuple[float, str]] = {}
+        self._last_event = "startup"
+        self._stop = threading.Event()
+        self._thread: threading.Thread | None = None
+
+    def begin(self, stage: str, detail: str = "") -> float:
+        started = time.time()
+        with self._lock:
+            self._active[stage] = (started, detail)
+            self._last_event = f"started {stage}"
+        print(f"[STAGE START] {stage}{self._fmt_detail(detail)}")
+        return started
+
+    def end(self, stage: str, started: float, detail: str = "") -> None:
+        elapsed_ms = int((time.time() - started) * 1000)
+        with self._lock:
+            bucket = self._stats.setdefault(
+                stage,
+                {"calls": 0.0, "total_ms": 0.0, "max_ms": 0.0, "last_ms": 0.0},
+            )
+            bucket["calls"] += 1
+            bucket["total_ms"] += elapsed_ms
+            bucket["max_ms"] = max(bucket["max_ms"], elapsed_ms)
+            bucket["last_ms"] = elapsed_ms
+            self._active.pop(stage, None)
+            self._last_event = f"finished {stage} in {elapsed_ms} ms"
+        print(f"[STAGE END] {stage} ({elapsed_ms} ms){self._fmt_detail(detail)}")
+
+    def note(self, message: str) -> None:
+        with self._lock:
+            self._last_event = message
+        print(f"[NOTE] {message}")
+
+    def start_heartbeat(self) -> None:
+        if self._thread is not None:
+            return
+        self._thread = threading.Thread(target=self._heartbeat_loop, name="stage-probe-heartbeat", daemon=True)
+        self._thread.start()
+
+    def stop_heartbeat(self) -> None:
+        self._stop.set()
+        if self._thread is not None:
+            self._thread.join(timeout=1.0)
+
+    def print_summary(self, title: str) -> None:
+        print(f"\n===== {title} =====")
+        with self._lock:
+            items = sorted(self._stats.items())
+        if not items:
+            print("[SUMMARY] no stage data captured")
+            return
+        for stage, stat in items:
+            calls = int(stat["calls"])
+            total_ms = int(stat["total_ms"])
+            avg_ms = int(total_ms / calls) if calls else 0
+            max_ms = int(stat["max_ms"])
+            last_ms = int(stat["last_ms"])
+            print(
+                f"[SUMMARY] {stage}: calls={calls} total_ms={total_ms} avg_ms={avg_ms} "
+                f"max_ms={max_ms} last_ms={last_ms}"
+            )
+
+    def _heartbeat_loop(self) -> None:
+        while not self._stop.wait(self.heartbeat_seconds):
+            with self._lock:
+                active = dict(self._active)
+                last_event = self._last_event
+            if active:
+                parts = []
+                now = time.time()
+                for stage, (started, detail) in sorted(active.items()):
+                    elapsed = int(now - started)
+                    parts.append(f"{stage}:elapsed_s={elapsed}{self._fmt_detail(detail)}")
+                print(f"[HEARTBEAT] active_stages={' | '.join(parts)}")
+            else:
+                print(f"[HEARTBEAT] idle last_event={last_event}")
+
+    def _fmt_detail(self, detail: str) -> str:
+        return f" :: {detail}" if detail else ""
+
+
+_DEBUG_HOOKS_INSTALLED = False
+
+
+def install_stage_debug_hooks(probe: StageProbe) -> None:
+    global _DEBUG_HOOKS_INSTALLED
+    if _DEBUG_HOOKS_INSTALLED:
+        return
+
+    from docling.document_converter import DocumentConverter
+    from docling.pipeline.standard_pdf_pipeline import StandardPdfPipeline, ThreadedPipelineStage
+    from langchain_community.vectorstores import FAISS
+    from langchain_huggingface.embeddings.huggingface import HuggingFaceEmbeddings
+
+    logging.getLogger("docling").setLevel(logging.DEBUG)
+
+    original_convert = DocumentConverter.convert
+
+    def debug_convert(self, source, *args, **kwargs):
+        token = probe.begin("docling.convert", detail=str(source))
+        try:
+            return original_convert(self, source, *args, **kwargs)
+        finally:
+            probe.end("docling.convert", token, detail=str(source))
+
+    DocumentConverter.convert = debug_convert
+
+    original_build_document = StandardPdfPipeline._build_document
+
+    def debug_build_document(self, conv_res):
+        try:
+            expected = self._get_expected_page_nos(conv_res)
+            detail = f"pages={len(expected)}"
+        except Exception:
+            detail = "pages=unknown"
+        token = probe.begin("docling.pipeline.build_document", detail=detail)
+        try:
+            return original_build_document(self, conv_res)
+        finally:
+            probe.end("docling.pipeline.build_document", token, detail=detail)
+
+    StandardPdfPipeline._build_document = debug_build_document
+
+    original_process_batch = ThreadedPipelineStage._process_batch
+
+    def debug_process_batch(self, batch):
+        if not batch:
+            return original_process_batch(self, batch)
+        page_nos = [str(getattr(item, "page_no", "?")) for item in batch[:5]]
+        suffix = "..." if len(batch) > 5 else ""
+        detail = f"items={len(batch)} pages={','.join(page_nos)}{suffix}"
+        token = probe.begin(f"docling.stage.{self.name}", detail=detail)
+        try:
+            return original_process_batch(self, batch)
+        finally:
+            probe.end(f"docling.stage.{self.name}", token, detail=detail)
+
+    ThreadedPipelineStage._process_batch = debug_process_batch
+
+    original_embed_documents = HuggingFaceEmbeddings.embed_documents
+
+    def debug_embed_documents(self, texts):
+        total_chars = sum(len(text) for text in texts)
+        detail = f"chunks={len(texts)} chars={total_chars}"
+        token = probe.begin("embeddings.embed_documents", detail=detail)
+        try:
+            return original_embed_documents(self, texts)
+        finally:
+            probe.end("embeddings.embed_documents", token, detail=detail)
+
+    HuggingFaceEmbeddings.embed_documents = debug_embed_documents
+
+    original_faiss_from_documents = FAISS.from_documents
+
+    @classmethod
+    def debug_faiss_from_documents(cls, documents, embedding, **kwargs):
+        total_chars = sum(len(getattr(doc, "page_content", "")) for doc in documents)
+        detail = f"docs={len(documents)} chars={total_chars}"
+        token = probe.begin("faiss.from_documents", detail=detail)
+        try:
+            return original_faiss_from_documents.__func__(cls, documents, embedding, **kwargs)
+        finally:
+            probe.end("faiss.from_documents", token, detail=detail)
+
+    FAISS.from_documents = debug_faiss_from_documents
+
+    _DEBUG_HOOKS_INSTALLED = True
 
 
 class QueryTimeoutError(TimeoutError):
@@ -382,6 +558,9 @@ def _write_csv(path: Path, rows: List[Dict[str, Any]]) -> None:
 
 def run_suite(doc_path: Path, questions: List[str], k: int = 4) -> Dict[str, Any]:
     started = time.time()
+    probe = StageProbe(heartbeat_seconds=_env_int("TEST_STAGE_HEARTBEAT_SECONDS", 15, minimum=5))
+    install_stage_debug_hooks(probe)
+    probe.start_heartbeat()
     preflight: Dict[str, Any] = {
         "doc_exists": doc_path.exists(),
         "k_requested": k,
@@ -394,28 +573,41 @@ def run_suite(doc_path: Path, questions: List[str], k: int = 4) -> Dict[str, Any
     print(f"[INFO] Loading document: {doc_path}")
     loader_started = time.time()
     try:
+        probe.note("initializing DocumentLoader")
         loader = DocumentLoader()
+        probe.note("calling DocumentLoader.load")
         chunks = loader.load(str(doc_path))
         preflight["doc_load_ms"] = int((time.time() - loader_started) * 1000)
         preflight["chunks_count"] = len(chunks)
         print(f"[INFO] Total chunks: {len(chunks)}")
+        probe.note(f"DocumentLoader.load returned {len(chunks)} chunks")
     except Exception as exc:  # noqa: BLE001
         preflight["doc_load_error"] = str(exc)
         preflight["doc_load_error_type"] = _classify_error(str(exc))
         preflight["doc_load_trace"] = traceback.format_exc(limit=3)
+        probe.print_summary("STAGE SUMMARY BEFORE DOC LOAD FAILURE")
+        probe.stop_heartbeat()
         raise
 
     print("[INFO] Building vector store")
     vector_started = time.time()
     try:
+        probe.note("initializing VectorStore")
         vector_store = VectorStore()
+        probe.note("calling VectorStore.build")
         vector_store.build(chunks)
         preflight["vector_build_ms"] = int((time.time() - vector_started) * 1000)
+        probe.note("VectorStore.build returned successfully")
     except Exception as exc:  # noqa: BLE001
         preflight["vector_build_error"] = str(exc)
         preflight["vector_build_error_type"] = _classify_error(str(exc))
         preflight["vector_build_trace"] = traceback.format_exc(limit=3)
+        probe.print_summary("STAGE SUMMARY BEFORE VECTOR BUILD FAILURE")
+        probe.stop_heartbeat()
         raise
+
+    probe.print_summary("STAGE SUMMARY AFTER LOAD + VECTOR BUILD")
+    probe.stop_heartbeat()
 
     print("[INFO] Initializing RAG chain")
     chain_init_started = time.time()

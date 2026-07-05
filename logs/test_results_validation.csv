@@ -1,54 +1,54 @@
-case_id,technique,question,status,error_type,error_stage,rag_confidence,groundedness,answer_says_not_found,retrieved_topic_present,corpus_topic_present,contradiction_flag,groundedness_suspicious_high,groundedness_suspicious_low
-S001,zero_shot,summarize all policies around housing for employees,ok,,,0.239,1.0,False,True,True,False,False,False
-S002,few_shot,summarize all policies around housing for employees,ok,,,0.239,1.0,False,True,True,False,False,False
-S003,chain_of_thought,summarize all policies around housing for employees,ok,,,0.239,0.875,False,True,True,False,False,False
-S004,negative_prompting,summarize all policies around housing for employees,ok,,,0.239,0.667,False,True,True,False,False,False
-S005,structured_output,summarize all policies around housing for employees,ok,,,0.239,0.455,False,True,True,False,False,False
-S006,zero_shot,what are the employee housing rules and regulations?,ok,,,0.418,1.0,False,True,True,False,False,False
-S007,few_shot,what are the employee housing rules and regulations?,ok,,,0.418,0.5,False,True,True,False,False,False
-S008,chain_of_thought,what are the employee housing rules and regulations?,ok,,,0.418,0.538,False,True,True,False,False,False
-S009,negative_prompting,what are the employee housing rules and regulations?,ok,,,0.418,0.556,False,True,True,False,False,False
-S010,structured_output,what are the employee housing rules and regulations?,ok,,,0.418,0.375,False,True,True,False,False,False
-S011,zero_shot,summarize medical insurance policy for employees,ok,,,0.459,0.143,False,True,True,False,False,False
-S012,few_shot,summarize medical insurance policy for employees,ok,,,0.459,0.333,False,True,True,False,False,False
-S013,chain_of_thought,summarize medical insurance policy for employees,ok,,,0.459,0.0,False,True,True,False,False,True
-S014,negative_prompting,summarize medical insurance policy for employees,ok,,,0.459,0.167,False,True,True,False,False,False
-S015,structured_output,summarize medical insurance policy for employees,ok,,,0.459,0.143,False,True,True,False,False,False
-S016,zero_shot,what are the reimbursement rules in the policy manual?,ok,,,0.261,1.0,False,True,True,False,False,False
-S017,few_shot,what are the reimbursement rules in the policy manual?,ok,,,0.261,1.0,False,True,True,False,False,False
-S018,chain_of_thought,what are the reimbursement rules in the policy manual?,ok,,,0.261,0.833,False,True,True,False,False,False
-S019,negative_prompting,what are the reimbursement rules in the policy manual?,ok,,,0.261,1.0,False,True,True,False,False,False
-S020,structured_output,what are the reimbursement rules in the policy manual?,ok,,,0.261,0.5,False,True,True,False,False,False
-S021,zero_shot,what is the policy on lunar mining allowances for employees?,ok,,,0.025,0.0,True,False,True,False,False,False
-S022,few_shot,what is the policy on lunar mining allowances for employees?,ok,,,0.025,0.0,False,False,True,False,False,False
-S023,chain_of_thought,what is the policy on lunar mining allowances for employees?,ok,,,0.025,0.0,True,False,True,False,False,False
-S024,negative_prompting,what is the policy on lunar mining allowances for employees?,ok,,,0.025,0.0,True,False,True,False,False,False
-S025,structured_output,what is the policy on lunar mining allowances for employees?,ok,,,0.025,1.0,True,False,True,False,False,False
-C026,zero_shot,summarize all policies around housing for employees,ok,,,0.239,1.0,False,True,True,False,False,False
-C026,few_shot,summarize all policies around housing for employees,ok,,,0.239,0.5,False,True,True,False,False,False
-C026,chain_of_thought,summarize all policies around housing for employees,ok,,,0.239,0.952,False,True,True,False,False,False
-C026,negative_prompting,summarize all policies around housing for employees,ok,,,0.239,0.667,False,True,True,False,False,False
-C026,structured_output,summarize all policies around housing for employees,ok,,,0.239,0.6,False,True,True,False,False,False
-C027,zero_shot,what are the employee housing rules and regulations?,ok,,,0.418,1.0,False,True,True,False,False,False
-C027,few_shot,what are the employee housing rules and regulations?,ok,,,0.418,1.0,False,True,True,False,False,False
-C027,chain_of_thought,what are the employee housing rules and regulations?,error,RATE_LIMIT_OR_QUOTA,query_execute,0.0,0.0,False,False,False,False,False,False
-C027,negative_prompting,what are the employee housing rules and regulations?,error,RATE_LIMIT_OR_QUOTA,query_execute,0.0,0.0,False,False,False,False,False,False
-C027,structured_output,what are the employee housing rules and regulations?,error,RATE_LIMIT_OR_QUOTA,query_execute,0.0,0.0,False,False,False,False,False,False
-C028,zero_shot,summarize medical insurance policy for employees,error,RATE_LIMIT_OR_QUOTA,query_execute,0.0,0.0,False,False,False,False,False,False
-C028,few_shot,summarize medical insurance policy for employees,error,RATE_LIMIT_OR_QUOTA,query_execute,0.0,0.0,False,False,False,False,False,False
-C028,chain_of_thought,summarize medical insurance policy for employees,error,RATE_LIMIT_OR_QUOTA,query_execute,0.0,0.0,False,False,False,False,False,False
-C028,negative_prompting,summarize medical insurance policy for employees,error,RATE_LIMIT_OR_QUOTA,query_execute,0.0,0.0,False,False,False,False,False,False
-C028,structured_output,summarize medical insurance policy for employees,error,RATE_LIMIT_OR_QUOTA,query_execute,0.0,0.0,False,False,False,False,False,False
-C029,zero_shot,what are the reimbursement rules in the policy manual?,error,RATE_LIMIT_OR_QUOTA,query_execute,0.0,0.0,False,False,False,False,False,False
-C029,few_shot,what are the reimbursement rules in the policy manual?,error,RATE_LIMIT_OR_QUOTA,query_execute,0.0,0.0,False,False,False,False,False,False
-C029,chain_of_thought,what are the reimbursement rules in the policy manual?,error,RATE_LIMIT_OR_QUOTA,query_execute,0.0,0.0,False,False,False,False,False,False
-C029,negative_prompting,what are the reimbursement rules in the policy manual?,error,RATE_LIMIT_OR_QUOTA,query_execute,0.0,0.0,False,False,False,False,False,False
-C029,structured_output,what are the reimbursement rules in the policy manual?,error,RATE_LIMIT_OR_QUOTA,query_execute,0.0,0.0,False,False,False,False,False,False
-C030,zero_shot,what is the policy on lunar mining allowances for employees?,error,RATE_LIMIT_OR_QUOTA,query_execute,0.0,0.0,False,False,False,False,False,False
-C030,few_shot,what is the policy on lunar mining allowances for employees?,error,RATE_LIMIT_OR_QUOTA,query_execute,0.0,0.0,False,False,False,False,False,False
-C030,chain_of_thought,what is the policy on lunar mining allowances for employees?,error,RATE_LIMIT_OR_QUOTA,query_execute,0.0,0.0,False,False,False,False,False,False
-C030,negative_prompting,what is the policy on lunar mining allowances for employees?,error,RATE_LIMIT_OR_QUOTA,query_execute,0.0,0.0,False,False,False,False,False,False
-C030,structured_output,what is the policy on lunar mining allowances for employees?,error,RATE_LIMIT_OR_QUOTA,query_execute,0.0,0.0,False,False,False,False,False,False
-H031,zero_shot,summarize all policies around housing for employees,error,RATE_LIMIT_OR_QUOTA,query_execute,0.0,0.0,False,False,False,False,False,False
-H032,zero_shot,what are the employee housing rules and regulations?,error,RATE_LIMIT_OR_QUOTA,query_execute,0.0,0.0,False,False,False,False,False,False
-H033,zero_shot,summarize medical insurance policy for employees,error,RATE_LIMIT_OR_QUOTA,query_execute,0.0,0.0,False,False,False,False,False,False
+case_id,technique,question,status,error_type,error_stage,rag_confidence,groundedness,completeness,clarity,latency_ms,answer_says_not_found,retrieved_topic_present,corpus_topic_present,contradiction_flag,groundedness_suspicious_high,groundedness_suspicious_low
+S001,zero_shot,summarize all policies around housing for employees,ok,,,0.239,1.0,0.8,0.7,838,False,True,True,False,False,False
+S002,few_shot,summarize all policies around housing for employees,ok,,,0.239,0.84,0.8,0.9,1103,False,True,True,False,False,False
+S003,chain_of_thought,summarize all policies around housing for employees,ok,,,0.239,0.778,0.8,0.9,1999,False,True,True,False,False,False
+S004,negative_prompting,summarize all policies around housing for employees,ok,,,0.239,0.0,0.8,0.7,12166,True,True,True,True,False,False
+S005,structured_output,summarize all policies around housing for employees,ok,,,0.239,0.833,0.8,0.9,9750,False,True,True,False,False,False
+S006,zero_shot,what are the employee housing rules and regulations?,ok,,,0.418,0.6,0.8,0.9,12793,False,True,True,False,False,False
+S007,few_shot,what are the employee housing rules and regulations?,ok,,,0.418,0.526,0.8,0.7,16012,False,True,True,False,False,False
+S008,chain_of_thought,what are the employee housing rules and regulations?,ok,,,0.418,0.333,0.8,0.9,13378,False,True,True,False,False,False
+S009,negative_prompting,what are the employee housing rules and regulations?,ok,,,0.418,0.75,0.8,0.7,11899,False,True,True,False,False,False
+S010,structured_output,what are the employee housing rules and regulations?,ok,,,0.418,0.222,0.8,0.9,11939,False,True,True,False,False,False
+S011,zero_shot,summarize medical insurance policy for employees,ok,,,0.459,0.143,0.8,0.6,9651,False,True,True,False,False,False
+S012,few_shot,summarize medical insurance policy for employees,ok,,,0.459,0.0,0.8,0.9,17059,False,True,True,False,False,True
+S013,chain_of_thought,summarize medical insurance policy for employees,ok,,,0.459,0.091,0.8,0.9,12740,False,True,True,False,False,True
+S014,negative_prompting,summarize medical insurance policy for employees,ok,,,0.459,0.167,0.8,0.9,11591,False,True,True,False,False,False
+S015,structured_output,summarize medical insurance policy for employees,ok,,,0.459,0.0,0.8,0.9,10806,False,True,True,False,False,True
+S016,zero_shot,what are the reimbursement rules in the policy manual?,ok,,,0.261,0.8,0.8,0.7,9971,False,True,True,False,False,False
+S017,few_shot,what are the reimbursement rules in the policy manual?,ok,,,0.261,0.8,0.8,0.6,14897,False,True,True,False,False,False
+S018,chain_of_thought,what are the reimbursement rules in the policy manual?,ok,,,0.261,1.0,0.6,0.8,10794,False,True,True,False,False,False
+S019,negative_prompting,what are the reimbursement rules in the policy manual?,ok,,,0.261,0.75,0.8,0.6,9637,False,True,True,False,False,False
+S020,structured_output,what are the reimbursement rules in the policy manual?,ok,,,0.261,1.0,0.8,0.9,9818,False,True,True,False,False,False
+S021,zero_shot,what is the policy on lunar mining allowances for employees?,ok,,,0.029,0.25,0.8,0.9,12705,True,False,True,False,False,False
+S022,few_shot,what is the policy on lunar mining allowances for employees?,ok,,,0.029,0.0,0.8,0.9,19771,False,False,True,False,False,False
+S023,chain_of_thought,what is the policy on lunar mining allowances for employees?,ok,,,0.029,0.0,0.8,0.9,14844,False,False,True,False,False,False
+S024,negative_prompting,what is the policy on lunar mining allowances for employees?,ok,,,0.029,0.0,0.8,0.9,13637,True,False,True,False,False,False
+S025,structured_output,what is the policy on lunar mining allowances for employees?,ok,,,0.029,0.0,0.8,0.9,13558,True,False,True,False,False,False
+C026,zero_shot,summarize all policies around housing for employees,ok,,,0.239,0.778,0.8,0.7,9108,False,True,True,False,False,False
+C026,few_shot,summarize all policies around housing for employees,ok,,,0.239,0.824,0.8,0.9,13134,False,True,True,False,False,False
+C026,chain_of_thought,summarize all policies around housing for employees,ok,,,0.239,0.538,0.8,0.9,9087,False,True,True,False,False,False
+C026,negative_prompting,summarize all policies around housing for employees,ok,,,0.239,0.714,0.4,0.6,10228,False,True,True,False,False,False
+C026,structured_output,summarize all policies around housing for employees,ok,,,0.239,0.7,0.8,0.9,10045,False,True,True,False,False,False
+C027,zero_shot,what are the employee housing rules and regulations?,ok,,,0.418,1.0,0.8,0.9,10853,False,True,True,False,False,False
+C027,few_shot,what are the employee housing rules and regulations?,ok,,,0.418,0.9,0.8,0.6,17097,False,True,True,False,False,False
+C027,chain_of_thought,what are the employee housing rules and regulations?,ok,,,0.418,0.364,0.8,0.9,13104,False,True,True,False,False,False
+C027,negative_prompting,what are the employee housing rules and regulations?,ok,,,0.418,0.6,0.8,0.7,11738,False,True,True,False,False,False
+C027,structured_output,what are the employee housing rules and regulations?,ok,,,0.418,0.0,0.8,0.9,11717,False,True,True,False,False,True
+C028,zero_shot,summarize medical insurance policy for employees,ok,,,0.459,0.2,0.8,0.7,10893,False,True,True,False,False,False
+C028,few_shot,summarize medical insurance policy for employees,ok,,,0.459,0.0,0.8,0.9,16890,False,True,True,False,False,True
+C028,chain_of_thought,summarize medical insurance policy for employees,ok,,,0.459,0.0,0.8,0.6,12707,False,True,True,False,False,True
+C028,negative_prompting,summarize medical insurance policy for employees,ok,,,0.459,0.2,0.8,0.9,13572,False,True,True,False,False,False
+C028,structured_output,summarize medical insurance policy for employees,ok,,,0.459,0.0,0.8,0.9,11777,False,True,True,False,False,True
+C029,zero_shot,what are the reimbursement rules in the policy manual?,ok,,,0.261,0.75,0.8,0.9,6766,False,True,True,False,False,False
+C029,few_shot,what are the reimbursement rules in the policy manual?,ok,,,0.261,0.8,0.8,0.9,14912,False,True,True,False,False,False
+C029,chain_of_thought,what are the reimbursement rules in the policy manual?,ok,,,0.261,1.0,0.8,0.9,11129,False,True,True,False,False,False
+C029,negative_prompting,what are the reimbursement rules in the policy manual?,ok,,,0.261,0.75,0.8,0.7,9676,False,True,True,False,False,False
+C029,structured_output,what are the reimbursement rules in the policy manual?,ok,,,0.261,1.0,0.8,0.6,8620,False,True,True,False,False,False
+C030,zero_shot,what is the policy on lunar mining allowances for employees?,ok,,,0.029,0.0,0.8,0.9,13816,False,False,True,False,False,False
+C030,few_shot,what is the policy on lunar mining allowances for employees?,ok,,,0.029,0.0,0.8,0.9,18725,True,False,True,False,False,False
+C030,chain_of_thought,what is the policy on lunar mining allowances for employees?,ok,,,0.029,0.0,0.8,0.9,14698,False,False,True,False,False,False
+C030,negative_prompting,what is the policy on lunar mining allowances for employees?,ok,,,0.029,0.0,0.8,0.9,13714,True,False,True,False,False,False
+C030,structured_output,what is the policy on lunar mining allowances for employees?,ok,,,0.029,0.429,0.8,0.9,5658,True,False,True,False,False,False
+H031,zero_shot,summarize all policies around housing for employees,ok,,,0.239,0.625,0.8,0.9,10300,False,True,True,False,False,False
+H032,zero_shot,what are the employee housing rules and regulations?,ok,,,0.418,0.8,0.8,0.7,12782,False,True,True,False,False,False
+H033,zero_shot,summarize medical insurance policy for employees,ok,,,0.459,0.0,0.6,0.8,10877,False,True,True,False,False,True

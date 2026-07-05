@@ -5,6 +5,7 @@ Vector Store — FAISS + HuggingFace Sentence Transformers
 
 import os
 import re
+import difflib
 from typing import List, Optional, Tuple
 
 from langchain_core.documents import Document
@@ -29,6 +30,7 @@ class VectorStore:
             encode_kwargs={"normalize_embeddings": True},
         )
         self.index: Optional[FAISS] = None
+        self.query_vocabulary = set()
 
     # ─────────────────────────────────────────────
     # Build / Persist / Load
@@ -37,6 +39,7 @@ class VectorStore:
     def build(self, chunks: List[Document]) -> None:
         """Create a FAISS index from document chunks and cache it to disk."""
         self.index = FAISS.from_documents(chunks, self.embeddings)
+        self._build_query_vocabulary()
         self.index.save_local(FAISS_INDEX_PATH)
 
     def load(self) -> None:
@@ -51,6 +54,7 @@ class VectorStore:
             self.embeddings,
             allow_dangerous_deserialization=True,
         )
+        self._build_query_vocabulary()
 
     # ─────────────────────────────────────────────
     # Retrieval
@@ -92,6 +96,35 @@ class VectorStore:
         score_threshold: float = 0.3,
     ) -> List[Tuple[Document, float]]:
         """Return top-k documents paired with relevance scores."""
+        candidates = [query]
+
+        normalized_query = self._preprocess_query(query)
+        if normalized_query != query:
+            candidates.append(normalized_query)
+
+        best_results: List[Tuple[Document, float]] = []
+        best_score = -1.0
+
+        for candidate in dict.fromkeys(candidates):
+            current = self._similarity_search_with_scores_single(
+                candidate,
+                k=k,
+                score_threshold=score_threshold,
+            )
+            current_score = self._average_score(current)
+            if current_score > best_score:
+                best_results = current
+                best_score = current_score
+
+        return best_results
+
+    def _similarity_search_with_scores_single(
+        self,
+        query: str,
+        k: int = 4,
+        score_threshold: float = 0.3,
+    ) -> List[Tuple[Document, float]]:
+        """Return top-k documents paired with relevance scores for a single query."""
         if self.index is None:
             raise RuntimeError("Vector store not initialised. Call build() or load() first.")
 
@@ -112,6 +145,52 @@ class VectorStore:
 
         return filtered
 
+    def _build_query_vocabulary(self) -> None:
+        vocab = {
+            "housing", "house", "houses", "employee", "employees", "staff",
+            "policy", "policies", "rules", "regulations", "insurance", "conveyance",
+        }
+
+        if self.index is not None and hasattr(self.index, "docstore"):
+            docs = getattr(self.index.docstore, "_dict", {})
+            for doc in docs.values():
+                text = f"{doc.page_content} {doc.metadata.get('page_label', '')}"
+                for term in re.findall(r"[a-zA-Z]{4,}", text.lower()):
+                    vocab.add(term)
+
+        self.query_vocabulary = vocab
+
+    def _preprocess_query(self, query: str) -> str:
+        if not self.query_vocabulary:
+            return query
+
+        tokens = re.findall(r"[A-Za-z]+|[^A-Za-z]+", query)
+        corrected = []
+        for token in tokens:
+            if not token.isalpha():
+                corrected.append(token)
+                continue
+
+            word = token.lower()
+            if len(word) < 4 or word in self.query_vocabulary:
+                corrected.append(word)
+                continue
+
+            match = difflib.get_close_matches(
+                word,
+                self.query_vocabulary,
+                n=1,
+                cutoff=0.88,
+            )
+            corrected.append(match[0] if match else word)
+
+        return "".join(corrected)
+
+    def _average_score(self, results: List[Tuple[Document, float]]) -> float:
+        if not results:
+            return 0.0
+        return sum(score for _, score in results) / len(results)
+
     def as_retriever(self, k: int = 4):
         """Return a LangChain-compatible retriever interface."""
         if self.index is None:
@@ -130,13 +209,13 @@ class VectorStore:
         query_l = query.lower()
         scored: List[Tuple[Document, float]] = []
         for doc, score in results:
+            print(f"DOC: {doc.metadata.get('page_label', '')}, SCORE: {score:.4f}")
             adjusted = float(score) - self._quality_penalty(doc)
             adjusted += self._topic_overlap_adjustment(query_terms, doc.page_content)
             adjusted += self._section_label_adjustment(query_l, doc)
             if self._query_mentions_section_topic(query, doc):
-                adjusted += 0.05
+                adjusted += 0.08
             scored.append((doc, adjusted))
-
         scored.sort(key=lambda item: item[1], reverse=True)
         return scored
 
@@ -149,25 +228,32 @@ class VectorStore:
 
         penalty = 0.0
         if len(text) < 160:
-            penalty += 0.28
+            penalty += 0.10
         elif len(text) < 300:
-            penalty += 0.12
+            penalty += 0.05
 
         if header_lines >= 1 and len(text) < 220:
-            penalty += 0.25
+            penalty += 0.15
 
         if table_lines and table_lines >= max(2, len(lines) // 2):
-            penalty += 0.18
+            penalty += 0.15
 
         if toc_like:
-            penalty += 0.22
+            penalty += 0.10
 
         return penalty
 
     def _query_keywords(self, query: str) -> List[str]:
         stop = {
             "the", "is", "are", "for", "and", "all", "what", "around", "about",
-            "summarize", "please", "show", "tell", "policy", "policies",
+            "summarize", "please", "show", "tell", "give", "me", "of", "to", "in", "on", "with", "a", "an", "as",
+            "at", "by", "from", "that", "this", "these", "those", "it", "its", "be", "or", "if", "but",
+            "not", "can", "could", "should", "would", "will", "shall", "may", "might", "must",
+            "you", "your", "yours", "we", "our", "ours", "they", "their", "theirs", "he", "she", "him", "her", "his", "hers",
+            "i", "me", "my", "mine", "us", "them", "what's", "who's", "where's", "when's", "why's",
+            "of", "in", "on", "at", "by", "for", "with", "about", "as", "to", "from", "up", "down",
+            "over", "under", "again", "further", "then", "once", "here", "there", "all", "any", "both", "each", "few", "more", "most", "other", "some", "such",
+            "no", "nor", "not", "only", "own", "same", "so", "than", "too", "very", "s", "t", "can", "will", "just", "don", "should", "now",    
         }
         terms = [term for term in re.findall(r"[a-zA-Z]{3,}", query.lower()) if term not in stop]
         # Keep deterministic order while de-duplicating.
@@ -205,6 +291,31 @@ class VectorStore:
                 return 0.14
             if any(token in label for token in {"declaration", "category"}):
                 return -0.08
+            
+        if "conveyance" in query_l:
+            if any(token in label for token in {"conveyance", "conveyances"}):
+                return 0.14
+            if any(token in label for token in {"declaration", "category"}):
+                return -0.08
+            
+        if "insurance" in query_l:
+            if any(token in label for token in {"insurance", "insurances"}):
+                return 0.14
+            if any(token in label for token in {"declaration", "category"}):
+                return -0.08
+            
+        if "reimbursement" in query_l:
+            if any(token in label for token in {"reimbursement", "reimbursements"}):
+                return 0.14
+            if any(token in label for token in {"declaration", "category"}):
+                return -0.08
+            
+        if "medical" in query_l:
+            if any(token in label for token in {"medical", "medicals"}):
+                return 0.14
+            if any(token in label for token in {"declaration", "category"}):
+                return -0.08
+        
 
         return 0.0
 
@@ -219,6 +330,12 @@ class VectorStore:
         if "insurance" in query_l and "insurance" in text_l:
             return True
         if "reimbursement" in query_l and "reimbursement" in text_l:
+            return True
+        if "medical" in query_l and "medical" in text_l:
+            return True
+        if "policy" in query_l and "policy" in text_l:
+            return True
+        if "policies" in query_l and "policies" in text_l:
             return True
 
         return False

@@ -1,6 +1,2 @@
-technique,count,avg_groundedness,avg_rag_confidence,avg_latency_ms,contradiction_flags,suspicious_high_groundedness,suspicious_low_groundedness
-zero_shot,7,0.735,0.294,10477.0,0,0,0
-few_shot,7,0.619,0.294,12355.9,0,0,0
-chain_of_thought,6,0.533,0.274,10704.0,0,0,1
-negative_prompting,6,0.509,0.274,12679.3,0,0,0
-structured_output,6,0.512,0.274,12115.2,0,0,0
+document,total_cases_expected,total_cases_executed,ok_cases,error_cases,duration_seconds,suite_aborted_early,suite_abort_reason,contradiction_flags,suspicious_high_groundedness,suspicious_low_groundedness
+/Users/sid62/RAG-Enterprise-Knowledge-Assistant/HR-Policy-Manual-2023.pdf,53,53,53,0,1872.48,False,,1,0,8

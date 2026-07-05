@@ -2073,3 +2073,2596 @@ Evidence:
   ],
   ""limitations"": ""The context has low confidence (0.14), and any citations from this context should be treated with caution.""
 }",0.144,,,13772,1176,360,1536,0.8,0.8,0.9
+2026-06-20T06:52:56.456460,summarize all policies around housing for employees,zero_shot,"Answer: The housing policies for employees include the availability of different types of houses based on pay levels, general conditions for allotment and use, and charges for electricity consumption and services.
+
+Reasoning Summary: 
+1. Identify the types of houses available for staff housing.
+2. Determine the eligibility criteria for each type of house based on pay levels.
+3. Review the general conditions for allotment and use of houses.
+4. Check for any additional charges or fees associated with housing.
+
+Evidence:
+- Source Type: RAG
+- Reference: Excerpt 1 (CHAPTER 12), Excerpt 2 (GENERAL CONDITIONS), Excerpt 3 (USE OF CAMPUS HOUSES FOR SOCIAL/RELIGIOUS PURPOSES)
+- Confidence: 0.9
+- Limitations: The policies do not provide information on the application process, waiting list, or any specific rules for housing maintenance or repairs.
+
+Detailed Breakdown:
+- Types of houses available: Type III, Type II, Type IIA, Type I, and Type S houses are available for staff housing, each with specific eligibility criteria based on pay levels.
+- General conditions: The allottee is responsible for all residents of the house, including servants, and must abide by the rules. The rent is decided by the Institute, and additional charges are deducted from the salaries of the occupants each month.
+- Charges: The charges for electricity consumption and services vary depending on the type of house and are deducted from the salaries of the occupants each month.
+- Social/religious purposes: The Institute may allow employees to use campus houses for social/religious purposes, with specific charges applicable for each type of house.",0.239,,,5344,1041,334,1375,0.714,0.8,0.9
+2026-06-20T06:53:08.455770,summarize all policies around housing for employees,few_shot,"Here is a summary of the policies around housing for employees:
+
+**Availability of Houses for Staff**
+
+* The Institute has various types of houses available for staff housing, categorized by pay level:
+	+ Type III: Available for employees in Pay Level 11 and above (9 houses)
+	+ Type II: Available for employees in Pay Level 10 (8 houses)
+	+ Type IIA: Available for employees in Pay Level 6 to 9 (20 houses)
+	+ Type I: Available for employees in Group C in Pay Level 2 to 5 (40 houses)
+	+ Type S: Available for employees in Group D (55 houses)
+
+**General Conditions**
+
+* No inflammable material should be stored in the houses.
+* The allottee will be responsible for all residents of the house, including servants, abiding by these rules.
+* The rent payable by an employee is decided by the Institute from time to time, with additional charges for electricity consumption and services.
+* The Director's decision will be final in case of any question of interpretation of these rules.
+* The Director has the authority to modify these rules at any time.
+
+**Use of Campus Houses for Social/Religious Purposes**
+
+* The Institute may allow employees to use campus houses for social/religious purposes, with charges applicable as follows:
+	+ Transit house III-series and above: ₹1000 per day
+	+ II-series: ₹500 per day
+	+ IIA-series: ₹500 per day
+	+ I-series: ₹300 per day
+	+ S-series: ₹200 per day
+
+**Evidence**
+
+* Source Type: RAG (Reference and Guidelines)
+* Reference: Excerpts 1, 2, and 3 from the internal RAG knowledge base
+* Confidence: 1.0 (highly confident)
+* Limitations: None
+
+Reasoning Summary:
+
+1. Gathered information from Excerpts 1, 2, and 3 from the internal RAG knowledge base.
+2. Identified the different types of houses available for staff housing and their corresponding pay levels.
+3. Summarized the general conditions for allotment and use of houses.
+4. Extracted the charges applicable for using campus houses for social/religious purposes.
+5. Presented the information in a clear and concise manner.",0.239,,,957,1574,470,2044,0.913,0.8,0.9
+2026-06-20T06:53:13.207091,summarize all policies around housing for employees,chain_of_thought,"Answer: The following policies are relevant to housing for employees:
+
+- Type III houses are available for employees in Pay Level 11 and above.
+- Type II houses are available for employees in Pay Level 10.
+- Type IIA houses are available for employees in Pay Level 6 to 9.
+- Type I houses are available for employees in Group C in Pay Level 2 to 5.
+- Type S houses are available for employees in Group D.
+- The allotment of houses is based on seniority in the respective pay ranges.
+- The rent payable by an employee is decided by the Institute from time to time.
+- Additional charges for electricity consumption and services like Conservancy, Water Supply, Road & Street Lighting, and Government Educational Cess, Municipal Tax, etc. will be deducted from the salaries of the occupants each month.
+- The Director has the authority to modify these rules at any time.
+
+Reasoning Summary: 
+1. Identified relevant policy statements related to housing for employees in the RAG knowledge base.
+2. Resolved conflicts by relying only on internal RAG policy.
+3. Noted that the RAG knowledge base does not provide information on the application process for housing or the specific requirements for each type of house.
+4. Confirmed that the Director has the authority to modify these rules at any time.
+
+Evidence:
+- Source Type: RAG
+- Reference: Excerpt 1, HOUSES FOR STAFF, page 1
+- Confidence: 0.9
+- Limitations: Application process for housing, specific requirements for each type of house, and the Director's decision-making process are not clearly outlined in the RAG knowledge base.",0.239,,,674,1149,339,1488,0.889,0.8,0.7
+2026-06-20T06:53:32.022364,summarize all policies around housing for employees,negative_prompting,"Answer: The following policies are available for housing for employees:
+- Type III houses for Pay level 11 and above
+- Type II houses for Pay level 10
+- Type IIA houses for Pay level 6 to 9
+- Type I houses for Group C in Pay level 2 to 5
+- Type S houses for Group D employees
+- Rent is decided by the Institute from time to time
+- Additional charges for electricity consumption and services
+- Houses can be used for social and religious purposes with applicable charges
+- Group personal accident insurance scheme is available for all employees
+
+Reasoning Summary: 
+1. Identify the types of houses available for employees based on pay level and group.
+2. Note the conditions for rent and additional charges.
+3. Determine the rules for using campus houses for social and religious purposes.
+4. Identify the insurance scheme available for employees.
+
+Evidence:
+- Source Type: RAG
+- Reference: Excerpt 1, Excerpt 2, Excerpt 3
+- Confidence: 0.9
+- Limitations: Information about the housing agreement and its annex is not found in the provided context.",0.239,,,4783,1085,234,1319,0.909,0.8,0.7
+2026-06-20T06:53:53.136004,summarize all policies around housing for employees,structured_output,"{
+  ""answer"": ""The Institute provides various types of houses for staff housing, with different eligibility criteria and availability. The rent and additional charges are decided by the Institute, and the Director has the authority to modify the rules at any time."",
+  ""reasoning_summary_educational"": ""The Institute's housing policies for employees are outlined in the provided excerpts from the RAG knowledge base. The policies cover the types of houses available, eligibility criteria, rent and additional charges, and the Director's authority to modify the rules. This information is essential for employees to understand their housing options and responsibilities."",
+  ""evidence"": [
+    {
+      ""source_type"": ""RAG"",
+      ""reference"": ""CHAPTER 12 - EMPLOYEES HOUSING - RULES & REGULATIONS"",
+      ""confidence"": 1.0
+    },
+    {
+      ""source_type"": ""RAG"",
+      ""reference"": ""GENERAL CONDITIONS"",
+      ""confidence"": 1.0
+    },
+    {
+      ""source_type"": ""RAG"",
+      ""reference"": ""USE OF CAMPUS HOUSES FOR SOCIAL/RELIGIOUS PURPOSES"",
+      ""confidence"": 1.0
+    }
+  ],
+  ""limitations"": ""The provided excerpts do not cover all aspects of the Institute's housing policies, and additional information may be required for a comprehensive understanding.""
+}",0.239,,,7890,1059,280,1339,0.357,0.8,0.9
+2026-06-21T08:09:29.540095,summarize policies around usage of swimming pools,zero_shot,"Answer: Not found
+Reasoning Summary : The context provided does not mention any policies around the usage of swimming pools.
+Evidence:
+- Source Type: RAG
+- Reference: None
+- Confidence: 1.0
+- Limitations: The context only provides information about the Sports and Recreation Activity Committee, which focuses on fitness centers and sports activities, but does not mention swimming pools.",0.0,,,782,1373,80,1453,0.0,0.8,0.9
+2026-06-21T08:09:31.239054,summarize policies around usage of swimming pools,few_shot,"I don't have the answer from knowledge base to summarize for you.
+Reasoning Summary : 
+- The knowledge base does not contain any information related to swimming pools.
+- The SARA COMMITTEE excerpt mentions the maintenance of fitness centres, but it does not mention swimming pools.
+- The other excerpts do not mention swimming pools at all.
+
+Evidence:
+- Source Type: RAG
+- Reference: No reference in knowledge base
+- Confidence: 0.00
+- Limitations: The knowledge base does not have any information about swimming pools.",0.0,,,571,1906,110,2016,0.0,0.8,0.9
+2026-06-21T08:09:34.310439,summarize policies around usage of swimming pools,chain_of_thought,"Answer: Not found
+Reasoning Summary : The provided RAG knowledge base does not contain any information related to the usage of swimming pools. The context only discusses the Sports and Recreation Activity Committee, which focuses on fitness centers and sports activities, but does not mention swimming pools.
+Evidence:
+- Source Type: RAG
+- Reference: Not applicable
+- Confidence: 1.0
+- Limitations: Lack of information on swimming pool usage in the provided RAG knowledge base.",0.0,,,478,1481,98,1579,0.0,0.8,0.9
+2026-06-21T08:09:42.014334,summarize policies around usage of swimming pools,negative_prompting,"Answer: Information not found in internal knowledge base.
+Reasoning Summary : The context provided does not mention anything about swimming pools, so I couldn't find any relevant information.
+Evidence:
+- Source Type: RAG
+- Reference: None
+- Confidence: 1.0
+- Limitations: Lack of relevant information in the provided context.",0.0,,,7423,1417,70,1487,0.0,0.5,0.8
+2026-06-21T08:09:57.344287,summarize policies around usage of swimming pools,structured_output,"{
+  ""answer"": ""Not found"",
+  ""reasoning_summary_educational"": ""The provided context does not mention any policies around the usage of swimming pools. The context only discusses the Sports and Recreation Activity Committee, which maintains fitness centers and organizes sports activities, but there is no mention of swimming pools."",
+  ""evidence"": [
+    {
+      ""source_type"": ""RAG"",
+      ""reference"": ""Excerpt 1 | SARA COMMITTEE"",
+      ""confidence"": 0.0
+    }
+  ],
+  ""limitations"": ""The context has low confidence (0.00) and should be treated with caution.""
+}",0.0,,,7514,1391,133,1524,0.0,0.8,0.9
+2026-06-27T10:47:16.933557,summarize all the policies related to hosuing for employees,zero_shot,"Answer: Not Found
+Reasoning Summary : The context provided does not contain any information related to housing for employees.
+Evidence:
+- Source Type: RAG
+- Reference: Not Applicable
+- Confidence: 1.0
+- Limitations: The context only discusses the Promotion Policy, staff training and development, and general HR policies, but does not mention housing for employees.",0.194,,,2376,817,78,895,0.0,0.0,0.8
+2026-06-27T10:47:26.875201,summarize all the policies related to hosuing for employees,few_shot,"I don't have the answer from knowledge base to summarize for you.
+Reasoning Summary : 
+- The knowledge base does not contain any information related to housing policies for employees.
+- The provided context is about the Promotion Policy, which does not cover housing policies.
+- There is no mention of housing policies in the excerpts.
+
+Evidence:
+- Source Type: RAG
+- Reference: No reference in knowledge base
+- Confidence: 0.0 (since the knowledge base does not contain any relevant information)
+- Limitations: The knowledge base does not have any details about housing policies for employees.",0.194,,,429,1350,120,1470,0.0,0.8,0.9
+2026-06-27T10:47:28.391760,summarize all the policies related to hosuing for employees,chain_of_thought,"Answer: Not Found
+Reasoning Summary: The provided RAG knowledge base does not contain any policy statements related to housing for employees. The context focuses on promotion policies, training programs, and general HR policies, but does not address housing-related policies.
+Evidence:
+- Source Type: RAG
+- Reference: None
+- Confidence: 1.0
+- Limitations: The RAG knowledge base does not cover housing-related policies, and the context is focused on promotion and training policies.",0.194,,,628,925,100,1025,0.5,0.8,0.9
+2026-06-27T10:47:29.028558,summarize all the policies related to hosuing for employees,negative_prompting,"Answer: Information not found in internal knowledge base.
+Reasoning Summary : The context provided does not mention housing for employees, so I couldn't find any relevant information.
+Evidence:
+- Source Type: RAG
+- Reference: Not applicable
+- Confidence: 1.0
+- Limitations: Lack of relevant information in the provided context.",0.194,,,341,861,70,931,0.0,0.5,0.8
+2026-06-27T10:47:29.697918,summarize all the policies related to hosuing for employees,structured_output,"{
+  ""answer"": ""Not found"",
+  ""reasoning_summary_educational"": ""The provided context does not contain any information related to housing policies for employees. The context discusses promotion policies, training programs, and general HR policies, but does not mention housing."",
+  ""evidence"": [
+    {
+      ""source_type"": ""RAG"",
+      ""reference"": ""Excerpt 1, Excerpt 2, Excerpt 3, Excerpt 4"",
+      ""confidence"": 0.19
+    }
+  ],
+  ""limitations"": ""The context has low confidence (0.19) and may not be entirely accurate. Treat any citations from this context with caution.""
+}",0.194,,,370,835,142,977,0.0,0.8,0.9
+2026-06-27T10:49:40.635017,summarize all policies around housing of employees,zero_shot,"Answer: The policies around housing of employees include:
+- Availability of different types of houses for staff based on pay level and seniority.
+- Prohibition of storing inflammable materials in houses.
+- Responsibility of the allottee for all residents of the house.
+- Rent and additional charges for electricity consumption and services.
+- Authority of the Director to modify rules and interpret questions.
+- Conditions for allotment and use of houses as per the Housing Agreement.
+- Charges for using campus houses for social/religious purposes.
+
+Reasoning Summary:
+1. Identify relevant sections in the RAG knowledge base related to employee housing.
+2. Extract information on types of houses available, eligibility criteria, and rules for allotment.
+3. Note down specific conditions and charges related to housing.
+4. Consider any additional information or agreements that may impact housing policies.
+
+Evidence:
+- Source Type: RAG
+- Reference: Excerpts 1, 2, 4
+- Confidence: 0.9 (highly confident based on the provided context)
+- Limitations: The policies do not cover long-term rentals, subletting, or any specific procedures for applying for housing.",0.259,,,884,1013,234,1247,0.857,0.8,0.9
+2026-06-27T10:49:54.266326,summarize all policies around housing of employees,few_shot,"Here is a summary of the policies around housing of employees:
+
+**Availability of Houses for Staff**
+
+* The Institute has different types of houses available for staff housing, categorized by pay level:
+	+ Type III: Available for employees in Pay Level 11 and above (9 houses)
+	+ Type II: Available for employees in Pay Level 10 (8 houses)
+	+ Type IIA: Available for employees in Pay Level 6 to 9 (20 houses)
+	+ Type I: Available for employees in Group C in Pay Level 2 to 5 (40 houses)
+	+ Type S: Available for employees in Group D (55 houses)
+* Consideration for allotment is seniority in the respective pay ranges.
+
+**General Conditions**
+
+* No inflammable material should be stored in the houses (Rule 26)
+* The allottee will be responsible for all residents of the house, including servants, abiding by these rules (Rule 27)
+* Rent payable by an employee is decided by the Institute from time to time, with additional charges for electricity consumption and services (Rule 28)
+* The Director's decision will be final on any question of interpretation of these rules (Rule 29)
+* The Director has the authority to modify these rules at any time (Rule 30)
+* Houses should be taken possession of from the engineering department and surrendered to the department upon vacating them (Rule 31)
+
+**Use of Campus Houses for Social/Religious Purposes**
+
+* The Institute may allow employees to use campus houses for social/religious purposes, with charges applicable as follows:
+	+ Transit house III-series and above: ₹1000 per day
+	+ II-series: ₹500 per day
+	+ IIA-series: ₹500 per day
+	+ I-series: ₹300 per day
+	+ S-series: ₹200 per day
+
+**Evidence**
+
+* Source Type: RAG (Internal Knowledge Base)
+* Reference: Chapter 12, HOUSES FOR STAFF; General Conditions; USE OF CAMPUS HOUSES FOR SOCIAL/RELIGIOUS PURPOSES
+* Confidence: 1.0 (high confidence in the accuracy of the information)
+* Limitations: None found in the provided context.",0.259,,,963,1546,453,1999,0.875,0.8,0.9
+2026-06-27T10:50:02.663671,summarize all policies around housing of employees,chain_of_thought,"Answer: The policies related to housing for employees include:
+- Availability of different types of houses for staff housing based on pay levels (Type III, Type II, Type IIA, Type I, and Type S).
+- Consideration for allotment is seniority in the respective pay ranges.
+- General conditions for housing, including no inflammable materials, responsibility for all residents, and rent payable by the employee.
+- Charges for electricity consumption and services like Conservancy, Water Supply, Road & Street Lighting, and Government Educational Cess.
+- Authority of the Director to modify these rules at any time.
+- Houses to be taken possession of from the engineering department and surrendered upon vacating.
+- Use of campus houses for social/religious purposes, with applicable charges per day.
+
+Reasoning Summary: 
+1. Identified relevant policy statements related to housing for employees in the RAG knowledge base.
+2. Resolved conflicts by relying only on internal RAG policy.
+3. Extracted specific information from the provided excerpts.
+4. Organized the extracted information into a concise summary.
+
+Evidence:
+- Source Type: RAG
+- Reference: Excerpt 1 (CHAPTER 12), Excerpt 2 (GENERAL CONDITIONS), Excerpt 4 (USE OF CAMPUS HOUSES FOR SOCIAL/RELIGIOUS PURPOSES)
+- Confidence: 1.0
+- Limitations: The provided knowledge base does not include information on the application process for housing, waiting periods, or any specific rules for employees with disabilities.",0.259,,,1090,1121,304,1425,0.6,0.8,0.9
+2026-06-27T10:50:27.097523,summarize all policies around housing of employees,negative_prompting,"Answer: The following policies are related to housing for employees:
+- Type III houses are available for employees in Pay Level 11 and above.
+- Type II houses are available for employees in Pay Level 10.
+- Type IIA houses are available for employees in Pay Level 6 to 9.
+- Type I houses are available for employees in Group C in Pay Level 2 to 5.
+- Type S houses are available for employees in Group D.
+- Houses are allocated based on seniority in the respective pay ranges.
+- Employees are responsible for all residents of the house, including servants.
+- Rent is decided by the Institute and includes additional charges for electricity consumption and services.
+- The Director's decision is final on any question of interpretation of these rules.
+- The Director can modify these rules at any time.
+- Houses must be taken possession of from the engineering department and surrendered upon vacating.
+- Campus houses can be used for social/religious purposes with applicable charges.
+
+Reasoning Summary: 
+1. Identify the types of houses available for employees.
+2. Determine the eligibility criteria for each type of house.
+3. Note the conditions for allotment and use of the houses.
+4. Identify any additional rules or regulations related to housing.
+
+Evidence:
+- Source Type: RAG
+- Reference: Excerpt 1, Excerpt 2, Excerpt 4
+- Confidence: 0.9
+- Limitations: Information on housing application process, waiting list, and termination of housing services is not found in the internal knowledge base.",0.259,,,11098,1057,313,1370,0.75,0.8,0.9
+2026-06-27T10:50:48.488608,summarize all policies around housing of employees,structured_output,"{
+  ""answer"": ""The Institute provides various types of houses for staff housing, with different eligibility criteria and availability. The rent and additional charges are decided by the Institute and deducted from the salaries of the occupants. The Director has the authority to modify these rules at any time."",
+  ""reasoning_summary_educational"": ""The policies around housing of employees are outlined in the Institute's rules and regulations. The eligibility criteria for each type of house are based on the employee's pay level and group. The rent and additional charges are decided by the Institute and deducted from the salaries of the occupants. The Director has the authority to modify these rules at any time."",
+  ""evidence"": [
+    {
+      ""source_type"": ""RAG"",
+      ""reference"": ""CHAPTER 12 - EMPLOYEES HOUSING - RULES & REGULATIONS"",
+      ""confidence"": 1.0
+    },
+    {
+      ""source_type"": ""RAG"",
+      ""reference"": ""GENERAL CONDITIONS"",
+      ""confidence"": 1.0
+    },
+    {
+      ""source_type"": ""RAG"",
+      ""reference"": ""USE OF CAMPUS HOUSES FOR SOCIAL/RELIGIOUS PURPOSES"",
+      ""confidence"": 1.0
+    }
+  ],
+  ""limitations"": ""The policies may be subject to change, and the Institute reserves the right to modify these rules at any time.""
+}",0.259,,,10904,1031,289,1320,0.5,0.8,0.9
+2026-06-27T11:40:32.805292,summarize all policies around housing for employees,zero_shot,"Answer: The policies around housing for employees include the availability of different types of houses based on pay levels, rules for storing inflammable materials, responsibility of the allottee, rent and additional charges, interpretation of rules, modification of rules, and conditions for allotment and use of houses.
+
+Reasoning Summary:
+1. Identify the types of houses available for employees based on pay levels (Excerpt 1).
+2. Determine the rules and regulations for housing, including storage of inflammable materials and responsibility of the allottee (Excerpt 2).
+3. Understand the rent and additional charges for housing (Excerpt 2).
+4. Clarify the interpretation and modification of rules (Excerpt 2).
+5. Review the conditions for allotment and use of houses (Excerpt 2).
+
+Evidence:
+- Source Type: RAG
+- Reference: Excerpts 1-2
+- Confidence: 0.9
+- Limitations: The policies do not cover the process for applying for housing, the duration of housing allotment, or the consequences of violating housing rules.",0.239,,,2467,1041,219,1260,1.0,0.8,0.9
+2026-06-27T11:40:42.738478,summarize all policies around housing for employees,few_shot,"Here is a summary of the policies around housing for employees:
+
+**Availability of Houses for Staff**
+
+* The Institute has different types of houses available for staff housing, categorized by pay level:
+	+ Type III: Available for employees in Pay Level 11 and above (9 houses)
+	+ Type II: Available for employees in Pay Level 10 (8 houses)
+	+ Type IIA: Available for employees in Pay Level 6 to 9 (20 houses)
+	+ Type I: Available for employees in Group C in Pay Level 2 to 5 (40 houses)
+	+ Type S: Available for employees in Group D (55 houses)
+* Consideration for allotment is seniority in the respective pay ranges.
+
+**General Conditions**
+
+* No inflammable material should be stored in the houses (Rule 26)
+* The allottee will be responsible for all residents of the house, including servants, abiding by these rules (Rule 27)
+* The rent payable by an employee is decided by the Institute from time to time, with additional charges for electricity consumption and services (Rule 28)
+* The Director's decision will be final in case of any question of interpretation of these rules (Rule 29)
+* The Director has the authority to modify these rules at any time (Rule 30)
+* Houses should be taken possession of from the engineering department and surrendered to the department upon vacating them (Rule 31)
+
+**Use of Campus Houses for Social/Religious Purposes**
+
+* The Institute may allow employees to use campus houses for social/religious purposes, with charges applicable as follows:
+	+ Transit house III-series and above: ₹1000 per day
+	+ II-series: ₹500 per day
+	+ IIA-series: ₹500 per day
+	+ I-series: ₹300 per day
+	+ S-series: ₹200 per day
+
+Reasoning Summary:
+The policies around housing for employees are outlined in the RAG knowledge base, covering the availability of houses, general conditions, and use of campus houses for social/religious purposes. The Institute has different types of houses available for staff housing, categorized by pay level, and has rules and regulations governing the use of these houses.
+
+Evidence:
+- Source Type: RAG
+- Reference: [Excerpt 1 | HOUSES FOR STAFF], [Excerpt 2 | GENERAL CONDITIONS], [Excerpt 3 | USE OF CAMPUS HOUSES FOR SOCIAL/RELIGIOUS PURPOSES]
+- Confidence: 1.0 (highly confident)
+- Limitations: None",0.239,,,1092,1574,522,2096,0.889,0.8,0.9
+2026-06-27T11:40:48.701019,summarize all policies around housing for employees,chain_of_thought,"Answer: The following policies are relevant to housing for employees:
+
+- Type III houses are available for employees in Pay level 11 and above.
+- Type II houses are available for employees in Pay level 10.
+- Type IIA houses are available for employees in Pay level 6 to 9.
+- Type I houses are available for Group C employees in Pay level 2 to 5.
+- Type S houses are available for Group D employees.
+- The rent payable by an employee is decided by the Institute from time to time.
+- Additional charges for electricity consumption, services, and taxes will be deducted from the salaries of the occupants each month.
+- Houses can be used for social and religious purposes, with applicable charges.
+
+Reasoning Summary: 
+1. Identified relevant policy statements in the RAG knowledge base related to housing for employees.
+2. Resolved conflicts by relying on internal RAG policy.
+3. Extracted relevant information from Excerpts 1 and 2.
+
+Evidence:
+- Source Type: RAG
+- Reference: Excerpts 1 and 2
+- Confidence: 0.9
+- Limitations: The policy does not specify the process for applying for housing or the duration of the housing allotment.
+
+Note: The policy does not provide information on the process for applying for housing or the duration of the housing allotment, which may be found in the Housing Agreement (Annex) or other internal documents not provided in the RAG knowledge base.",0.239,,,840,1149,300,1449,0.875,0.8,0.9
+2026-06-27T11:41:10.876320,summarize all policies around housing for employees,negative_prompting,"Answer: The following policies are available for employees regarding housing:
+- Type III houses are available for employees in Pay Level 11 and above.
+- Type II houses are available for employees in Pay Level 10.
+- Type IIA houses are available for employees in Pay Level 6 to 9.
+- Type I houses are available for employees in Group C in Pay Level 2 to 5.
+- Type S houses are available for employees in Group D.
+- Rent is decided by the Institute from time to time and additional charges are deducted from salaries.
+- Houses must be taken possession of from the engineering department and surrendered upon vacating.
+- Employees can use campus houses for social/religious purposes with applicable charges.
+
+Reasoning Summary: 
+1. Identify the types of houses available for employees.
+2. Determine the eligibility criteria for each type of house.
+3. Note the rules and regulations for renting and using campus houses.
+4. Identify any additional charges or requirements.
+
+Evidence:
+- Source Type: RAG
+- Reference: Chapter 12, Excerpts 1-3
+- Confidence: 0.9
+- Limitations: Information about housing agreement and annex is not provided.",0.239,,,10866,1085,241,1326,0.7,0.8,0.9
+2026-06-27T11:41:33.922536,summarize all policies around housing for employees,structured_output,"{
+  ""answer"": ""The Institute provides various types of houses for staff housing, with different eligibility criteria and availability. The rent and additional charges are decided by the Institute, and the Director has the authority to modify these rules at any time. Employees are responsible for all residents of the house, including servants, and must abide by the rules. The Institute may also allow employees to use campus houses for social/religious purposes, with applicable charges."",
+  ""reasoning_summary_educational"": ""To summarize the policies around housing for employees, we need to consider the eligibility criteria, availability, rent, and additional charges for each type of house. We also need to understand the responsibilities of employees and the authority of the Director to modify the rules. Additionally, we need to note the charges applicable for using campus houses for social/religious purposes."",
+  ""evidence"": [
+    {
+      ""source_type"": ""RAG"",
+      ""reference"": ""CHAPTER 12 - EMPLOYEES HOUSING - RULES & REGULATIONS"",
+      ""confidence"": 1.0
+    },
+    {
+      ""source_type"": ""RAG"",
+      ""reference"": ""GENERAL CONDITIONS"",
+      ""confidence"": 1.0
+    },
+    {
+      ""source_type"": ""RAG"",
+      ""reference"": ""USE OF CAMPUS HOUSES FOR SOCIAL/RELIGIOUS PURPOSES"",
+      ""confidence"": 1.0
+    }
+  ],
+  ""limitations"": ""The policies around housing for employees may be subject to change, and the Institute may have additional rules or regulations not mentioned in the provided excerpts.""
+}",0.239,,,10830,1059,330,1389,0.5,0.8,0.9
+2026-06-27T11:43:04.838018,summarize all plocies around employee hsousing,zero_shot,"Answer: The policies around employee housing include:
+- Availability of different types of houses for staff based on pay levels.
+- Consideration for allotment based on seniority in respective pay ranges.
+- General conditions such as no inflammable materials, responsibility for all residents, and rent payment.
+- Charges for electricity consumption and services.
+- Rules for interpretation and modification.
+- Conditions for taking possession and surrendering houses.
+- Use of campus houses for social/religious purposes with applicable charges.
+- Clearance certificate for staff upon vacating houses.
+
+Reasoning Summary:
+1. Identify the relevant sections in the RAG knowledge base related to employee housing.
+2. Extract the information on types of houses available, eligibility criteria, and general conditions.
+3. Note the rules and regulations for using campus houses for social/religious purposes.
+4. Review the clearance certificate requirements for staff upon vacating houses.
+
+Evidence:
+- Source Type: RAG
+- Reference: Excerpts 1, 2, 3, and 4
+- Confidence: 0.9 (highly confident due to clear and specific information)
+- Limitations: The policies do not cover employee housing benefits, such as housing allowance or relocation assistance.",0.201,,,854,994,244,1238,0.625,0.8,0.9
+2026-06-27T11:43:21.298129,summarize all plocies around employee hsousing,few_shot,"Here is a summarized answer to the question:
+
+**Summary of Employee Housing Policies**
+
+### Availability of Houses for Staff
+
+* The Institute provides various types of houses for staff, categorized by pay level:
+	+ Type III: Pay level 11 and above (9 houses available)
+	+ Type II: Pay level 10 (8 houses available)
+	+ Type IIA: Pay level 6 to 9 (20 houses available)
+	+ Type I: Group C, pay level 2 to 5 (40 houses available)
+	+ Type S: Group D (55 houses available)
+* Houses are allocated based on seniority in the respective pay ranges.
+
+### General Conditions
+
+* No inflammable materials should be stored in the houses.
+* The allottee is responsible for all residents of the house, including servants.
+* Rent and additional charges (electricity, conservancy, water supply, etc.) are deducted from the salaries of the occupants each month.
+* The Director's decision is final in case of any interpretation of these rules.
+* The Director has the authority to modify these rules at any time.
+
+### Use of Campus Houses for Social/Religious Purposes
+
+* The Institute may allow employees to use campus houses for social/religious purposes.
+* Charges applicable for the use of the facility vary by type of house:
+	+ Transit house III-series and above: ₹1000 per day
+	+ II-series: ₹500 per day
+	+ IIA-series: ₹500 per day
+	+ I-series: ₹300 per day
+	+ S-series: ₹200 per day
+
+### Clearance Certificate for Staff
+
+* A clearance certificate is required when vacating a house, which includes:
+	+ Returning P.C. and accessories
+	+ Returning IP Telephony
+	+ Returning Mobile SIM Card
+	+ Returning keys
+	+ Confirming that the house is vacated
+
+**Reasoning Summary:**
+The policies around employee housing are outlined in the provided excerpts from the RAG knowledge base. The summary above covers the availability of houses for staff, general conditions, use of campus houses for social/religious purposes, and clearance certificate requirements.
+
+**Evidence:**
+- Source Type: RAG
+- Reference: [Excerpt 1 | HOUSES FOR STAFF], [Excerpt 2 | GENERAL CONDITIONS], [Excerpt 3 | USE OF CAMPUS HOUSES FOR SOCIAL/RELIGIOUS PURPOSES], [Excerpt 4 | CLEARANCE CERTIFICATE FOR STAFF]
+- Confidence: 1.0 (highly confident in the accuracy of the information)
+- Limitations: None",0.201,,,1340,1527,531,2058,0.6,0.8,0.9
+2026-06-27T11:43:25.571208,summarize all plocies around employee hsousing,chain_of_thought,"Answer: The policies around employee housing include:
+- Availability of different types of houses for staff based on pay level and seniority.
+- Prohibition of storing inflammable materials in houses.
+- Responsibility of the allottee for all residents of the house.
+- Rent and additional charges for electricity consumption and services.
+- Possession and surrender of houses to the engineering department.
+- Use of campus houses for social/religious purposes with applicable charges.
+- Clearance certificate for staff upon vacating housing facilities.
+
+Reasoning Summary: 
+1. Identified relevant policy statements in the RAG knowledge base related to employee housing.
+2. Resolved conflicts by relying on the internal RAG policy.
+3. Found all necessary information within the provided knowledge base.
+
+Evidence:
+- Source Type: RAG
+- Reference: 
+  - Excerpt 1: CHAPTER 12, HOUSES FOR STAFF
+  - Excerpt 2: GENERAL CONDITIONS
+  - Excerpt 3: USE OF CAMPUS HOUSES FOR SOCIAL/RELIGIOUS PURPOSES
+  - Excerpt 4: CLEARANCE CERTIFICATE FOR STAFF
+- Confidence: 1.0
+- Limitations: None found within the provided knowledge base.",0.201,,,832,1102,245,1347,0.571,0.8,0.9
+2026-06-27T11:43:45.532676,summarize all plocies around employee hsousing,negative_prompting,"Answer: The following policies are available for employee housing:
+- Type III houses for employees in Pay level 11 and above.
+- Type II houses for employees in Pay level 10.
+- Type IIA houses for employees in Pay level 6 to 9.
+- Type I houses for employees in Group C in Pay level 2 to 5.
+- Type S houses for employees in Group D.
+- Houses can be used for social and religious purposes with applicable charges.
+- Employees are responsible for all residents of the house.
+- Rent and additional charges will be deducted from the salaries of the occupants each month.
+- Houses must be taken possession of from the engineering department and surrendered upon vacating.
+
+Reasoning Summary: 
+1. Identify the types of houses available for employees.
+2. Determine the eligibility criteria for each type of house.
+3. Note the rules and regulations for using the houses.
+4. Identify any additional charges or responsibilities for employees.
+5. Summarize the policies around employee housing.
+
+Evidence:
+- Source Type: RAG
+- Reference: Excerpt 1, Excerpt 2, Excerpt 3
+- Confidence: 0.9
+- Limitations: Information about the housing agreement and clearance certificate for staff is available, but it is not directly related to the policies around employee housing.",0.201,,,8902,1038,268,1306,0.889,0.8,0.7
+2026-06-27T11:44:11.253305,summarize all plocies around employee hsousing,structured_output,"{
+  ""answer"": ""The following policies are available for employee housing: Type III houses for employees in Pay level 11 and above, Type II houses for employees in Pay level 10, Type IIA houses for employees in Pay level 6 to 9, Type I houses for Group C employees in Pay level 2 to 5, and Type S houses for Group D employees. The allotment of houses is based on seniority in the respective pay ranges. The rent and additional charges for electricity consumption and services will be deducted from the salaries of the occupants each month."",
+  ""reasoning_summary_educational"": ""The policies around employee housing are outlined in the RAG knowledge base, specifically in Chapter 12: Employees Housing - Rules & Regulations. The policies cover the types of houses available, the eligibility criteria, and the charges applicable for the use of campus houses for social/religious purposes."",
+  ""evidence"": [
+    {
+      ""source_type"": ""RAG"",
+      ""reference"": ""CHAPTER 12: EMPLOYEES HOUSING - RULES & REGULATIONS"",
+      ""confidence"": 1.0
+    },
+    {
+      ""source_type"": ""RAG"",
+      ""reference"": ""USE OF CAMPUS HOUSES FOR SOCIAL/RELIGIOUS PURPOSES"",
+      ""confidence"": 1.0
+    }
+  ],
+  ""limitations"": ""The policies may be subject to change as per the Director's decision, and the Housing Agreement (see Annex) to be executed with the Institute may contain additional conditions for allotment and use of the house.""
+}",0.201,,,11905,1012,328,1340,0.9,0.8,0.9
+2026-06-27T11:46:34.378899,summarize all policies around swimming,zero_shot,"Answer: There is no policy mentioned around swimming in the provided context.
+
+Reasoning Summary: 
+1. The context provided contains various excerpts related to employee benefits, promotion, and SARA committee activities.
+2. The excerpts do not mention swimming or any related policies.
+3. The SARA committee excerpt mentions various activities, but swimming is not one of them.
+
+Evidence:
+- Source Type: RAG
+- Reference: None
+- Confidence: 1.0
+- Limitations: The context may not be comprehensive, and there might be other policies or documents that are not included in this RAG knowledge base.",0.0,,,651,1005,125,1130,0.0,0.8,0.9
+2026-06-27T11:46:35.151850,summarize all policies around swimming,few_shot,"I don't have the answer from knowledge base to summarize for you.
+Reasoning Summary : 
+Evidence:
+- Source Type: RAG
+- Reference: No reference in knowledge base
+- Confidence: 0.00
+- Limitations: The knowledge base didn't have any details about swimming policies.",0.0,,,528,1538,62,1600,0.0,0.0,0.0
+2026-06-27T11:46:37.052623,summarize all policies around swimming,chain_of_thought,"Answer: There is no policy statement directly related to swimming in the provided RAG knowledge base.
+Reasoning Summary: 
+I searched for policy statements related to swimming in the RAG knowledge base, but found no relevant information. I relied on the internal RAG policy and did not find any mention of swimming in the provided excerpts.
+Evidence:
+- Source Type: RAG
+- Reference: None
+- Confidence: 1.0
+- Limitations: The RAG knowledge base does not contain any information about swimming policies.",0.0,,,416,1113,107,1220,0.0,0.8,0.9
+2026-06-27T11:46:46.213288,summarize all policies around swimming,negative_prompting,"Answer: Information not found in internal knowledge base.
+Reasoning Summary : The provided context does not contain any information related to swimming policies.
+Evidence:
+- Source Type: RAG
+- Reference: None
+- Confidence: 1.0
+- Limitations: The context does not cover policies related to swimming, fitness centers, or any other physical activities.",0.0,,,5524,1049,73,1122,0.0,0.0,0.8
+2026-06-27T11:47:03.851971,summarize all policies around swimming,structured_output,"{
+  ""answer"": ""No policies around swimming are found in the provided context."",
+  ""reasoning_summary_educational"": ""The provided context contains information about employee benefits, promotion policies, and SARA committee activities, but does not mention swimming. The context has low confidence (0.00) and should be treated with caution."",
+  ""evidence"": [
+    {
+      ""source_type"": ""RAG"",
+      ""reference"": ""Excerpt 1, Excerpt 2, Excerpt 3, Excerpt 4"",
+      ""confidence"": 0.0
+    }
+  ],
+  ""limitations"": ""The context does not provide any information about swimming policies, and the low confidence level of the context should be taken into account when interpreting the results.""
+}",0.0,,,11582,1023,159,1182,0.0,0.8,0.9
+2026-06-27T15:09:40.018484,summarize all hosuing related polcieis for employees,zero_shot,"Answer: The housing-related policies for employees include House Building Advance and house allotment.
+
+Reasoning Summary:
+1. Identify relevant sections in the provided context.
+2. Analyze each section for housing-related policies.
+3. Extract relevant information from the identified sections.
+
+Evidence:
+- Source Type: RAG
+- Reference: Excerpt 2, rows 13 and 14
+- Confidence: 0.8 (due to the low confidence score of the retrieved context)
+- Limitations: The context does not provide detailed information on the housing-related policies, such as eligibility criteria, application procedures, or benefits.",0.046,,,2080,993,124,1117,0.5,0.6,0.4
+2026-06-27T15:09:41.602958,summarize all hosuing related polcieis for employees,few_shot,"I don't have the answer from the knowledge base to summarize for you.
+
+Reasoning Summary:
+- I searched the knowledge base for relevant information.
+- I found excerpts related to employee records, training, and conduct rules, but none specifically related to housing policies for employees.
+
+Evidence:
+- Source Type: RAG
+- Reference: No reference in knowledge base
+- Confidence: 0.05 (low confidence due to the low confidence of the retrieved context)
+- Limitations: The knowledge base does not have any information on housing-related policies for employees.",0.046,,,545,1526,112,1638,0.0,0.6,0.8
+2026-06-27T15:09:43.124597,summarize all hosuing related polcieis for employees,chain_of_thought,"Answer: The housing-related policies for employees include House Building Advance and house allotment.
+Reasoning Summary: 
+1) I identified relevant policy statements by searching for keywords related to housing in the provided RAG knowledge base.
+2) I found two relevant policy statements: House Building Advance (Excerpt 2, I. A Category: 3) and house allotment (Excerpt 2, I. A Category: 13).
+3) I did not find any conflicts in the provided RAG knowledge base.
+4) I did not find any other housing-related policies in the provided RAG knowledge base.
+
+Evidence:
+- Source Type: RAG
+- Reference: Excerpt 2, I. A Category: 3 and 13
+- Confidence: 0.8 (I am 80% confident in my answer, as the RAG knowledge base has a low confidence score of 0.05)
+- Limitations: The RAG knowledge base may not be comprehensive, and there may be other housing-related policies not included in this excerpt.",0.046,,,599,1101,215,1316,1.0,0.8,0.9
+2026-06-27T15:09:44.534115,summarize all hosuing related polcieis for employees,negative_prompting,"Answer: Information not found in internal knowledge base.
+Reasoning Summary: The provided context does not contain any information related to housing policies for employees.
+Evidence:
+- Source Type: RAG
+- Reference: Excerpts 1-4
+- Confidence: 1.0
+- Limitations: The context only covers Group Medical Insurance Scheme, employee records, conduct rules, and training reports, but does not mention housing policies.",0.046,,,316,1037,88,1125,0.0,0.0,0.8
+2026-06-27T15:10:00.713679,summarize all hosuing related polcieis for employees,structured_output,"{
+  ""answer"": ""The housing-related policies for employees include House Building Advance and house allotment."",
+  ""reasoning_summary_educational"": ""The answer is derived from Excerpt 2, where House Building Advance and house allotment are mentioned as files to be kept permanently. This indicates that the Institute has policies related to housing for employees."",
+  ""evidence"": [
+    {
+      ""source_type"": ""RAG"",
+      ""reference"": ""Excerpt 2, I. A Category: (To be kept permanently), 3, 13"",
+      ""confidence"": 0.05
+    }
+  ],
+  ""limitations"": ""The context has low confidence (0.05), and the information is limited to the specific excerpts provided.""
+}",0.046,,,9650,1011,156,1167,0.667,0.6,0.8
+2026-06-27T15:11:11.315132,summarize all housing related policies for employees,zero_shot,"Answer: The housing related policies for employees include the availability of different types of houses based on pay levels, general conditions for allotment and use of houses, and charges for using campus houses for social or religious purposes.
+
+Reasoning Summary:
+1. Identify the types of houses available for employees based on pay levels.
+2. Determine the general conditions for allotment and use of houses.
+3. Identify the charges for using campus houses for social or religious purposes.
+
+Evidence:
+- Source Type: RAG
+- Reference: Excerpt 1 (CHAPTER 12), Excerpt 2 (GENERAL CONDITIONS), Excerpt 3 (USE OF CAMPUS HOUSES FOR SOCIAL/RELIGIOUS PURPOSES)
+- Confidence: 0.9 (highly confident in the accuracy of the information)
+- Limitations: The policies do not provide information on the application process for housing allotment, the duration of the housing allotment, or the process for surrendering the house upon vacating it.",0.236,,,582,1058,200,1258,1.0,0.6,0.8
+2026-06-27T15:11:20.727285,summarize all housing related policies for employees,few_shot,"Here is a summary of housing related policies for employees:
+
+**Housing Allotment**
+
+* The Institute provides various types of houses for staff housing, categorized as Type III, Type II, Type IIA, Type I, and Type S.
+* Allotment is based on seniority in the respective pay ranges.
+* The number of houses available for each type is as follows:
+	+ Type III: 9 houses (for Pay Level 11 and above)
+	+ Type II: 8 houses (for Pay Level 10)
+	+ Type IIA: 20 houses (for Pay Level 6 to 9)
+	+ Type I: 40 houses (for Group C in Pay Level 2 to 5)
+	+ Type S: 55 houses (for Group D employees)
+
+**General Conditions**
+
+* No inflammable material should be stored in the houses.
+* The allottee is responsible for all residents of the house, including servants, abiding by these rules.
+* Rent is decided by the Institute from time to time, and additional charges are applicable for electricity consumption and services like Conservancy, Water Supply, Road & Street Lighting, and Government Educational Cess, Municipal Tax, etc.
+
+**Use of Campus Houses for Social/Religious Purposes**
+
+* The Institute may allow employees to use campus houses for social/religious purposes.
+* Charges applicable for the use of the facility are as follows:
+	+ Transit house III-series & above: ₹1000 per day
+	+ II-series: ₹500 per day
+	+ IIA-series: ₹500 per day
+	+ I-series: ₹300 per day
+	+ S-series: ₹200 per day
+
+**Evidence**
+
+* Source Type: RAG (Internal Knowledge Base)
+* Reference: Excerpts 1, 2, and 3
+* Confidence: 1.0 (highly confident)
+* Limitations: None
+
+Reasoning Summary:
+To summarize the housing related policies for employees, I referred to the relevant excerpts from the Internal Knowledge Base. I extracted the information on housing allotment, general conditions, and use of campus houses for social/religious purposes. I ensured that the information is accurate and up-to-date, and I am highly confident in the accuracy of the summary.",0.236,,,1001,1591,465,2056,0.722,0.8,0.7
+2026-06-27T15:11:31.726798,summarize all housing related policies for employees,chain_of_thought,"Answer: The housing related policies for employees include:
+- Availability of different types of houses for staff housing based on pay level and seniority.
+- Rules and regulations for the use of houses, including no inflammable materials, responsibility for all residents, and rent payment.
+- Charges for electricity consumption and services.
+- Conditions for allotment and use of houses, including execution of a Housing Agreement.
+- Permission for use of campus houses for social/religious purposes with applicable charges.
+- No other housing related policies were found in the provided RAG knowledge base.
+
+Reasoning Summary: 
+1. Identified relevant policy statements related to housing for employees in the RAG knowledge base.
+2. Resolved conflicts by relying on the internal RAG policy.
+3. Called out that no other housing related policies were found in the RAG knowledge base.
+
+Evidence:
+- Source Type: RAG
+- Reference: 
+  - Excerpt 1: CHAPTER 12, EMPLOYEES HOUSING - RULES & REGULATIONS
+  - Excerpt 2: GENERAL CONDITIONS
+  - Excerpt 3: USE OF CAMPUS HOUSES FOR SOCIAL/RELIGIOUS PURPOSES
+- Confidence: 1.0
+- Limitations: No information on housing related policies for employees' families, housing application process, or housing maintenance responsibilities.",0.236,,,806,1166,271,1437,0.667,0.8,0.9
+2026-06-27T15:11:52.666489,summarize all housing related policies for employees,negative_prompting,"Answer: The housing related policies for employees include:
+- Availability of different types of houses for staff based on pay level.
+- Conditions for allotment and use of houses.
+- Rent and additional charges for electricity consumption and services.
+- Rules for storing inflammable materials and responsibility of the allottee.
+- Charges for using campus houses for social/religious purposes.
+
+Reasoning Summary: 
+1. Identify the relevant sections in the internal knowledge base related to housing policies.
+2. Extract the information related to housing policies for employees.
+3. Summarize the extracted information into a clear and concise answer.
+
+Evidence:
+- Source Type: RAG
+- Reference: Excerpt 1 (CHAPTER 12), Excerpt 2 (GENERAL CONDITIONS), Excerpt 3 (USE OF CAMPUS HOUSES FOR SOCIAL/RELIGIOUS PURPOSES)
+- Confidence: 0.9
+- Limitations: The policies do not mention any specific housing benefits or allowances for employees.",0.236,,,11718,1102,196,1298,0.857,0.8,0.9
+2026-06-27T15:12:17.034146,summarize all housing related policies for employees,structured_output,"{
+  ""answer"": ""The Institute provides various types of houses for staff housing, with different eligibility criteria and availability. The rent and additional charges are decided by the Institute and deducted from the salaries of the occupants. The Director has the authority to modify these rules at any time."",
+  ""reasoning_summary_educational"": ""The Institute's housing policies for employees are outlined in the provided excerpts from the RAG knowledge base. The policies cover the types of houses available, eligibility criteria, rent and additional charges, and the Director's authority to modify the rules. This information is essential for employees to understand their housing options and responsibilities."",
+  ""evidence"": [
+    {
+      ""source_type"": ""RAG"",
+      ""reference"": ""CHAPTER 12 - EMPLOYEES HOUSING - RULES & REGULATIONS"",
+      ""confidence"": 1.0
+    },
+    {
+      ""source_type"": ""RAG"",
+      ""reference"": ""GENERAL CONDITIONS"",
+      ""confidence"": 1.0
+    },
+    {
+      ""source_type"": ""RAG"",
+      ""reference"": ""USE OF CAMPUS HOUSES FOR SOCIAL/RELIGIOUS PURPOSES"",
+      ""confidence"": 1.0
+    }
+  ],
+  ""limitations"": ""The provided excerpts do not cover all aspects of the Institute's housing policies, and additional information may be required for a comprehensive understanding.""
+}",0.236,,,12647,1076,287,1363,0.4,0.8,0.9
+2026-06-27T15:44:19.745360,summarize all polices around employee hsouing,zero_shot,"Answer: The provided context does not explicitly mention any policies around employee housing. However, it does mention ""Files of House Building Advance"" under I. A Category, which suggests that the Institute may have some policies or procedures related to housing advances for employees.
+
+Reasoning Summary:
+1. Identify relevant sections in the HR Policy Manual 2023.
+2. Look for keywords related to employee housing.
+3. Check if any policies or procedures are mentioned in the provided context.
+
+Evidence:
+- Source Type: RAG
+- Reference: I. A Category, 3 Files of House Building Advance
+- Confidence: 0.6 (The context suggests that there may be some policies or procedures related to employee housing, but it is not explicitly stated.)
+- Limitations: The context does not provide any detailed information about the policies or procedures related to employee housing.",0.239,,,2188,1145,173,1318,0.0,0.4,0.8
+2026-06-27T15:44:22.362607,summarize all polices around employee hsouing,few_shot,"I don't have the answer from knowledge base to summarize for you.
+
+Reasoning Summary:
+- I searched the provided RAG knowledge base for any information related to employee housing policies.
+- I found some information related to house building advance (Excerpt 2 | I. A Category: (To be kept permanently) - 3 Files of House Building Advance) and house allotment (Excerpt 2 | I. A Category: (To be kept permanently) - 13 Files of house allotment), but it does not provide a comprehensive summary of employee housing policies.
+- I also found a proforma for Group Medical Insurance Scheme (Excerpt 3 | Proforma to elicit information for Group Medical Insurance Scheme (GMIS) for IIMA employees) which includes residential address, but it is not directly related to employee housing policies.
+
+Evidence:
+- Source Type: RAG
+- Reference: No reference in knowledge base
+- Confidence: 0.2 (I am not confident in my answer as I couldn't find any comprehensive information on employee housing policies)
+- Limitations: The knowledge base does not have any detailed information on employee housing policies, including policies around housing benefits, housing allowances, or employee housing facilities.",0.239,,,745,1678,248,1926,0.0,0.6,0.8
+2026-06-27T15:44:24.620727,summarize all polices around employee hsouing,chain_of_thought,"Answer: The provided RAG knowledge base does not explicitly mention policies around employee housing. However, it does mention ""Files of House Building Advance"" under I. A Category, which suggests that the Institute may have some policies or procedures related to housing advances for employees.
+
+Reasoning Summary: 
+1. I searched for relevant policy statements in the RAG knowledge base, specifically looking for keywords related to employee housing.
+2. I found a mention of ""Files of House Building Advance"" under I. A Category, which suggests that the Institute may have some policies or procedures related to housing advances for employees.
+3. However, I did not find any explicit policies or procedures related to employee housing, such as housing allowances, housing benefits, or employee housing programs.
+4. I relied only on internal RAG policy and did not find any conflicting information.
+
+Evidence:
+- Source Type: RAG
+- Reference: I. A Category, 3
+- Confidence: 0.6 (I am moderately confident that the Institute may have some policies or procedures related to housing advances for employees, but I am not confident that I have found all relevant policies)
+- Limitations: The RAG knowledge base does not provide explicit policies or procedures related to employee housing, and I may have missed some relevant information.",0.239,,,684,1253,261,1514,0.0,0.6,0.8
+2026-06-27T15:44:40.421170,summarize all polices around employee hsouing,negative_prompting,"Answer: Information not found in internal knowledge base.
+Reasoning Summary: The provided internal RAG knowledge base does not contain any information related to employee housing policies.
+Evidence:
+- Source Type: RAG
+- Reference: None
+- Confidence: 1.0
+- Limitations: The knowledge base does not cover employee housing policies, and no relevant information is present in the provided excerpts.",0.239,,,12460,1189,80,1269,0.0,0.8,0.9
+2026-06-27T15:45:02.990464,summarize all polices around employee hsouing,structured_output,"{
+  ""answer"": ""Not found"",
+  ""reasoning_summary_educational"": ""The provided context does not contain any information about employee housing policies. The context covers various HR policies and procedures, but employee housing is not mentioned."",
+  ""evidence"": [
+    {
+      ""source_type"": ""RAG"",
+      ""reference"": ""Excerpt 1 | DECLARATION"",
+      ""confidence"": 1.0
+    },
+    {
+      ""source_type"": ""RAG"",
+      ""reference"": ""Excerpt 2 | I. A Category: (To be kept permanently)"",
+      ""confidence"": 1.0
+    },
+    {
+      ""source_type"": ""RAG"",
+      ""reference"": ""Excerpt 3 | Proforma to elicit information for Group Medical Insurance Scheme (GMIS) for IIMA employees"",
+      ""confidence"": 1.0
+    },
+    {
+      ""source_type"": ""RAG"",
+      ""reference"": ""Excerpt 4 | GROUP PERSONAL ACCIDENT INSURANCE SCHEME:"",
+      ""confidence"": 1.0
+    }
+  ],
+  ""limitations"": ""The provided context does not contain any information about employee housing policies, which is the main query.""
+}",0.239,,,12563,1163,255,1418,0.25,0.8,0.9
+2026-06-27T15:46:56.581368,summarize all policies for housing of employees,zero_shot,"Answer: The Institute provides various types of houses for staff housing, with consideration for allotment based on seniority in respective pay ranges. The rent and additional charges are decided by the Institute, and the Director has the authority to modify the rules at any time.
+
+Reasoning Summary:
+1. Identify relevant sections in the HR Policy Manual related to employee housing.
+2. Extract information on types of houses available, eligibility criteria, and consideration for allotment.
+3. Note the rules and regulations governing the use of houses, including rent and additional charges.
+4. Consider the Director's authority to modify the rules.
+
+Evidence:
+- Source Type: RAG (Internal Knowledge Base)
+- Reference: Chapter 12, HOUSES FOR STAFF (Excerpt 2), and GENERAL CONDITIONS (Excerpt 3)
+- Confidence: 0.9 (Highly confident in the accuracy of the extracted information)
+- Limitations: The policy does not provide information on the application process, waiting list, or any specific procedures for house allotment.",0.23,,,665,1186,208,1394,1.0,0.6,0.8
+2026-06-27T15:47:05.005009,summarize all policies for housing of employees,few_shot,"Here is a summarized answer based on the provided context:
+
+**Summary of Policies for Housing of Employees**
+
+The Institute provides various types of houses for staff housing, categorized as follows:
+
+1. **Type III**: Available for employees in Pay Level 11 and above, with 9 houses available.
+2. **Type II**: Available for employees in Pay Level 10, with 8 houses available.
+3. **Type IIA**: Available for employees in Pay Level 6 to 9, with 20 houses available.
+4. **Type I**: Available for employees in Group C in Pay Level 2 to 5, with 40 houses available.
+5. **Type S**: Available for employees in Group D, with 55 houses available.
+
+**General Conditions**
+
+* No inflammable material should be stored in the houses (Rule 26).
+* The allottee will be responsible for all residents of the house, including servants, abiding by these rules (Rule 27).
+* The rent payable by an employee for any type of quarter occupied by him/her is decided by the Institute from time to time (Rule 28).
+* Additional charges for actual electricity consumption and services like Conservancy, Water Supply, Road & Street Lighting, and Government Educational Cess, Municipal Tax, etc. will be deducted from the salaries of the occupants each month (Rule 28).
+* The Director's decision will be final on any question of interpretation of these rules (Rule 29).
+* The Director has the authority to modify these rules at any time (Rule 30).
+* Houses shall be taken possession of from the engineering department and surrendered to the department upon vacating them (Rule 31).
+
+**Evidence**
+
+* Source Type: RAG (Institute's HR Policy Manual 2023)
+* Reference: Chapter 12, EMPLOYEES HOUSING - RULES & REGULATIONS
+* Confidence: 1.0 (direct answer available in knowledge base)
+* Limitations: None
+
+**Reasoning Summary**
+
+The Institute provides various types of houses for staff housing, with different categories available for employees in different pay levels. The general conditions for housing include rules related to storage of inflammable materials, responsibility of allottees, rent and additional charges, interpretation of rules, and modification of rules.",0.23,,,887,1719,464,2183,0.706,0.8,0.9
+2026-06-27T15:47:20.291976,summarize all policies for housing of employees,chain_of_thought,"Answer: The Institute provides houses for staff housing, categorized into Type III, Type II, Type IIA, Type I, and Type S, with consideration for allotment based on seniority in the respective pay ranges. The rent is decided by the Institute, and additional charges are deducted from the salaries of the occupants each month.
+
+Reasoning Summary: 
+1. Identified relevant policy statements in the RAG knowledge base related to employee housing.
+2. Extracted information from Excerpt 2: HOUSES FOR STAFF and Excerpt 3: GENERAL CONDITIONS.
+3. Confirmed that the Institute has the authority to modify these rules at any time.
+4. Noted that the Director's decision will be final in case of any question of interpretation of these rules.
+
+Evidence:
+- Source Type: RAG
+- Reference: Excerpt 2: HOUSES FOR STAFF and Excerpt 3: GENERAL CONDITIONS
+- Confidence: 0.9
+- Limitations: The policy does not specify the process for applying for housing or the criteria for eligibility beyond seniority in the respective pay ranges.",0.23,,,3622,1294,223,1517,0.8,0.8,0.7
+2026-06-27T15:47:41.854974,summarize all policies for housing of employees,negative_prompting,"Answer: The Institute provides houses for staff housing, categorized into Type III, Type II, Type IIA, Type I, and Type S, available for employees in different pay levels. The allotment is based on seniority in the respective pay ranges. The rent and additional charges are decided by the Institute and deducted from the salaries of the occupants each month.
+
+Reasoning Summary: 
+1. Identify the relevant section in the HR Policy Manual related to employee housing.
+2. Extract the information about the types of houses available and the eligibility criteria for each type.
+3. Note the conditions for allotment and use of the houses.
+
+Evidence:
+- Source Type: RAG
+- Reference: Chapter 12, EMPLOYEES HOUSING - RULES & REGULATIONS
+- Confidence: 0.9
+- Limitations: The policy does not mention the process for applying for housing or the waiting period for allotment.",0.23,,,12607,1230,189,1419,1.0,0.8,0.6
+2026-06-27T15:48:03.521246,summarize all policies for housing of employees,structured_output,"{
+  ""answer"": ""The Institute provides houses for staff housing, with different types of houses available for employees in various pay levels. The allotment of houses is based on seniority in the respective pay ranges. The rent and additional charges are decided by the Institute from time to time."",
+  ""reasoning_summary_educational"": ""The Institute's housing policy is outlined in Chapter 12 of the HR Policy Manual 2023. The policy specifies the types of houses available for staff housing, the eligibility criteria for each type, and the process for allotment. The policy also outlines the general conditions for housing, including the responsibility of the allottee for all residents of the house and the payment of rent and additional charges."",
+  ""evidence"": [
+    {
+      ""source_type"": ""RAG"",
+      ""reference"": ""CHAPTER 12 - EMPLOYEES HOUSING - RULES & REGULATIONS"",
+      ""confidence"": 1.0
+    },
+    {
+      ""source_type"": ""RAG"",
+      ""reference"": ""GENERAL CONDITIONS"",
+      ""confidence"": 1.0
+    }
+  ],
+  ""limitations"": ""The policy does not provide information on the application process for housing, the waiting period for allotment, or the process for surrendering the house upon vacating it.""
+}",0.23,,,12755,1204,270,1474,0.818,0.8,0.9
+2026-06-27T16:03:59.062065,summarize all policies around employee housing,zero_shot,"Answer: The policies around employee housing include:
+- Availability of different types of houses for staff based on pay level and seniority.
+- Prohibition on storing inflammable materials in houses.
+- Responsibility of the allottee for all residents of the house, including servants.
+- Rent payable by employees, which includes additional charges for electricity consumption and services.
+- No subletting or transfer of residence without permission.
+- Accommodation of guests for up to three months with specific approval required for longer periods.
+- Liability for rent and damage to the house.
+- Maintenance of the premises and compound in a clean and hygienic condition.
+- Possession of the house to be taken from and surrendered to the engineering department.
+
+Reasoning Summary:
+1. Identify relevant sections in the RAG knowledge base related to employee housing.
+2. Extract information on the types of houses available, eligibility criteria, and rules for allotment.
+3. Note the general conditions and responsibilities of the allottee.
+4. Review the specific conditions for use and maintenance of the houses.
+5. Compile the extracted information into a comprehensive summary.
+
+Evidence:
+- Source Type: RAG
+- Reference: Excerpts 1, 2, 3, and 4
+- Confidence: 0.9 (highly confident based on the clear and specific information provided)
+- Limitations: The policies do not cover long-term guest accommodation, house renovation, or termination of housing services.",0.295,,,2515,1136,292,1428,0.556,0.8,0.9
+2026-06-27T16:04:11.114601,summarize all policies around employee housing,few_shot,"Here is a summary of the policies around employee housing:
+
+**Availability of Houses**
+    a. The Institute provides various types of houses for staff housing, including Type III, Type II, Type IIA, Type I, and Type S.
+    b. The availability of houses is based on seniority in the respective pay ranges.
+    c. The number of houses available for each type is as follows:
+        i. Type III: 9 houses
+        ii. Type II: 8 houses
+        iii. Type IIA: 20 houses
+        iv. Type I: 40 houses
+        v. Type S: 55 houses
+
+**General Conditions**
+    a. No inflammable material should be stored in the houses.
+    b. The allottee will be responsible for all residents of the house, including servants, abiding by these rules.
+    c. The rent payable by an employee for any type of quarter occupied by him/her is decided by the Institute from time to time.
+    d. Additional charges for actual electricity consumption and services like Conservancy, Water Supply, Road & Street Lighting, and Government Educational Cess, Municipal Tax, etc. will be deducted from the salaries of the occupants each month.
+    e. The Director's decision will be final on any question of interpretation of these rules.
+    f. The Director will have the authority to modify these rules at any time.
+
+**Use of Houses**
+    a. An employee shall not sublet or transfer the residence allotted to him or her, or any portion thereof.
+    b. The allottee may accommodate guests in his/her house for a period not exceeding three months. For the period exceeding three months, specific approval of the Director needs to be obtained.
+    c. The liability for rent shall commence from the date of occupation of the residence.
+    d. The employee to whom the house is allotted shall be personally responsible for the rent thereof and for any damage beyond fair wear and tear caused thereto or to services provided therein during the period for which the house is under his/her occupation.
+    e. The employee to whom the house has been allotted shall take the possession of the house from the Maintainance/Engineering Office. Likewise, at the time of vacating the house, he/she shall hand over the house to the Maintainance/Engineering Office.
+    f. An allottee shall not use the house for any purpose except for residing with his/her family and shall maintain the premises and the compound, if any, attached thereto, in a clean and hygienic condition.
+
+**Other Conditions**
+    a. Houses shall be taken possession of from the engineering department and surrendered to the department upon vacating them.
+    b. Other conditions for allotment and use of the house shall be as laid down in the Housing Agreement (see Annex) to be executed with the Institute.
+
+Reasoning Summary:
+The policies around employee housing are outlined in the Institute's rules and regulations, which cover the availability of houses, general conditions, use of houses, and other conditions. The rules provide guidelines for the allotment and use of houses, including the responsibility of the allottee, liability for rent, and maintenance of the premises.
+
+Evidence:
+- Source Type: RAG
+- Reference: [Excerpt 1 | HOUSES FOR STAFF], [Excerpt 2 | GENERAL CONDITIONS], [Excerpt 3 | GENERAL CONDITIONS]
+- Confidence: 1.0 (highly confident)
+- Limitations: None",0.295,,,1255,1669,706,2375,0.478,0.8,0.9
+2026-06-27T16:04:39.056837,summarize all policies around employee housing,chain_of_thought,"Answer: The following policies are relevant to employee housing:
+
+1. Availability of houses for staff: Houses are available for staff in different pay levels, with specific types of houses allocated to each pay level (Type III for Pay level 11 and above, Type II for Pay level 10, Type IIA for Pay level 6 to 9, Type I for Group C in Pay level 2 to 5, and Type S for Group D).
+2. Eligibility criteria: Consideration for allotment is based on seniority in the respective pay ranges.
+3. General conditions:
+	* No inflammable materials should be stored in the houses.
+	* The allottee is responsible for all residents of the house, including servants, abiding by these rules.
+	* The rent payable by an employee is decided by the Institute from time to time, with additional charges for electricity consumption and services.
+	* Houses should be taken possession of from the engineering department and surrendered to the department upon vacating them.
+4. Use of houses:
+	* An employee shall not sublet or transfer the residence allotted to him or her, or any portion thereof.
+	* The allottee may accommodate guests in his/her house for a period not exceeding three months, subject to specific approval of the Director for periods exceeding three months.
+	* The liability for rent shall commence from the date of occupation of the residence.
+	* The employee to whom the house is allotted shall be personally responsible for the rent thereof and for any damage beyond fair wear and tear caused thereto or to services provided therein during the period for which the house is under his/her occupation.
+5. Possession and maintenance:
+	* The employee to whom the house has been allotted shall take the possession of the house from the Maintainance/Engineering Office.
+	* At the time of vacating the house, he/she shall hand over the house to the Maintainance/Engineering Office.
+	* An allottee shall not use the house for any purpose except for residing with his/her family and shall maintain the premises and the compound, if any, attached thereto, in a clean and hygienic condition.
+
+Reasoning Summary: 
+1. Identified relevant policy statements precisely by searching the RAG knowledge base for keywords related to employee housing.
+2. Resolved conflicts by relying only on internal RAG policy, as there were no conflicting statements.
+3. Did not find any information on employee housing in the provided context that was not already mentioned.
+4. Returned a concise educational reasoning summary that explains the assessment and response steps.
+
+Evidence:
+- Source Type: RAG
+- Reference: Excerpts 1, 2, and 3
+- Confidence: 1.0
+- Limitations: None found.",0.295,,,4971,1244,558,1802,0.474,0.8,0.9
+2026-06-27T16:05:00.966903,summarize all policies around employee housing,negative_prompting,"Answer: Employee housing is available in different types (Type III, Type II, Type IIA, Type I, and Type S) for staff with varying pay levels and seniority. The allotment process is based on seniority in respective pay ranges. Employees are responsible for rent, utilities, and maintaining the premises. Subletting, transferring, or using the house for purposes other than residing with family is not allowed.
+
+Reasoning Summary: 
+1. Identify the types of employee housing available.
+2. Determine the eligibility criteria for each type of housing.
+3. Understand the responsibilities of employees regarding rent, utilities, and maintenance.
+4. Note the restrictions on using the house.
+
+Evidence:
+- Source Type: RAG
+- Reference: Excerpt 1 (CHAPTER 12), Excerpt 2 (GENERAL CONDITIONS), Excerpt 3 (GENERAL CONDITIONS)
+- Confidence: 0.9
+- Limitations: Information on employee housing application process, waiting list, and termination of housing services is not found in the internal knowledge base.",0.295,,,11782,1180,211,1391,0.556,0.8,0.7
+2026-06-27T16:05:27.053704,summarize all policies around employee housing,structured_output,"{
+  ""answer"": ""The following policies are applicable to employee housing at the Institute: Type III houses are available for employees in Pay level 11 and above, Type II houses for Pay Level 10, Type IIA for Pay Level 6 to 9, Type I for Group C in Pay Level 2 to 5, and Type S for Group D. The allotment is based on seniority in the respective pay ranges. Employees are responsible for all residents of the house, including servants, and must abide by the rules. The rent is decided by the Institute and additional charges are deducted from the salaries of the occupants each month. Employees cannot sublet or transfer the residence, and must obtain specific approval for guests staying beyond three months. The liability for rent commences from the date of occupation, and employees are personally responsible for the rent and any damage caused to the house or services."",
+  ""reasoning_summary_educational"": ""To summarize the policies around employee housing, we need to consider the different types of houses available, the eligibility criteria for each type, and the rules and regulations that apply to the allotment and use of the houses. This involves analyzing the information provided in the RAG knowledge base and identifying the key points that are relevant to employee housing."",
+  ""evidence"": [
+    {
+      ""source_type"": ""RAG"",
+      ""reference"": ""CHAPTER 12 - EMPLOYEES HOUSING - RULES & REGULATIONS"",
+      ""confidence"": 1.0
+    },
+    {
+      ""source_type"": ""RAG"",
+      ""reference"": ""GENERAL CONDITIONS - 26 to 31"",
+      ""confidence"": 1.0
+    },
+    {
+      ""source_type"": ""RAG"",
+      ""reference"": ""GENERAL CONDITIONS - S-1 to S-55"",
+      ""confidence"": 1.0
+    }
+  ],
+  ""limitations"": ""The policies around employee housing may be subject to change, and employees should refer to the RAG knowledge base for the most up-to-date information.""
+}",0.295,,,12051,1154,422,1576,0.643,0.8,0.9
+2026-06-27T16:06:17.162401,summarize all policies around housing,zero_shot,"Answer: The policies around housing include:
+
+1. Availability of houses for staff based on pay level and seniority.
+2. Types of houses available: Type III, Type II, Type IIA, Type I, and Type S.
+3. Rules for storing inflammable materials and responsibility of allottees.
+4. Rent and additional charges for electricity consumption and services.
+5. Authority of the Director to modify rules and interpret questions.
+6. Conditions for allotment and use of houses as per the Housing Agreement.
+7. Charges for using campus houses for social/religious purposes.
+
+Reasoning Summary:
+1. Retrieved context from RAG knowledge base with low confidence (0.10).
+2. Identified relevant excerpts related to housing policies.
+3. Extracted and summarized policies from the excerpts.
+4. Considered the limitations of the context, which may not be comprehensive.
+
+Evidence:
+- Source Type: RAG
+- Reference: Excerpts 1, 2, 4
+- Confidence: 0.10
+- Limitations: The context has low confidence, and some information may be missing or outdated.",0.103,,,741,1020,225,1245,0.714,0.6,0.8
+2026-06-27T16:06:26.781490,summarize all policies around housing,few_shot,"Here is a summary of the policies around housing:
+
+**Employee Housing**
+
+* Types of houses available for staff housing:
+  * Type III: Available for employees in Pay Level 11 and above (9 houses)
+  * Type II: Available for employees in Pay Level 10 (8 houses)
+  * Type IIA: Available for employees in Pay Level 6 to 9 (20 houses)
+  * Type I: Available for employees in Group C in Pay Level 2 to 5 (40 houses)
+  * Type S: Available for employees in Group D (55 houses)
+* Consideration for allotment: seniority in the respective pay ranges
+
+**General Conditions**
+
+* No inflammable material should be stored in the houses (Rule 26)
+* The allottee will be responsible for all residents of the house, including servants (Rule 27)
+* Rent payable by an employee is decided by the Institute from time to time, with additional charges for electricity consumption and services (Rule 28)
+* The Director's decision will be final in case of any question of interpretation of these rules (Rule 29)
+* The Director has the authority to modify these rules at any time (Rule 30)
+* Houses should be taken possession of from the engineering department and surrendered to the department upon vacating them (Rule 31)
+
+**Additional Top-up Group Mediclaim Insurance Scheme (Parent's Policy)**
+
+* This excerpt is not related to housing policies, but is included in the context.
+
+**Use of Campus Houses for Social/Religious Purposes**
+
+* The Institute may allow employees to use campus houses for social/religious purposes, with charges applicable as follows:
+  * Transit house III-series and above: ₹1000 per day
+  * II-series: ₹500 per day
+  * IIA-series: ₹500 per day
+  * I-series: ₹300 per day
+  * S-series: ₹200 per day
+
+Reasoning Summary:
+The policies around housing are outlined in the ""EMPLOYEES HOUSING - RULES & REGULATIONS"" chapter, which includes information on the types of houses available, general conditions for allotment and use of houses, and charges for using campus houses for social/religious purposes.
+
+Evidence:
+- Source Type: RAG
+- Reference: Page 1, chunk #1: Page 2, chunk #2
+- Confidence: 0.10 (low confidence due to the low confidence of the retrieved context)
+- Limitations: The knowledge base does not provide detailed information on the housing agreement (Annex) to be executed with the Institute.",0.103,,,980,1553,531,2084,0.882,0.8,0.9
+2026-06-27T16:06:51.400384,summarize all policies around housing,chain_of_thought,"Answer: The following policies are relevant to housing:
+- Houses are available for staff in different pay levels and groups, with consideration for allotment based on seniority.
+- Inflammable materials are not allowed in houses.
+- The allottee is responsible for all residents, including servants, adhering to the rules.
+- Rent and additional charges are decided by the Institute and deducted from salaries.
+- Houses can be used for social and religious purposes, with applicable charges.
+
+Reasoning Summary: 
+1. Identified relevant policy statements in Excerpt 1 (CHAPTER 12) and Excerpt 2 (GENERAL CONDITIONS) that closely relate to the user's question about housing policies.
+2. Resolved conflicts by relying on the internal RAG policy, which provides clear guidelines for housing allocation, rules, and charges.
+3. Noted that Excerpt 3 (ADDITIONAL TOP-UP GROUP MEDICLAIM INSURANCE SCHEME) and Excerpt 4 (USE OF CAMPUS HOUSES FOR SOCIAL/RELIGIOUS PURPOSES) are not directly related to housing policies.
+4. Clearly called out the limitations of the RAG knowledge base, which has a low confidence score (0.10) and may not cover all aspects of housing policies.
+
+Evidence:
+- Source Type: RAG
+- Reference: Excerpt 1 (CHAPTER 12) and Excerpt 2 (GENERAL CONDITIONS)
+- Confidence: 0.8 (based on the clear guidelines provided in the RAG policy)
+- Limitations: The RAG knowledge base has a low confidence score, and additional policies or information may be missing.",0.103,,,11942,1128,329,1457,0.8,0.8,0.9
+2026-06-27T16:07:10.646689,summarize all policies around housing,negative_prompting,"Answer: The policies around housing include:
+- Availability of different types of houses for staff based on pay level and seniority.
+- Rules for storing inflammable materials and responsibility of the allottee for all residents.
+- Rent and additional charges for electricity consumption and services.
+- Authority of the Director to modify rules and interpret questions.
+- Conditions for taking possession and surrendering houses.
+- Charges for using campus houses for social/religious purposes.
+
+Reasoning Summary: 
+1. Identify the context of housing policies.
+2. Extract relevant information from the provided excerpts.
+3. Summarize the policies around housing.
+
+Evidence:
+- Source Type: RAG
+- Reference: Excerpts 1, 2, 4
+- Confidence: 0.8
+- Limitations: The context has low confidence (0.10), and some information may be missing or outdated.",0.103,,,11592,1064,177,1241,1.0,0.7,0.9
+2026-06-27T16:07:32.423849,summarize all policies around housing,structured_output,"{
+  ""answer"": ""The policies around housing include the availability of different types of houses for staff, general conditions for allotment and use of houses, and charges for using campus houses for social/religious purposes."",
+  ""reasoning_summary_educational"": ""The policies around housing are outlined in the provided context, which includes the types of houses available for staff, the conditions for allotment and use of houses, and the charges for using campus houses for social/religious purposes. The context also mentions that consideration for allotment is based on seniority in the respective pay ranges."",
+  ""evidence"": [
+    {
+      ""source_type"": ""RAG"",
+      ""reference"": ""CHAPTER 12 - EMPLOYEES HOUSING - RULES & REGULATIONS"",
+      ""confidence"": 0.1
+    },
+    {
+      ""source_type"": ""RAG"",
+      ""reference"": ""GENERAL CONDITIONS"",
+      ""confidence"": 0.1
+    },
+    {
+      ""source_type"": ""RAG"",
+      ""reference"": ""USE OF CAMPUS HOUSES FOR SOCIAL/RELIGIOUS PURPOSES"",
+      ""confidence"": 0.1
+    }
+  ],
+  ""limitations"": ""The context has low confidence (0.10), and the policies may be subject to change or modification as per the Director's decision.""
+}",0.103,,,11700,1038,278,1316,1.0,0.6,0.8
+2026-06-27T16:09:17.923801,summarize all the policies related to housing for employees,zero_shot,"Answer: The Institute provides various types of houses for employees, with different eligibility criteria and charges. The allotment of houses is based on seniority in the respective pay ranges. Employees are responsible for adhering to the rules and regulations, including paying rent and additional charges for services. The Institute may also allow employees to use campus houses for social or religious purposes, subject to certain charges.
+
+Reasoning Summary:
+1. Identify the types of houses available for employees (Excerpt 1).
+2. Determine the eligibility criteria for each type of house (Excerpt 1).
+3. Understand the rules and regulations for employees occupying houses (Excerpt 2).
+4. Note the charges applicable for using campus houses for social or religious purposes (Excerpt 4).
+
+Evidence:
+- Source Type: RAG
+- Reference: Excerpt 1, Excerpt 2, Excerpt 4
+- Confidence: 0.9
+- Limitations: The policies do not provide information on the process for applying for housing or the specific terms and conditions of the Housing Agreement (Annex).",0.254,,,722,1025,219,1244,1.0,0.8,0.7
+2026-06-27T16:09:29.489877,summarize all the policies related to housing for employees,few_shot,"Here is a summarized answer to the user question:
+
+**Summary of Employee Housing Policies**
+
+The Institute provides various types of houses for staff housing, categorized into Type III, Type II, Type IIA, Type I, and Type S, each available for employees in specific pay ranges. The allotment of houses is based on seniority in the respective pay ranges.
+
+**Key Policies:**
+
+1. **Availability of Houses:**
+	* Type III: Available for employees in Pay Level 11 and above (9 houses)
+	* Type II: Available for employees in Pay Level 10 (8 houses)
+	* Type IIA: Available for employees in Pay Level 6 to 9 (20 houses)
+	* Type I: Available for employees in Group C in Pay Level 2 to 5 (40 houses)
+	* Type S: Available for employees in Group D (55 houses)
+2. **General Conditions:**
+	* No inflammable material should be stored in the houses.
+	* The allottee will be responsible for all residents of the house, including servants.
+	* Rent and additional charges (electricity, conservancy, water supply, etc.) will be deducted from the salaries of the occupants each month.
+3. **Usage of Houses:**
+	* Houses shall be taken possession of from the engineering department and surrendered to the department upon vacating them.
+	* Other conditions for allotment and use of the house shall be as laid down in the Housing Agreement (see Annex).
+4. **Use of Campus Houses for Social/Religious Purposes:**
+	* The Institute may allow employees to use campus houses for social/religious purposes.
+	* Charges applicable for the use of the facility will be as follows:
+		+ Transit house III-series & above: ₹1000 per day
+		+ II-series: ₹500 per day
+		+ IIA-series: ₹500 per day
+		+ I-series: ₹300 per day
+		+ S-series: ₹200 per day
+
+**Reasoning Summary:**
+
+1. Gathered information from the provided excerpts on employee housing policies.
+2. Identified key policies related to housing, including availability of houses, general conditions, usage of houses, and use of campus houses for social/religious purposes.
+3. Summarized the policies in a concise manner.
+
+**Evidence:**
+
+- Source Type: RAG (Internal Knowledge Base)
+- Reference: Excerpts 1, 2, 3, and 4
+- Confidence: 1.0 (high confidence in the accuracy of the information)
+- Limitations: None (all relevant information was available in the provided excerpts)",0.254,,,1154,1558,544,2102,0.8,0.8,0.9
+2026-06-27T16:09:40.767512,summarize all the policies related to housing for employees,chain_of_thought,"Answer: The Institute provides various types of houses for staff housing, with different eligibility criteria based on pay levels and seniority. The rent and additional charges for electricity consumption and services are decided by the Institute and deducted from the salaries of the occupants. The Director has the authority to modify these rules at any time.
+
+Reasoning Summary: 
+1. Identified relevant policy statements related to housing for employees in the RAG knowledge base.
+2. Resolved conflicts by relying only on internal RAG policy.
+3. Found relevant information in Excerpt 1 (CHAPTER 12) and Excerpt 2 (GENERAL CONDITIONS).
+
+Evidence:
+- Source Type: RAG
+- Reference: Excerpt 1 (CHAPTER 12) and Excerpt 2 (GENERAL CONDITIONS)
+- Confidence: 0.9
+- Limitations: The policy does not provide information on the application process, waiting list, or any specific rules for maintenance or repairs of the houses.
+
+Note: The policy does not explicitly mention the term ""housing for employees"" but rather ""houses for staff"" which is assumed to be the same.",0.254,,,1888,1133,222,1355,1.0,0.8,0.6
+2026-06-27T16:10:02.035227,summarize all the policies related to housing for employees,negative_prompting,"Answer: Employees can apply for different types of houses based on their pay level and seniority, with specific rules and regulations for each type. They are responsible for following general conditions such as not storing inflammable materials and paying rent and additional charges. They can also use campus houses for social or religious purposes, but need to pay applicable charges.
+
+Reasoning Summary:
+1. Identify the types of houses available for employees based on pay level and seniority.
+2. Determine the rules and regulations for each type of house.
+3. Understand the general conditions that employees must follow.
+4. Find out if there are any additional uses for campus houses.
+
+Evidence:
+- Source Type: RAG
+- Reference: Excerpt 1 (CHAPTER 12), Excerpt 2 (GENERAL CONDITIONS), Excerpt 4 (USE OF CAMPUS HOUSES FOR SOCIAL/RELIGIOUS PURPOSES)
+- Confidence: 0.9
+- Limitations: Information about the housing agreement (Annex) is not provided in the given context.",0.254,,,11700,1069,208,1277,1.0,0.7,0.8
+2026-06-27T16:10:25.431874,summarize all the policies related to housing for employees,structured_output,"{
+  ""answer"": ""The Institute provides various types of houses for staff housing, with different eligibility criteria and availability. The rent and additional charges are decided by the Institute and deducted from the salaries of the occupants. The Director has the authority to modify these rules at any time. Employees are responsible for all residents of the house, including servants, and must abide by the rules."",
+  ""reasoning_summary_educational"": ""The policies related to housing for employees are outlined in the Institute's rules and regulations. The rules specify the types of houses available, the eligibility criteria, and the charges applicable. The Director has the authority to modify these rules, and employees are responsible for adhering to the rules and regulations."",
+  ""evidence"": [
+    {
+      ""source_type"": ""RAG"",
+      ""reference"": ""CHAPTER 12 - EMPLOYEES HOUSING - RULES & REGULATIONS"",
+      ""confidence"": 1.0
+    },
+    {
+      ""source_type"": ""RAG"",
+      ""reference"": ""GENERAL CONDITIONS"",
+      ""confidence"": 1.0
+    },
+    {
+      ""source_type"": ""RAG"",
+      ""reference"": ""USE OF CAMPUS HOUSES FOR SOCIAL/RELIGIOUS PURPOSES"",
+      ""confidence"": 1.0
+    }
+  ],
+  ""limitations"": ""The policies may be subject to change, and employees should refer to the Institute's rules and regulations for the most up-to-date information.""
+}",0.254,,,10652,1043,305,1348,0.588,0.8,0.9
+2026-06-27T16:15:47.510228,summarize all policies for employee housing,zero_shot,"Answer: The policies for employee housing include:
+
+1. Availability of houses for staff based on pay level and seniority.
+2. Types of houses available (Type III, Type II, Type IIA, Type I, and Type S).
+3. Prohibition of storing inflammable materials in houses.
+4. Responsibility of the allottee for all residents and servants.
+5. Rent payable by employees, including additional charges for electricity consumption and services.
+6. Interpretation of rules by the Director.
+7. Modification of rules by the Director.
+8. Possession and surrender of houses to the engineering department.
+9. Conditions for allotment and use of houses as per the Housing Agreement.
+10. Prohibition of subletting or transferring residences.
+11. Accommodation of guests for a period not exceeding three months.
+12. Liability for rent and damage to houses.
+13. Responsibility of employees for maintaining the premises and compound.
+
+Reasoning Summary: 
+1. Identify the relevant sections of the RAG knowledge base related to employee housing.
+2. Extract the policies and rules mentioned in these sections.
+3. Organize the policies into a clear and concise list.
+
+Evidence:
+- Source Type: RAG
+- Reference: Excerpts 1, 2, and 4
+- Confidence: 0.9 (highly confident due to the clear and specific policies mentioned)
+- Limitations: The policies do not mention any specific procedures for applying for housing or the criteria for eligibility beyond pay level and seniority.",0.317,,,2530,1136,306,1442,0.667,0.8,0.9
+2026-06-27T16:15:59.520788,summarize all policies for employee housing,few_shot,"Here is a summarized answer based on the provided context:
+
+**Employee Housing Policies**
+
+### Availability of Houses
+
+* Houses are available for staff in different pay levels:
+	+ Type III: Pay level 11 and above (9 houses)
+	+ Type II: Pay level 10 (8 houses)
+	+ Type IIA: Pay level 6 to 9 (20 houses)
+	+ Type I: Group C, pay level 2 to 5 (40 houses)
+	+ Type S: Group D (55 houses)
+* Houses are allocated based on seniority in the respective pay ranges.
+
+### General Conditions
+
+* No inflammable materials should be stored in the houses.
+* The allottee is responsible for all residents, including servants, and must abide by the rules.
+* Rent is decided by the Institute and may change over time.
+* Additional charges for electricity, services, and taxes will be deducted from the salaries of the occupants.
+* The Director's decision is final in case of any interpretation of the rules.
+* The Director can modify the rules at any time.
+* Houses must be taken possession of from the engineering department and surrendered upon vacating.
+
+### Specific Conditions
+
+* An employee cannot sublet or transfer the residence allotted to them.
+* Guests can be accommodated for up to three months, but specific approval from the Director is required for longer periods.
+* Liability for rent commences from the date of occupation.
+* The employee is personally responsible for the rent and any damage caused to the house or services.
+* The employee must take possession of the house from the maintenance/ engineering office and hand it over upon vacating.
+
+### Miscellaneous
+
+* Houses can be used only for residing with the family and must be maintained in a clean and hygienic condition.
+* An allottee must not use the house for any purpose other than residing with their family.
+
+**Reasoning Summary:**
+The reasoning summary involves identifying the relevant sections of the knowledge base that pertain to employee housing policies. The main sections are the availability of houses, general conditions, specific conditions, and miscellaneous rules. The summary is then compiled by extracting the key points from each section.
+
+**Evidence:**
+- Source Type: RAG
+- Reference: Excerpt 1 (CHAPTER 12), Excerpt 2 (GENERAL CONDITIONS), Excerpt 4 (GENERAL CONDITIONS)
+- Confidence: 1.0 (highly confident in the accuracy of the information)
+- Limitations: The knowledge base does not provide detailed information on the housing agreement (Annex) or the specific rules for each type of house.",0.317,,,1188,1669,523,2192,0.654,0.8,0.9
+2026-06-27T16:16:21.695165,summarize all policies for employee housing,chain_of_thought,"Answer: The following policies are relevant to employee housing:
+
+1. Availability of houses for staff: Houses are available for staff in different pay levels, with specific types of houses allocated to each pay level (Type III for pay level 11 and above, Type II for pay level 10, Type IIA for pay level 6 to 9, Type I for Group C in pay level 2 to 5, and Type S for Group D).
+2. Eligibility criteria: Consideration for allotment is seniority in the respective pay ranges.
+3. General conditions:
+	* No inflammable material should be stored in the houses (Rule 26).
+	* The allottee is responsible for all residents of the house, including servants, abiding by these rules (Rule 27).
+	* The rent payable by an employee is decided by the Institute from time to time, with additional charges for electricity consumption and services (Rule 28).
+	* The Director's decision is final on any question of interpretation of these rules (Rule 29).
+	* The Director has the authority to modify these rules at any time (Rule 30).
+	* Houses should be taken possession of from the engineering department and surrendered to the department upon vacating them (Rule 31).
+4. Other conditions:
+	* An employee shall not sublet or transfer the residence allotted to him or her, or any portion thereof (Rule 14).
+	* The allottee may accommodate guests in the house for a period not exceeding three months, with specific approval of the Director needed for periods exceeding three months (Rule 15).
+	* The liability for rent shall commence from the date of occupation of the residence (Rule 16).
+	* The employee to whom the house is allotted shall be personally responsible for the rent thereof and for any damage beyond fair wear and tear caused thereto or to services provided therein during the period for which the house is under his/her occupation (Rule 17).
+	* The employee to whom the house has been allotted shall take the possession of the house from the Maintainance/Engineering Office and hand over the house to the Maintainance/Engineering Office at the time of vacating the house (Rule 18).
+	* An allottee shall not use the house for any purpose except for residing with his/her family and shall maintain the premises and the compound, if any, attached thereto, in a clean and hygienic condition (Rule 19).
+
+Reasoning Summary: 
+1. Identified relevant policy statements precisely by searching the RAG knowledge base for keywords related to employee housing.
+2. Resolved conflicts by relying only on internal RAG policy, as there were no conflicting statements.
+3. Did not find any information on employee housing in Excerpt 3 (Proforma to elicit information for Group Medical Insurance Scheme for IIMA employees).
+4. Returned a concise educational reasoning summary that explains the assessment and response steps.
+
+Evidence:
+- Source Type: RAG
+- Reference: Excerpt 1 (CHAPTER 12), Excerpt 2 (GENERAL CONDITIONS), Excerpt 4 (GENERAL CONDITIONS)
+- Confidence: 0.9 (highly confident in the accuracy of the response)
+- Limitations: No information on employee housing in Excerpt 3 (Proforma to elicit information for Group Medical Insurance Scheme for IIMA employees).",0.317,,,1122,1244,679,1923,0.52,0.8,0.9
+2026-06-27T16:16:44.878365,summarize all policies for employee housing,negative_prompting,"Answer: Employee housing is available in different types (Type III, Type II, Type IIA, Type I, and Type S) for staff with varying pay levels and seniority. Allotment is based on seniority in respective pay ranges. Rules and regulations include no inflammable materials, responsibility for all residents, rent payment, and maintenance of the premises.
+
+Reasoning Summary: 
+1. Identify available types of houses for staff housing.
+2. Determine the eligibility criteria for each type of house.
+3. List the general conditions and rules for employee housing.
+
+Evidence:
+- Source Type: RAG
+- Reference: Excerpt 1 (CHAPTER 12), Excerpt 2 (GENERAL CONDITIONS), Excerpt 4 (GENERAL CONDITIONS)
+- Confidence: 0.9
+- Limitations: Information about the application process, waiting list, and any additional fees or charges beyond electricity consumption and services is not found in the internal knowledge base.",0.317,,,13790,1180,192,1372,1.0,0.8,0.7
+2026-06-27T16:17:15.084246,summarize all policies for employee housing,structured_output,"{
+  ""answer"": ""The following policies are applicable to employee housing at IIMA: \n\nTypes of houses available: Type III, Type II, Type IIA, Type I, Type S\n\nEligibility: Type III for Pay level 11 and above, Type II for Pay level 10, Type IIA for Pay level 6 to 9, Type I for Group C in Pay level 2 to 5, Type S for Group D\n\nGeneral conditions: No inflammable materials, responsibility for all residents, rent payable by employee, additional charges for electricity and services, Director's decision on interpretation, modification of rules, possession and surrender of houses\n\nOther conditions: No subletting or transfer, accommodation of guests, liability for rent, damage to property, maintenance of premises"",
+  ""reasoning_summary_educational"": ""To summarize the policies for employee housing at IIMA, we need to consider the types of houses available, the eligibility criteria for each type, and the general conditions that apply to all employees. The types of houses available are Type III, Type II, Type IIA, Type I, and Type S, each with its own eligibility criteria. The general conditions include no inflammable materials, responsibility for all residents, rent payable by the employee, additional charges for electricity and services, and the Director's decision on interpretation and modification of rules. Other conditions include no subletting or transfer, accommodation of guests, liability for rent, damage to property, and maintenance of premises."",
+  ""evidence"": [
+    {
+      ""source_type"": ""RAG"",
+      ""reference"": ""CHAPTER 12 - EMPLOYEES HOUSING - RULES & REGULATIONS"",
+      ""confidence"": 1.0
+    },
+    {
+      ""source_type"": ""RAG"",
+      ""reference"": ""GENERAL CONDITIONS"",
+      ""confidence"": 1.0
+    },
+    {
+      ""source_type"": ""RAG"",
+      ""reference"": ""Proforma to elicit information for Group Medical Insurance Scheme (GMIS) for IIMA employees"",
+      ""confidence"": 0.5
+    }
+  ],
+  ""limitations"": ""The policies may be subject to change, and additional information may be required for a comprehensive understanding of the employee housing policies at IIMA.""
+}",0.317,,,13146,1154,475,1629,0.438,0.8,0.9
+2026-06-27T16:21:42.645287,summarize all policies around swimming,zero_shot,"Answer: Not found
+Reasoning Summary : The provided context does not contain any information related to swimming policies.
+Evidence:
+- Source Type: RAG
+- Reference: None
+- Confidence: 1.0
+- Limitations: The context only contains excerpts related to HR policies, promotion, declaration, and additional top-up group mediclaim insurance scheme, but does not mention swimming.",0.0,,,603,914,80,994,0.0,0.8,0.9
+2026-06-27T16:21:45.549788,summarize all policies around swimming,few_shot,"I don't have the answer from the knowledge base to summarize for you.
+Reasoning Summary : 
+- The knowledge base does not contain any information related to swimming policies.
+- The provided context only includes excerpts related to promotion, declaration, additional top-up group mediclaim insurance scheme, and amendment to the policy.
+- There is no mention of swimming or any related policies in the provided context.
+
+Evidence:
+- Source Type: RAG
+- Reference: No reference in knowledge base
+- Confidence: 0.00
+- Limitations: The knowledge base does not contain any information related to swimming policies.",0.0,,,375,1447,123,1570,0.0,0.8,0.9
+2026-06-27T16:21:47.338209,summarize all policies around swimming,chain_of_thought,"Answer: Not found
+Reasoning Summary : The provided RAG knowledge base does not contain any information related to swimming policies.
+Evidence:
+- Source Type: RAG
+- Reference: None
+- Confidence: 1.0
+- Limitations: The RAG knowledge base does not cover policies related to swimming, recreation, or leisure activities.",0.0,,,523,1022,71,1093,0.0,0.8,0.9
+2026-06-27T16:21:49.433179,summarize all policies around swimming,negative_prompting,"Answer: Information not found in internal knowledge base
+Reasoning Summary: The provided context does not contain any information related to swimming policies.
+Evidence:
+- Source Type: RAG
+- Reference: None
+- Confidence: 1.0
+- Limitations: The context only contains excerpts related to HR policies, promotion, declaration, and additional top-up group mediclaim insurance scheme, but does not mention swimming.",0.0,,,460,958,85,1043,0.0,0.0,0.5
+2026-06-27T16:22:05.959879,summarize all policies around swimming,structured_output,"{
+  ""answer"": ""No policies around swimming were found in the provided context."",
+  ""reasoning_summary_educational"": ""The provided context does not contain any information related to swimming policies. The context includes excerpts on HR policies, officer requisition and recruitment, promotion, declaration, additional top-up group mediclaim insurance scheme, and amendment to the policy, but none of these excerpts mention swimming."",
+  ""evidence"": [
+    {
+      ""source_type"": ""RAG"",
+      ""reference"": ""Excerpt 1, Excerpt 2, Excerpt 3, Excerpt 4"",
+      ""confidence"": 0.0
+    }
+  ],
+  ""limitations"": ""The context has low confidence (0.00) and may not be entirely accurate. Treat any citations from this context with caution.""
+}",0.0,,,9691,932,170,1102,0.0,0.8,0.9
+2026-06-27T16:27:14.468496,summarize all the policies around employee housing facility,zero_shot,"Answer: The employee housing facility policies include:
+
+1. Availability of houses for staff based on pay level and seniority.
+2. Types of houses available: Type III, Type II, Type IIA, Type I, and Type S.
+3. Rent and additional charges for electricity consumption and services.
+4. Responsibility of the allottee for all residents, including servants.
+5. Prohibition of storing inflammable materials in houses.
+6. No subletting or transferring of residence without permission.
+7. Guest accommodation for a maximum duration of one week or with approval.
+8. Personal responsibility for rent and damage to the house.
+9. Maintenance of the premises and compound in a clean and hygienic condition.
+10. Prohibition of improper use of the house, including unauthorized additions or alterations.
+
+Reasoning Summary:
+1. Identify the relevant sections of the RAG knowledge base related to employee housing.
+2. Extract the policies and rules governing employee housing.
+3. Organize the policies into categories, such as availability, rent, and responsibilities.
+4. Summarize the key points of each policy.
+
+Evidence:
+- Source Type: RAG
+- Reference: Excerpts 1, 2, 3, and 4
+- Confidence: 0.9 (highly confident due to clear and specific policies)
+- Limitations: The policies do not cover long-term guest accommodation or parking arrangements for employees.",0.327,,,907,1325,288,1613,0.7,0.8,0.9
+2026-06-27T16:27:23.493663,summarize all the policies around employee housing facility,few_shot,"Here is a summary of the policies around employee housing facility:
+
+**Eligibility and Allotment**
+
+* Houses are available for staff in different pay levels (Type III, II, IIA, I, and S)
+* Allotment is based on seniority in the respective pay ranges
+* Specific houses are available for employees in Group C and D
+
+**General Conditions**
+
+* No inflammable material should be stored in the houses
+* The allottee is responsible for all residents of the house, including servants
+* Rent is decided by the Institute and additional charges are deducted from the salaries of the occupants
+* The Director's decision is final in case of any interpretation of the rules
+* The Director has the authority to modify the rules at any time
+
+**Agreement for Permissive User**
+
+* The employee cannot sublet or transfer the residence allotted to them
+* Only family members are allowed to stay in the campus house
+* Guests can be accommodated for a maximum duration of one week with approval of the CAO/Director and issue of Security Pass
+* The employee is personally responsible for the rent and any damage caused to the house
+* The employee should maintain the premises and compound in a clean and hygienic condition
+* The employee should not use the house for any purpose other than residing with their family
+
+**Additional Conditions**
+
+* An employee cannot sublet or transfer the residence allotted to them
+* The allottee may accommodate guests for a period not exceeding three months with specific approval of the Director
+* The liability for rent commences from the date of occupation of the residence
+* The employee is personally responsible for the rent and any damage caused to the house
+* The employee should take possession of the house from the Maintainance/Engineering Office and hand over the house to the office at the time of vacating
+
+Reasoning Summary:
+The policies around employee housing facility are outlined in the RAG knowledge base. The policies cover eligibility and allotment, general conditions, agreement for permissive user, and additional conditions. The policies aim to ensure that employees use the housing facility responsibly and maintain the premises in a clean and hygienic condition.
+
+Evidence:
+- Source Type: RAG
+- Reference: Excerpt 1 (CHAPTER 12), Excerpt 2 (GENERAL CONDITIONS), Excerpt 3 (Agreement for Permissive User), Excerpt 4 (GENERAL CONDITIONS)
+- Confidence: 1.0 (highly confident)
+- Limitations: None",0.327,,,1244,1858,504,2362,0.412,0.8,0.9
+2026-06-27T16:27:48.233032,summarize all the policies around employee housing facility,chain_of_thought,"Answer: The employee housing facility policies include the following key points:
+- Availability of houses for staff based on pay level and seniority.
+- Types of houses available: Type III, Type II, Type IIA, Type I, and Type S.
+- Rent payable by employees is decided by the Institute and includes additional charges for electricity consumption and services.
+- Employees are responsible for maintaining the premises and compound in a clean and hygienic condition.
+- Subletting or transferring of residence is not allowed.
+- Guests can be accommodated for a maximum duration of one week (or three months with specific approval) and must have a Security Pass.
+- Employees are personally responsible for rent and any damage caused to the house or services.
+- Houses must be taken possession of from the engineering department and surrendered upon vacating.
+
+Reasoning Summary: 
+1. Identified relevant policy statements in Excerpts 1, 2, 3, and 4 of the RAG knowledge base.
+2. Resolved conflicts by relying on internal RAG policy, prioritizing specific and detailed information.
+3. Called out missing information on specific details such as house allocation process and maintenance responsibilities.
+4. Returned a concise educational reasoning summary that explains the assessment and response steps.
+
+Evidence:
+- Source Type: RAG
+- Reference: Excerpts 1, 2, 3, and 4
+- Confidence: 0.9 (highly confident in the accuracy of the response)
+- Limitations: Specific details on house allocation process and maintenance responsibilities are not explicitly stated in the provided RAG knowledge base.",0.327,,,11795,1433,323,1756,0.556,0.8,0.9
+2026-06-27T16:28:16.017393,summarize all the policies around employee housing facility,negative_prompting,"Answer: The employee housing facility has the following policies:
+- Types of houses available for staff housing: Type III, Type II, Type IIA, Type I, and Type S.
+- Houses are allocated based on seniority in the respective pay ranges.
+- Rent is decided by the Institute and includes additional charges for electricity consumption and services.
+- Employees are responsible for maintaining the premises and compound in a clean and hygienic condition.
+- Subletting or transferring the residence is not allowed.
+- Guests can be accommodated for a maximum duration of one week or with approval from the CAO/Director.
+- Employees are personally responsible for the rent and any damage caused to the house.
+- Houses can be taken possession of from the engineering department and surrendered upon vacating.
+
+Reasoning Summary: 
+1. Identify the types of houses available for staff housing.
+2. Determine the criteria for allocating houses.
+3. Understand the rent structure and additional charges.
+4. Review the rules for maintaining the premises and compound.
+5. Check the policies for subletting or transferring the residence.
+6. Identify the rules for accommodating guests.
+7. Review the liability for rent and damage.
+8. Understand the process for taking possession and surrendering the house.
+
+Evidence:
+- Source Type: RAG
+- Reference: Excerpt 1 (CHAPTER 12), Excerpt 2 (GENERAL CONDITIONS), Excerpt 3 (Agreement for Permissive User), Excerpt 4 (GENERAL CONDITIONS)
+- Confidence: 1.0
+- Limitations: None found.",0.327,,,14880,1369,315,1684,0.75,0.8,0.9
+2026-06-27T16:28:40.293323,summarize all the policies around employee housing facility,structured_output,"{
+  ""answer"": ""The policies around employee housing facility include the types of houses available, eligibility criteria, rent payment, and usage rules."",
+  ""reasoning_summary_educational"": ""The policies are outlined in the RAG knowledge base, specifically in Chapters 12 and 4. The types of houses available are Type III, Type II, Type IIA, Type I, and Type S, each with specific eligibility criteria based on pay level and group. The rent payment is decided by the Institute and includes additional charges for electricity consumption and services. The usage rules include prohibitions on subletting, unauthorized additions or alterations, and improper use of the house."",
+  ""evidence"": [
+    {
+      ""source_type"": ""RAG"",
+      ""reference"": ""CHAPTER 12 - EMPLOYEES HOUSING - RULES & REGULATIONS"",
+      ""confidence"": 1.0
+    },
+    {
+      ""source_type"": ""RAG"",
+      ""reference"": ""CHAPTER 4 - GENERAL CONDITIONS"",
+      ""confidence"": 1.0
+    }
+  ],
+  ""limitations"": ""The policies may be subject to change based on the Director's discretion, as stated in the RAG knowledge base.""
+}",0.327,,,13808,1343,253,1596,0.727,0.8,0.9
+2026-06-27T16:29:21.057593,summarize all policies around gyms,zero_shot,"Answer: There is no specific policy mentioned in the provided context regarding gyms. However, there is a mention of ""fitness centres"" maintained by the Sports and Recreation Activity (SARA) Committee.
+
+Reasoning Summary:
+1. The context is retrieved from the RAG knowledge base with low confidence (0.00).
+2. The provided context is searched for policies related to gyms.
+3. The SARA Committee's activities are reviewed, and it is found that they maintain fitness centres.
+4. However, there is no specific policy mentioned regarding gyms.
+
+Evidence:
+- Source Type: RAG
+- Reference: Excerpt 2 | SARA COMMITTEE
+- Confidence: 0.5 (The context mentions fitness centres, but it is not explicitly stated as a gym policy.)
+- Limitations: The context does not provide a clear policy on gyms, and the confidence score is low due to the low confidence of the retrieved context.",0.0,,,761,1355,193,1548,0.0,0.6,0.8
+2026-06-27T16:29:28.055362,summarize all policies around gyms,few_shot,"I don't have the answer from knowledge base to summarize for you.
+Reasoning Summary : 
+- The knowledge base has information about the SARA committee, which maintains the fitness centres at the New Campus and the Old Campus.
+- However, there is no specific information about the policies around gyms.
+
+Evidence:
+- Source Type: RAG
+- Reference: No reference in knowledge base
+- Confidence: 0.00
+- Limitations: The knowledge base has information about the SARA committee, but it does not provide specific policies around gyms.",0.0,,,632,1888,113,2001,0.0,0.5,0.8
+2026-06-27T16:29:52.554338,summarize all policies around gyms,chain_of_thought,"Answer: There is no specific policy statement directly related to ""gyms"" in the provided RAG knowledge base.
+
+Reasoning Summary: 
+I followed the instructions to identify relevant policy statements precisely, closest to the user's question. I searched through the provided RAG knowledge base and found that the term ""gym"" or ""fitness centre"" is mentioned in Excerpt 2, but it is not a standalone policy statement. The context is related to the Sports and Recreation Activity Committee (SARA) maintaining fitness centres and charging a nominal membership fee for usage. However, this does not constitute a policy statement specifically around gyms.
+
+Evidence:
+- Source Type: RAG
+- Reference: Excerpt 2
+- Confidence: 0.8 (I am 80% confident that there is no specific policy statement directly related to ""gyms"")
+- Limitations: The RAG knowledge base does not provide a comprehensive policy statement on gyms, and the mention of fitness centres is part of a larger context related to the SARA committee.",0.0,,,16126,1463,212,1675,0.0,0.8,0.9
+2026-06-27T16:30:13.843860,summarize all policies around gyms,negative_prompting,"Answer: The gym policy is not explicitly mentioned in the provided internal knowledge base.
+Reasoning Summary : The provided context does not contain any information about gym policies. It mentions the Sports and Recreation Activity Committee (SARA) which maintains the fitness centres, but it does not provide details about gym policies.
+Evidence:
+- Source Type: RAG
+- Reference: Excerpt 2 | SARA COMMITTEE
+- Confidence: 0.8
+- Limitations: The context does not provide information about gym policies, but it mentions the SARA committee which might be related to gym facilities.",0.0,,,14670,1399,120,1519,0.0,0.6,0.8
+2026-06-27T16:30:34.888883,summarize all policies around gyms,structured_output,"{
+  ""answer"": ""There is no specific policy mentioned for gyms in the provided context."",
+  ""reasoning_summary_educational"": ""The provided context mentions the SARA Committee, which maintains the fitness centres at the New Campus and the Old Campus. However, it does not provide any specific policies or details about the gym facilities. The context only mentions a nominal membership fee for the usage of fitness centres."",
+  ""evidence"": [
+    {
+      ""source_type"": ""RAG"",
+      ""reference"": ""Excerpt 2 | SARA COMMITTEE"",
+      ""confidence"": 0.0
+    }
+  ],
+  ""limitations"": ""The provided context has low confidence (0.00) and may not be entirely accurate. Treat any citations from this context with caution.""
+}",0.0,,,14782,1373,163,1536,0.0,0.8,0.9
+2026-06-27T16:32:25.198432,summarize all policies around housing for employees,zero_shot,"Answer: The policies around housing for employees include:
+- Availability of different types of houses for staff based on pay level (Type III, Type II, Type IIA, Type I, and Type S).
+- Consideration for allotment based on seniority in the respective pay ranges.
+- Prohibition of storing inflammable materials in houses.
+- Responsibility of the allottee for all residents of the house, including servants.
+- Rent payable by employees for any type of quarter occupied by them, decided by the Institute from time to time.
+- Additional charges for actual electricity consumption and services like Conservancy, Water Supply, Road & Street Lighting, and Government Educational Cess.
+- Deduction of these charges from the salaries of the occupants each month.
+- Possession of houses to be taken from the engineering department and surrendered to the department upon vacating them.
+- Use of campus houses for social/religious purposes, with applicable charges per day.
+- Coverage under the Group Personal Accident Insurance Scheme for faculty members and staff.
+
+Reasoning Summary:
+1. Identify the relevant sections of the RAG knowledge base related to employee housing.
+2. Extract the policies and rules related to employee housing from the identified sections.
+3. Organize the extracted policies and rules into a clear and concise summary.
+
+Evidence:
+- Source Type: RAG
+- Reference: Excerpts 1, 2, 3, and 4
+- Confidence: 0.9 (highly confident in the accuracy of the extracted policies and rules)
+- Limitations: The policies and rules may not be comprehensive or up-to-date, and may not cover all aspects of employee housing.",0.254,,,835,1094,333,1427,0.8,0.8,0.9
+2026-06-27T16:32:33.653838,summarize all policies around housing for employees,few_shot,"Here is a summary of the policies around housing for employees:
+
+**Availability of Houses for Staff**
+
+* The Institute provides various types of houses for staff housing, categorized into:
+	+ Type III: Available for employees in Pay Level 11 and above (9 houses)
+	+ Type II: Available for employees in Pay Level 10 (8 houses)
+	+ Type IIA: Available for employees in Pay Level 6 to 9 (20 houses)
+	+ Type I: Available for employees in Group C in Pay Level 2 to 5 (40 houses)
+	+ Type S: Available for employees in Group D (55 houses)
+* Allotment is based on seniority in the respective pay ranges.
+
+**General Conditions**
+
+* No inflammable material should be stored in the houses (Rule 26)
+* The allottee is responsible for all residents of the house, including servants, abiding by these rules (Rule 27)
+* Rent and additional charges (electricity, conservancy, water supply, etc.) are deducted from the salaries of the occupants each month (Rule 28)
+* The Director's decision is final in case of any interpretation of these rules (Rule 29)
+* The Director has the authority to modify these rules at any time (Rule 30)
+* Houses should be taken possession of from the engineering department and surrendered to the department upon vacating them (Rule 31)
+
+**Use of Campus Houses for Social/Religious Purposes**
+
+* The Institute may allow employees to use campus houses for social/religious purposes
+* Charges applicable for the use of the facility are as follows:
+	+ Transit house III-series and above: ₹1000 per day
+	+ II-series: ₹500 per day
+	+ IIA-series: ₹500 per day
+	+ I-series: ₹300 per day
+	+ S-series: ₹200 per day
+
+**Evidence**
+
+* Source Type: RAG (Internal Knowledge Base)
+* Reference: Excerpts 1, 2, 3, and 4
+* Confidence: 1.0 (highly confident)
+* Limitations: None
+
+Reasoning Summary:
+
+1. Gathered information from Excerpts 1, 2, 3, and 4 in the RAG knowledge base.
+2. Identified relevant policies and rules related to housing for employees.
+3. Summarized the policies and rules in a clear and concise manner.
+4. Provided evidence and confidence level for the answer.",0.254,,,1183,1627,507,2134,0.714,0.8,0.9
+2026-06-27T16:32:56.604601,summarize all policies around housing for employees,chain_of_thought,"Answer: The following policies are relevant to housing for employees:
+- Type III houses are available for employees in Pay level 11 and above.
+- Type II houses are available for employees in Pay level 10.
+- Type IIA houses are available for employees in Pay level 6 to 9.
+- Type I houses are available for employees in Group C in Pay level 2 to 5.
+- Type S houses are available for employees in Group D.
+- The rent payable by an employee for any type of quarter occupied by him/her is decided by the Institute from time to time.
+- Additional charges for actual electricity consumption and services like Conservancy, Water Supply, Road & Street Lighting, and Government Educational Cess, Municipal Tax, etc. will be deducted from the salaries of the occupants each month.
+- Houses shall be taken possession of from the engineering department and surrendered to the department upon vacating them.
+- The Institute may allow the employees to use campus houses for social /religious purposes, with applicable charges per day.
+
+Reasoning Summary: 
+1. Identified relevant policy statements precisely by searching the RAG knowledge base for keywords related to employee housing.
+2. Resolved conflicts by relying only on internal RAG policy, as there were no conflicting statements found.
+3. Noted that the RAG knowledge base does not provide information on the specific amenities or services provided in the employee housing facilities.
+4. Returned a concise educational reasoning summary that explains the assessment and response steps.
+
+Evidence:
+- Source Type: RAG
+- Reference: Excerpt 1 (CHAPTER 12), Excerpt 2 (GENERAL CONDITIONS), Excerpt 3 (USE OF CAMPUS HOUSES FOR SOCIAL/RELIGIOUS PURPOSES)
+- Confidence: 0.9 (highly confident in the accuracy of the response)
+- Limitations: The RAG knowledge base does not provide information on the specific amenities or services provided in the employee housing facilities.",0.254,,,7026,1202,392,1594,0.778,0.8,0.9
+2026-06-27T16:33:23.749321,summarize all policies around housing for employees,negative_prompting,"Answer: The Institute provides different types of houses for employees based on their pay level, and there are rules and regulations for their use.
+
+Reasoning Summary: 
+1. Identify the types of houses available for employees based on their pay level.
+2. Determine the rules and regulations for the use of these houses.
+3. Consider any additional charges or conditions for occupying these houses.
+
+Evidence:
+- Source Type: RAG
+- Reference: CHAPTER 12, HOUSES FOR STAFF
+- Confidence: 0.9
+- Limitations: Information about the housing agreement (Annex) is not provided in the given context.
+
+Detailed Breakdown:
+- The Institute provides different types of houses for employees based on their pay level: Type III, Type II, Type IIA, Type I, and Type S.
+- The rules and regulations for the use of these houses include:
+  - No inflammable material should be stored in the houses (General Conditions, rule 26).
+  - The allottee will be responsible for all residents of the house, including servants (General Conditions, rule 27).
+  - The rent payable by an employee is decided by the Institute from time to time, and additional charges will be deducted from their salaries (General Conditions, rule 28).
+  - The Director's decision will be final in case of any question of interpretation of these rules (General Conditions, rule 29).
+  - The Director has the authority to modify these rules at any time (General Conditions, rule 30).
+  - Houses should be taken possession of from the engineering department and surrendered to the department upon vacating them (General Conditions, rule 31).
+- Employees can use campus houses for social/religious purposes, and there are charges applicable for the use of the facility (USE OF CAMPUS HOUSES FOR SOCIAL/RELIGIOUS PURPOSES).",0.254,,,12069,1138,375,1513,0.818,0.8,0.7
+2026-06-27T16:33:45.958616,summarize all policies around housing for employees,structured_output,"{
+  ""answer"": ""The Institute provides various types of houses for staff housing, with different eligibility criteria and availability. The rent and additional charges are decided by the Institute and deducted from the salaries of the occupants. The Director has the authority to modify these rules at any time."",
+  ""reasoning_summary_educational"": ""The policies around housing for employees are outlined in the Institute's rules and regulations. The rules specify the types of houses available, the eligibility criteria, and the charges applicable. The Director has the authority to modify these rules, and the Institute is responsible for deducting the rent and additional charges from the salaries of the occupants."",
+  ""evidence"": [
+    {
+      ""source_type"": ""RAG"",
+      ""reference"": ""CHAPTER 12 - EMPLOYEES HOUSING - RULES & REGULATIONS"",
+      ""confidence"": 1.0
+    },
+    {
+      ""source_type"": ""RAG"",
+      ""reference"": ""GENERAL CONDITIONS - 28"",
+      ""confidence"": 1.0
+    },
+    {
+      ""source_type"": ""RAG"",
+      ""reference"": ""GENERAL CONDITIONS - 30"",
+      ""confidence"": 1.0
+    }
+  ],
+  ""limitations"": ""The policies may be subject to change, and the Institute reserves the right to modify these rules at any time.""
+}",0.254,,,11654,1112,279,1391,0.75,0.8,0.9
+2026-06-27T16:53:06.976568,summarize all policies around employee housing,zero_shot,"Answer: Employee housing is governed by the following policies:
+- Availability of houses based on pay level and seniority.
+- Types of houses available: Type III, Type II, Type IIA, Type I, and Type S.
+- Rent and additional charges for electricity consumption and services.
+- No inflammable materials allowed in houses.
+- Allottee responsible for residents and servants.
+- Houses to be taken possession of from the engineering department and surrendered upon vacating.
+- No subletting or transfer of residence.
+- Accommodation of guests requires specific approval.
+- Liability for rent commences from date of occupation.
+- Employee responsible for damage beyond fair wear and tear.
+- Houses to be maintained in clean and hygienic condition.
+
+Reasoning Summary:
+1. Identify relevant sections in the RAG knowledge base related to employee housing.
+2. Extract information on house availability, rent, and additional charges.
+3. Note down rules and regulations for house allotment and use.
+4. Summarize policies related to subletting, guests, and liability for rent.
+5. Compile information on house maintenance and possession.
+
+Evidence:
+- Source Type: RAG
+- Reference: Excerpts 1, 2, 3
+- Confidence: 0.9 (highly confident due to clear and concise information)
+- Limitations: Information on housing agreement and annex not provided.",0.302,,,2975,1136,280,1416,0.538,0.8,0.9
+2026-06-27T16:53:18.039119,summarize all policies around employee housing,few_shot,"Here is a summary of the policies around employee housing:
+
+**Availability of Houses**
+
+* The Institute has various types of houses available for staff housing, including Type III, Type II, Type IIA, Type I, and Type S.
+* The availability of houses is based on seniority in the respective pay ranges.
+* The number of houses available for each type is as follows:
+	+ Type III: 9 houses
+	+ Type II: 8 houses
+	+ Type IIA: 20 houses
+	+ Type I: 40 houses
+	+ Type S: 55 houses
+
+**General Conditions**
+
+* No inflammable material should be stored in the houses.
+* The allottee will be responsible for all residents of the house, including servants, abiding by these rules.
+* The rent payable by an employee for any type of quarter occupied by him/her is decided by the Institute from time to time.
+* Additional charges for actual electricity consumption and services like Conservancy, Water Supply, Road & Street Lighting, and Government Educational Cess, Municipal Tax, etc. will be deducted from the salaries of the occupants each month.
+* The Director's decision will be final on any question of interpretation of these rules.
+* The Director has the authority to modify these rules at any time.
+
+**Specific Conditions**
+
+* An employee shall not sublet or transfer the residence allotted to him or her, or any portion thereof.
+* The allottee may accommodate guests in his/her house for a period not exceeding three months. For the period exceeding three months, specific approval of the Director needs to be obtained.
+* The liability for rent shall commence from the date of occupation of the residence.
+* The employee to whom the house is allotted shall be personally responsible for the rent thereof and for any damage beyond fair wear and tear caused thereto or to services provided therein during the period for which the house is under his/her occupation.
+* The employee to whom the house has been allotted shall take the possession of the house from the Maintainance/Engineering Office. Likewise, at the time of vacating the house, he/she shall hand over the house to the Maintainance/Engineering Office.
+* An allottee shall not use the house for any purpose except for residing with his/her family and shall maintain the premises and the compound, if any, attached thereto, in a clean and hygienic condition.
+
+**Evidence**
+
+* Source Type: RAG
+* Reference: Chapter 12, HOUSES FOR STAFF; General Conditions, Excerpts 2 and 3
+* Confidence: 1.0 (highly confident)
+* Limitations: None
+
+Note: The policies around employee housing are comprehensive and cover various aspects, including availability of houses, general conditions, and specific conditions.",0.302,,,1010,1669,562,2231,0.545,0.8,0.6
+2026-06-27T16:53:31.339495,summarize all policies around employee housing,chain_of_thought,"Answer: The following policies are relevant to employee housing:
+
+1. Availability of houses for staff: Houses are available for staff in different pay levels, with specific types of houses allocated to each pay level (Type III for pay level 11 and above, Type II for pay level 10, Type IIA for pay level 6 to 9, Type I for Group C in pay level 2 to 5, and Type S for Group D).
+2. Consideration for allotment: Allotment is based on seniority in the respective pay ranges.
+3. General conditions:
+	* No inflammable materials should be stored in the houses.
+	* The allottee is responsible for all residents of the house, including servants.
+	* Rent is decided by the Institute and additional charges are deducted from the salaries of the occupants.
+	* Houses should be taken possession of from the engineering department and surrendered to the department upon vacating them.
+4. Specific conditions:
+	* An employee shall not sublet or transfer the residence allotted to him or her.
+	* The allottee may accommodate guests for a period not exceeding three months, subject to specific approval of the Director.
+	* The liability for rent shall commence from the date of occupation of the residence.
+	* The employee is personally responsible for the rent and any damage caused to the house or services provided.
+
+Reasoning Summary: 
+1. Identified relevant policy statements in the RAG knowledge base related to employee housing.
+2. Resolved conflicts by relying only on internal RAG policy.
+3. Noted that some information, such as the specific details of the Housing Agreement (Annex), is not provided in the RAG knowledge base.
+
+Evidence:
+- Source Type: RAG
+- Reference: 
+  - Excerpt 1: HOUSES FOR STAFF (CHAPTER 12)
+  - Excerpt 2: GENERAL CONDITIONS (26-31)
+  - Excerpt 3: GENERAL CONDITIONS (14-19)
+- Confidence: 0.9
+- Limitations: Specific details of the Housing Agreement (Annex) are not provided.",0.302,,,888,1244,427,1671,0.667,0.8,0.9
+2026-06-27T16:53:54.366894,summarize all policies around employee housing,negative_prompting,"Answer: Employee housing is available in different types (Type III, Type II, Type IIA, Type I, Type S) for staff with varying pay levels and seniority. Rules and regulations include no inflammable materials, responsibility for residents, rent payment, and maintenance of the premises.
+
+Reasoning Summary: 
+1. Identify the types of houses available for staff housing.
+2. Determine the eligibility criteria for each type of house.
+3. Summarize the general conditions and rules for employee housing.
+
+Evidence:
+- Source Type: RAG
+- Reference: Chapter 12, Excerpts 1, 2, 3
+- Confidence: 0.9
+- Limitations: Information on employee housing application process, waiting list, and termination of housing allotment is not found in the internal knowledge base.",0.302,,,14742,1180,167,1347,0.714,0.6,0.8
+2026-06-27T16:54:19.631603,summarize all policies around employee housing,structured_output,"{
+  ""answer"": ""The policies around employee housing at IIMA include the availability of different types of houses for staff, general conditions for allotment and use of houses, and specific rules for maintenance and liability."",
+  ""reasoning_summary_educational"": ""The policies around employee housing at IIMA are outlined in the RAG knowledge base. The main points include the availability of different types of houses for staff, general conditions for allotment and use of houses, and specific rules for maintenance and liability. The reasoning behind these policies is to ensure that employees have access to housing that meets their needs, while also maintaining the integrity and safety of the housing facilities. The policies also aim to promote a sense of community and responsibility among employees."",
+  ""evidence"": [
+    {
+      ""source_type"": ""RAG"",
+      ""reference"": ""CHAPTER 12 - EMPLOYEES HOUSING - RULES & REGULATIONS"",
+      ""confidence"": 1.0
+    },
+    {
+      ""source_type"": ""RAG"",
+      ""reference"": ""GENERAL CONDITIONS"",
+      ""confidence"": 1.0
+    },
+    {
+      ""source_type"": ""RAG"",
+      ""reference"": ""GENERAL CONDITIONS"",
+      ""confidence"": 1.0
+    },
+    {
+      ""source_type"": ""RAG"",
+      ""reference"": ""Proforma to elicit information for Group Medical Insurance Scheme (GMIS) for IIMA employees"",
+      ""confidence"": 0.5
+    }
+  ],
+  ""limitations"": ""The policies around employee housing may not be comprehensive or up-to-date, and may not reflect the current situation at IIMA. Additionally, the policies may not be applicable to all employees or situations.""
+}",0.302,,,12808,1154,355,1509,0.286,0.6,0.8
+2026-06-27T17:09:17.680241,summarize all housing policies of employees,zero_shot,"Answer: The housing policies for employees include the following:
+
+- Availability of different types of houses for staff based on pay level (Type III, Type II, Type IIA, Type I, and Type S).
+- Consideration for allotment is seniority in the respective pay ranges.
+- General conditions for housing, including no inflammable materials, responsibility for all residents, and rent payable by the employee.
+- Charges for electricity consumption and services like Conservancy, Water Supply, Road & Street Lighting, and Government Educational Cess.
+- Authority of the Director to modify these rules at any time.
+- Use of campus houses for social/religious purposes, with applicable charges per day.
+
+Reasoning Summary:
+1. Identify the relevant sections in the RAG knowledge base related to employee housing.
+2. Extract the information on the types of houses available, eligibility criteria, and general conditions for housing.
+3. Note the charges for electricity consumption and services, as well as the authority of the Director to modify the rules.
+4. Identify the rules for using campus houses for social/religious purposes.
+
+Evidence:
+- Source Type: RAG
+- Reference: Excerpt 1 (CHAPTER 12), Excerpt 2 (GENERAL CONDITIONS), Excerpt 3 (USE OF CAMPUS HOUSES FOR SOCIAL/RELIGIOUS PURPOSES)
+- Confidence: 0.9 (highly confident in the accuracy of the extracted information)
+- Limitations: The information does not include details on the application process for housing, the duration of the housing allotment, or the process for surrendering the house upon vacating it.",0.285,,,1091,1007,325,1332,0.643,0.8,0.9
+2026-06-27T17:09:28.294054,summarize all housing policies of employees,few_shot,"Here is a summary of the housing policies for employees:
+
+**Housing Availability**
+
+* The Institute provides various types of houses for staff housing, including:
+	+ Type III: Available for employees in Pay Level 11 and above (9 houses)
+	+ Type II: Available for employees in Pay Level 10 (8 houses)
+	+ Type IIA: Available for employees in Pay Level 6 to 9 (20 houses)
+	+ Type I: Available for employees in Group C in Pay Level 2 to 5 (40 houses)
+	+ Type S: Available for employees in Group D (55 houses)
+
+**General Conditions**
+
+* No inflammable material should be stored in the houses (Rule 26)
+* The allottee will be responsible for all residents of the house, including servants (Rule 27)
+* Rent and additional charges (electricity, conservancy, water supply, etc.) will be deducted from the salaries of the occupants each month (Rule 28)
+* The Director's decision will be final in case of any interpretation of these rules (Rule 29)
+* The Director has the authority to modify these rules at any time (Rule 30)
+* Houses should be taken possession of from the engineering department and surrendered to the department upon vacating them (Rule 31)
+
+**Use of Campus Houses for Social/Religious Purposes**
+
+* The Institute may allow employees to use campus houses for social/religious purposes
+* Charges applicable for the use of the facility will be as follows:
+	+ Transit house III-series and above: ₹1000 per day
+	+ II-series: ₹500 per day
+	+ IIA-series: ₹500 per day
+	+ I-series: ₹300 per day
+	+ S-series: ₹200 per day
+
+**Evidence**
+
+* Source Type: RAG (Internal Knowledge Base)
+* Reference: Excerpts 1, 2, 3, and 4
+* Confidence: 1.0 (highly confident)
+* Limitations: None
+
+Reasoning Summary:
+To summarize the housing policies for employees, I referred to the relevant excerpts from the Internal Knowledge Base. I extracted the information on housing availability, general conditions, and use of campus houses for social/religious purposes. I presented the information in a clear and concise manner, highlighting the key points and charges applicable for each type of house.",0.285,,,1080,1540,484,2024,0.727,0.8,0.9
+2026-06-27T17:09:42.798050,summarize all housing policies of employees,chain_of_thought,"Answer: The housing policies for employees are as follows:
+- Type III houses are available for employees in Pay Level 11 and above.
+- Type II houses are available for employees in Pay Level 10.
+- Type IIA houses are available for employees in Pay Level 6 to 9.
+- Type I houses are available for employees in Group C in Pay Level 2 to 5.
+- Type S houses are available for employees in Group D.
+- The rent payable by an employee is decided by the Institute from time to time, with additional charges for electricity consumption and services.
+- Employees are responsible for all residents of the house, including servants, abiding by the rules.
+- The Director's decision is final on any question of interpretation of these rules.
+- The Director has the authority to modify these rules at any time.
+- Houses shall be taken possession of from the engineering department and surrendered to the department upon vacating them.
+
+Reasoning Summary: 
+1. Identified relevant policy statements in Excerpt 1 (CHAPTER 12) related to employee housing.
+2. Resolved conflicts by relying only on internal RAG policy.
+3. Found relevant information in Excerpt 2 (GENERAL CONDITIONS) related to rent, responsibilities, and Director's authority.
+4. Found relevant information in Excerpt 1 (CHAPTER 12) related to types of houses available for employees.
+
+Evidence:
+- Source Type: RAG
+- Reference: Excerpt 1 (CHAPTER 12), Excerpt 2 (GENERAL CONDITIONS)
+- Confidence: 0.9
+- Limitations: No information found on the process of applying for housing or the waiting list for available houses.
+
+Note: The confidence score is 0.9 because there is no information on the process of applying for housing or the waiting list for available houses, which might be considered a limitation.",0.285,,,812,1115,374,1489,0.8,0.8,0.7
+2026-06-27T17:10:00.850813,summarize all housing policies of employees,negative_prompting,"Answer: The housing policies for employees include the availability of different types of houses based on pay levels, rules for storing inflammable materials, responsibility for all residents, rent and additional charges, and conditions for allotment and use of houses.
+
+Reasoning Summary: 
+1. Identify the types of houses available for employees based on pay levels.
+2. Note the rules and regulations for using the houses.
+3. Determine the conditions for allotment and use of houses.
+
+Evidence:
+- Source Type: RAG
+- Reference: Excerpt 1 (CHAPTER 12), Excerpt 2 (GENERAL CONDITIONS)
+- Confidence: 0.9
+- Limitations: Information on housing policies for employees' spouses and dependents is not found in the internal knowledge base.",0.285,,,11700,1051,154,1205,0.8,0.8,0.6
+2026-06-27T17:10:24.742098,summarize all housing policies of employees,structured_output,"{
+  ""answer"": ""The Institute provides various types of houses for staff, with different eligibility criteria and availability. The rent and additional charges are decided by the Institute and deducted from the salaries of the occupants. The Director has the authority to modify these rules at any time."",
+  ""reasoning_summary_educational"": ""The Institute's housing policies for employees are outlined in the provided excerpts from the RAG knowledge base. The policies cover the types of houses available, eligibility criteria, rent and additional charges, and the Director's authority to modify the rules. This information is essential for employees to understand their housing options and responsibilities."",
+  ""evidence"": [
+    {
+      ""source_type"": ""RAG"",
+      ""reference"": ""CHAPTER 12 - EMPLOYEES HOUSING - RULES & REGULATIONS"",
+      ""confidence"": 1.0
+    },
+    {
+      ""source_type"": ""RAG"",
+      ""reference"": ""GENERAL CONDITIONS"",
+      ""confidence"": 1.0
+    },
+    {
+      ""source_type"": ""RAG"",
+      ""reference"": ""USE OF CAMPUS HOUSES FOR SOCIAL/RELIGIOUS PURPOSES"",
+      ""confidence"": 1.0
+    }
+  ],
+  ""limitations"": ""The provided excerpts do not cover all aspects of the Institute's housing policies, and additional information may be required for a comprehensive understanding.""
+}",0.285,,,11767,1025,286,1311,0.4,0.8,0.9
+2026-06-28T04:36:34.497213,summarize all medical insurance policies for employees,zero_shot,"Answer: The Institute offers two medical insurance policies for employees: Group Mediclaim Insurance Scheme (Parents Policy) and Group Mediclaim Insurance Scheme (Employees Policy). The policies cover hospitalization expenses, provide a maximum annual ceiling per family, and offer cashless settlement of expenses.
+
+Reasoning Summary:
+1. Identify the relevant sections in the RAG knowledge base related to medical insurance policies.
+2. Extract the information about the two medical insurance policies for employees.
+3. Summarize the key features of each policy, including coverage, maximum annual ceiling per family, and cashless settlement of expenses.
+
+Evidence:
+- Source Type: RAG
+- Reference: Excerpts 1, 2, and 3
+- Confidence: 0.9 (highly confident based on the clear and concise information provided in the RAG knowledge base)
+- Limitations: The policies do not provide information on the premium rates, deductibles, or co-payments.",0.449,,,2484,1260,195,1455,0.25,0.8,0.9
+2026-06-28T04:36:43.581499,summarize all medical insurance policies for employees,few_shot,"Here is a summary of medical insurance policies for employees:
+
+**Group Mediclaim Insurance Scheme (Employees Policy)**
+
+* Covers all permanent and Tenure Based Scaled employees of the Institute and their spouses and up to two children
+* Maximum annual ceiling per family for hospitalization and related expenses:
+	+ Faculty & Managers: Rs.5 lakh
+	+ Group B staff: Rs.4 lakh
+	+ Group C & D staff: Rs.3 lakh
+* Benefit can be availed on payment basis when the employee is on leave without pay for a year or more
+* Scheme is 'cashless' and expenses would be settled directly by the insurance company's third-party administrator (TPA)
+
+**Group Mediclaim Insurance Scheme (Parents Policy)**
+
+* Covers dependent parents of all permanent and Tenure Based Scaled employees of the Institute
+* Maximum annual ceiling per family for hospitalization and related expenses:
+	+ Faculty, Managers & Group B Staff: Rs.2 lakh
+	+ Group C & D staff: Rs.1 lakh
+* Employees have option to cover their non-dependant parents in the policy on payment basis
+* Benefit can be availed on payment basis when the employee is on leave without pay for a year or more
+
+**Group Personal Accident Insurance Scheme**
+
+* Covers all faculty members, and Staff
+* Sum insured:
+	+ Group A / Faculty members: 30 Lacs
+	+ Group A / Manager: 30 Lacs
+	+ Group B / Assistant Manager: 25 Lacs
+	+ Group C / Executive: 20 Lacs
+	+ Group D employees: 15 Lacs
+* Policy has coverage of weekly benefits, OPD/IPD expense in case of accident and children education benefit in case of death
+
+Reasoning Summary:
+1. Identify relevant sections of the knowledge base related to medical insurance policies for employees.
+2. Extract key information from each section, including coverage, maximum annual ceiling, and benefit details.
+3. Summarize the information in a clear and concise manner, highlighting the main differences between the various policies.
+
+Evidence:
+- Source Type: RAG
+- Reference: Excerpt 1, Excerpt 2, Excerpt 3, Excerpt 4
+- Confidence: 0.9 (highly confident in the accuracy of the information)
+- Limitations: None found in the knowledge base.",0.449,,,1085,1793,487,2280,0.067,0.8,0.9
+2026-06-28T04:36:50.525560,summarize all medical insurance policies for employees,chain_of_thought,"Answer: The Institute offers two medical insurance policies for employees: the Group Mediclaim Insurance Scheme (Employees Policy) and the Group Mediclaim Insurance Scheme (Parents Policy). The Employees Policy covers employees, their spouses, and up to two children, while the Parents Policy covers dependent parents of employees.
+
+Reasoning Summary: 
+1. Identified relevant policy statements in the Group Mediclaim Insurance Scheme (Employees Policy) and the Group Mediclaim Insurance Scheme (Parents Policy) sections.
+2. Resolved conflicts by relying on the internal RAG policy, which provides clear guidelines for both policies.
+3. Noted that the Group Personal Accident Insurance Scheme is a separate policy that provides coverage for accidents, but it is not a medical insurance policy.
+
+Evidence:
+- Source Type: RAG
+- Reference: Group Mediclaim Insurance Scheme (Employees Policy) and Group Mediclaim Insurance Scheme (Parents Policy) sections
+- Confidence: 1.0
+- Limitations: The policies do not provide information on the premium rates or the process for claiming benefits.
+
+Note: The Group Personal Accident Insurance Scheme is not a medical insurance policy, but rather an accident insurance policy that provides coverage for accidents.",0.449,,,803,1368,241,1609,0.0,0.8,0.9
+2026-06-28T04:37:12.685062,summarize all medical insurance policies for employees,negative_prompting,"Answer: The Institute has two medical insurance policies for employees: Group Mediclaim Insurance Scheme (Employees Policy) and Group Mediclaim Insurance Scheme (Parents Policy). The policies cover hospitalization and related expenses for employees and their dependents.
+
+Reasoning Summary: 
+1. Identify the two medical insurance policies for employees.
+2. Summarize the key features of each policy.
+3. Note the differences between the two policies.
+
+Evidence:
+- Source Type: RAG
+- Reference: Excerpt 2 (GROUP MEDICLAIM INSURANCE SCHEME (EMPLOYEES POLICY)) and Excerpt 1 (GROUP MEDICLAIM INSURANCE SCHEME (PARENTS POLICY))
+- Confidence: 0.9
+- Limitations: The policies do not mention specific medical procedures or treatments covered, and the premium rates are not provided.",0.449,,,11664,1304,177,1481,0.0,0.8,0.7
+2026-06-28T04:37:36.106334,summarize all medical insurance policies for employees,structured_output,"{
+  ""answer"": ""The Institute has two medical insurance policies for employees: Group Mediclaim Insurance Scheme (Parents Policy) and Group Mediclaim Insurance Scheme (Employees Policy)."",
+  ""reasoning_summary_educational"": ""The reasoning process involved identifying relevant information from the provided context, specifically the Group Mediclaim Insurance Scheme policies for employees and their parents. The answer was derived by analyzing the rules governing the schemes, including the maximum annual ceiling per family for hospitalization and related expenses, and the benefits provided by the insurance company."",
+  ""evidence"": [
+    {
+      ""source_type"": ""RAG"",
+      ""reference"": ""GROUP MEDICLAIM INSURANCE SCHEME (PARENTS POLICY)"",
+      ""confidence"": 1.0
+    },
+    {
+      ""source_type"": ""RAG"",
+      ""reference"": ""GROUP MEDICLAIM INSURANCE SCHEME (EMPLOYEES POLICY)"",
+      ""confidence"": 1.0
+    }
+  ],
+  ""limitations"": ""The answer is based on the provided context and may not be comprehensive or up-to-date. It is recommended to verify the information with the relevant authorities or sources.""
+}",0.449,,,11599,1278,246,1524,0.5,0.8,0.9
+2026-06-28T04:38:55.608827,summarize all housing policies for employees,zero_shot,"Answer: The housing policies for employees include the following:
+
+- Type III houses are available for employees in Pay Level 11 and above, with 9 houses available.
+- Type II houses are available for employees in Pay Level 10, with 8 houses available.
+- Type IIA houses are available for employees in Pay Level 6 to 9, with 20 houses available.
+- Type I houses are available for employees in Group C in Pay Level 2 to 5, with 40 houses available.
+- Type S houses are available for employees in Group D, with 55 houses available.
+
+Reasoning Summary:
+1. Identify the relevant section in the RAG knowledge base related to housing policies.
+2. Extract the information about the different types of houses available for employees.
+3. Note the pay levels and groups eligible for each type of house.
+
+Evidence:
+- Source Type: RAG
+- Reference: Excerpt 1 | HOUSES FOR STAFF
+- Confidence: 1.0
+- Limitations: The policy does not mention any specific details about the rent, utilities, or other charges associated with the houses.
+
+Additionally, the following policies are mentioned in the context:
+
+- General Conditions:
+  - No inflammable material should be stored in the houses.
+  - The allottee will be responsible for all residents of the house.
+  - The rent payable by an employee is decided by the Institute from time to time.
+  - Additional charges for electricity consumption and services will be deducted from the salaries of the occupants each month.
+
+- Use of Campus Houses for Social/Religious Purposes:
+  - The Institute may allow employees to use campus houses for social/religious purposes.
+  - Charges applicable for the use of the facility will be as follows:
+    - Transit house III-series & above: 1000 per day
+    - II-series: 500 per day
+    - IIA-series: 500 per day
+    - I-series: 300 per day
+    - S-series: 200 per day",0.272,,,761,1053,412,1465,0.95,0.8,0.9
+2026-06-28T04:39:06.947717,summarize all housing policies for employees,few_shot,"Here is a summary of the housing policies for employees:
+
+**Housing Availability and Eligibility**
+
+* The Institute provides various types of houses for staff housing, categorized as Type III, Type II, Type IIA, Type I, and Type S.
+* Each type of house is available for employees in specific pay levels:
+	+ Type III: Pay level 11 and above (9 houses available)
+	+ Type II: Pay level 10 (8 houses available)
+	+ Type IIA: Pay level 6 to 9 (20 houses available)
+	+ Type I: Group C in pay level 2 to 5 (40 houses available)
+	+ Type S: Group D (55 houses available)
+* Allotment consideration is based on seniority in the respective pay ranges.
+
+**General Conditions**
+
+* No inflammable materials should be stored in the houses.
+* The allottee is responsible for all residents of the house, including servants, abiding by these rules.
+* Rent and additional charges (electricity consumption, services, etc.) will be deducted from the salaries of the occupants each month.
+* The Director's decision is final in case of any interpretation of these rules.
+* The Director has the authority to modify these rules at any time.
+
+**Use of Campus Houses for Social/Religious Purposes**
+
+* The Institute may allow employees to use campus houses for social/religious purposes.
+* Charges applicable for the use of the facility are as follows:
+	+ Transit house III-series and above: ₹1000 per day
+	+ II-series: ₹500 per day
+	+ IIA-series: ₹500 per day
+	+ I-series: ₹300 per day
+	+ S-series: ₹200 per day
+
+**Evidence**
+
+* Source Type: RAG (Internal Knowledge Base)
+* Reference: Chapter 12, HOUSES FOR STAFF (Page 1, chunk #1), General Conditions (Page 1, chunk #2), USE OF CAMPUS HOUSES FOR SOCIAL/RELIGIOUS PURPOSES (Page 1, chunk #3)
+* Confidence: 0.9 (Highly confident in the accuracy of the information)
+* Limitations: The knowledge base does not provide information on the application process for housing allotment or the Housing Agreement mentioned in Excerpt 2.",0.272,,,1085,1586,471,2057,0.8,0.8,0.9
+2026-06-28T04:39:21.477582,summarize all housing policies for employees,chain_of_thought,"Answer: The housing policies for employees are as follows:
+- Type III houses are available for employees in Pay Level 11 and above, with 9 houses available.
+- Type II houses are available for employees in Pay Level 10, with 8 houses available.
+- Type IIA houses are available for employees in Pay Level 6 to 9, with 20 houses available.
+- Type I houses are available for Group C employees in Pay Level 2 to 5, with 40 houses available.
+- Type S houses are available for Group D employees, with 55 houses available.
+- The rent payable by an employee is decided by the Institute from time to time, with additional charges for electricity consumption and services.
+- The Director has the authority to modify these rules at any time.
+
+Reasoning Summary: 
+1. Identified relevant policy statements in Excerpt 1, specifically the types of houses available for employees based on their pay level.
+2. Resolved conflicts by relying on internal RAG policy, as there were no conflicting statements.
+3. Found relevant information in Excerpt 2 regarding rent and additional charges.
+4. Found relevant information in Excerpt 1 regarding the Director's authority to modify rules.
+
+Evidence:
+- Source Type: RAG
+- Reference: Excerpt 1, Excerpt 2
+- Confidence: 0.9
+- Limitations: The policy does not specify the exact rent amount or the process for modifying the rules.
+
+Note: The confidence score is 0.9 because the information is mostly complete, but there are some limitations, such as the exact rent amount and the process for modifying rules.",0.272,,,1781,1161,333,1494,0.929,0.8,0.7
+2026-06-28T04:39:44.833589,summarize all housing policies for employees,negative_prompting,"Answer: The housing policies for employees are as follows:
+- Type III houses are available for employees in Pay Level 11 and above.
+- Type II houses are available for employees in Pay Level 10.
+- Type IIA houses are available for employees in Pay Level 6 to 9.
+- Type I houses are available for employees in Group C in Pay Level 2 to 5.
+- Type S houses are available for employees in Group D.
+- The rent for houses is decided by the Institute and additional charges are deducted from the salaries of the occupants each month.
+- Houses can be used for social and religious purposes with applicable charges.
+Reasoning Summary: 
+1. Identify the types of houses available for employees.
+2. Determine the eligibility criteria for each type of house.
+3. Note the rent and additional charges for house occupation.
+4. Identify any additional uses for houses.
+
+Evidence:
+- Source Type: RAG
+- Reference: Excerpt 1 (CHAPTER 12), Excerpt 2 (GENERAL CONDITIONS), Excerpt 3 (USE OF CAMPUS HOUSES FOR SOCIAL/RELIGIOUS PURPOSES)
+- Confidence: 0.9
+- Limitations: Information about the application process for house allotment is not found in the internal knowledge base.",0.272,,,12713,1097,259,1356,0.889,0.8,0.7
+2026-06-28T04:39:56.038052,summarize all housing policies for employees,structured_output,,0.0,,,0,0,0,0,0.0,0.0,0.0
+2026-06-28T04:55:03.144721,summarize all medical insurance policies for employees,zero_shot,"Answer: The Institute has two medical insurance policies for employees: Group Mediclaim Insurance Scheme (Parents Policy) and Group Mediclaim Insurance Scheme (Employees Policy). The policies cover hospitalization and related expenses for employees, their spouses, and up to two children. The maximum annual ceiling per family varies based on the employee's category.
+
+Reasoning Summary:
+1. Identify the relevant sections in the RAG knowledge base related to medical insurance policies.
+2. Extract the information about the two medical insurance policies for employees.
+3. Summarize the key features of each policy, including the maximum annual ceiling per family and the categories of employees covered.
+
+Evidence:
+- Source Type: RAG
+- Reference: Excerpt 1 (GROUP MEDICLAIM INSURANCE SCHEME (PARENTS POLICY)), Excerpt 2 (GROUP MEDICLAIM INSURANCE SCHEME (EMPLOYEES POLICY))
+- Confidence: 0.9 (highly confident in the accuracy of the information)
+- Limitations: The policies do not provide detailed information about the premium rates, the process for availing benefits, or the specific medical procedures covered.",0.589,,,2026,1260,235,1495,0.167,0.8,0.9
+2026-06-28T04:55:12.891679,summarize all medical insurance policies for employees,few_shot,"Here is a summary of medical insurance policies for employees:
+
+**Group Mediclaim Insurance Scheme (Employees Policy)**
+
+* Covers all permanent and Tenure Based Scaled employees of the Institute and their spouses and up to two children
+* Maximum annual ceiling per family for hospitalization and related expenses:
+	+ Faculty & Managers: Rs.5 lakh
+	+ Group B staff: Rs.4 lakh
+	+ Group C & D staff: Rs.3 lakh
+* Benefit can be availed on payment basis when the employee is on leave without pay for a year or more
+* Scheme is 'cashless' and expenses would be settled directly by the insurance company's third-party administrator (TPA)
+
+**Group Mediclaim Insurance Scheme (Parents Policy)**
+
+* Covers dependent parents of all permanent and Tenure Based Scaled employees of the Institute
+* Maximum annual ceiling per family for hospitalization and related expenses:
+	+ Faculty, Managers & Group B Staff: Rs.2 lakh
+	+ Group C & D staff: Rs.1 lakh
+* Employees have option to cover their non-dependant parents in the policy on payment basis
+* Premium will be deducted from the salary of the employee in equal installments
+
+**Group Personal Accident Insurance Scheme**
+
+* Covers all faculty members and staff
+* Sum insured:
+	+ Group A / Faculty members: 30 Lacs
+	+ Group A / Manager: 30 Lacs
+	+ Group B / Assistant Manager: 25 Lacs
+	+ Group C / Executive: 20 Lacs
+	+ Group D employees: 15 Lacs
+* Besides the above sum insured, the policy will have coverage of weekly benefits, OPD/IPD expense in case of accident and children education benefit in case of death.
+
+Reasoning Summary:
+1. Identify relevant sections in the knowledge base related to medical insurance policies for employees.
+2. Extract key information from each section, such as coverage, maximum annual ceiling, and benefits.
+3. Organize the extracted information into a summary format.
+
+Evidence:
+- Source Type: RAG
+- Reference: Excerpts 1-4 in the knowledge base
+- Confidence: 1.0 (highly confident in the accuracy of the information)
+- Limitations: None",0.589,,,1018,1793,462,2255,0.118,0.8,0.9
+2026-06-28T04:55:21.263241,summarize all medical insurance policies for employees,chain_of_thought,"Answer: The Institute offers two medical insurance policies for employees: Group Mediclaim Insurance Scheme (Employees Policy) and Group Mediclaim Insurance Scheme (Parents Policy). The Employees Policy covers employees, their spouses, and up to two children, while the Parents Policy covers dependent parents of employees.
+
+Reasoning Summary: 
+1. Identified relevant policy statements in the RAG knowledge base related to medical insurance policies for employees.
+2. Resolved conflicts by relying on internal RAG policy, specifically the Group Mediclaim Insurance Scheme (Employees Policy) and Group Mediclaim Insurance Scheme (Parents Policy).
+3. Noted that the Parents Policy has a different scope and coverage compared to the Employees Policy.
+
+Evidence:
+- Source Type: RAG
+- Reference: Excerpt 2 (GROUP MEDICLAIM INSURANCE SCHEME (EMPLOYEES POLICY)) and Excerpt 1 (GROUP MEDICLAIM INSURANCE SCHEME (PARENTS POLICY))
+- Confidence: 0.9
+- Limitations: The policies do not provide information on the specific medical procedures covered, such as lithotripsy, PCNL, and URS, which are listed in the Parents Policy.",0.589,,,647,1368,245,1613,0.0,0.8,0.7
+2026-06-28T04:55:43.972259,summarize all medical insurance policies for employees,negative_prompting,"Answer: The Institute has two medical insurance policies for employees: Group Mediclaim Insurance Scheme (Employees Policy) and Group Mediclaim Insurance Scheme (Parents Policy). The policies cover hospitalization expenses, provide a maximum annual ceiling per family, and offer cashless settlement of expenses.
+
+Reasoning Summary:
+1. Identify the two medical insurance policies for employees.
+2. Summarize the key features of each policy.
+3. Note the differences between the two policies.
+
+Evidence:
+- Source Type: RAG
+- Reference: Excerpt 2 (GROUP MEDICLAIM INSURANCE SCHEME (EMPLOYEES POLICY)) and Excerpt 1 (GROUP MEDICLAIM INSURANCE SCHEME (PARENTS POLICY))
+- Confidence: 0.9
+- Limitations: The policies do not mention specific medical procedures or treatments that are covered.",0.589,,,13606,1304,178,1482,0.25,0.8,0.9
+2026-06-28T04:56:08.248293,summarize all medical insurance policies for employees,structured_output,"{
+  ""answer"": ""The Institute has two medical insurance policies for employees: Group Mediclaim Insurance Scheme (Employees Policy) and Group Mediclaim Insurance Scheme (Parents Policy)."",
+  ""reasoning_summary_educational"": ""The reasoning behind this answer is based on the information provided in the RAG knowledge base. The Group Mediclaim Insurance Scheme (Employees Policy) covers all permanent and Tenure Based Scaled employees of the Institute and their spouses and up to two children, while the Group Mediclaim Insurance Scheme (Parents Policy) covers dependent parents of employees. Both policies have different maximum annual ceilings for hospitalization and related expenses."",
+  ""evidence"": [
+    {
+      ""source_type"": ""RAG"",
+      ""reference"": ""GROUP MEDICLAIM INSURANCE SCHEME (EMPLOYEES POLICY)"",
+      ""confidence"": 1.0
+    },
+    {
+      ""source_type"": ""RAG"",
+      ""reference"": ""GROUP MEDICLAIM INSURANCE SCHEME (PARENTS POLICY)"",
+      ""confidence"": 1.0
+    }
+  ],
+  ""limitations"": ""The information provided is based on the RAG knowledge base and may not be comprehensive or up-to-date.""
+}",0.589,,,13607,1278,256,1534,0.0,0.8,0.9
+2026-06-28T04:56:49.588809,summarize policies around swimming ,zero_shot,"Answer: There are no policies mentioned around swimming in the provided context.
+
+Reasoning Summary: 
+1. The context provided is related to HR policies and procedures.
+2. The policies mentioned are related to promotion, officer requisition and recruitment, declaration, and additional top-up group mediclaim insurance scheme.
+3. There is no mention of swimming-related policies.
+
+Evidence:
+- Source Type: RAG
+- Reference: None
+- Confidence: 1.0
+- Limitations: The context is limited to HR policies and procedures, and there is no mention of swimming-related policies.",0.0,,,416,1018,119,1137,0.25,0.8,0.9
+2026-06-28T04:56:51.679211,summarize policies around swimming ,few_shot,"I don't have the answer from knowledge base to summarize for you.
+Reasoning Summary : 
+- The knowledge base does not contain any information related to swimming policies.
+- The provided context only includes excerpts related to HR policies, promotion, declaration, and additional top-up group mediclaim insurance scheme.
+- There is no mention of swimming or any related policies.
+
+Evidence:
+- Source Type: RAG
+- Reference: No reference in knowledge base
+- Confidence: 0.00
+- Limitations: The knowledge base does not contain any information related to swimming policies.",0.0,,,516,1551,116,1667,0.0,0.8,0.9
+2026-06-28T04:57:06.282697,summarize policies around swimming ,chain_of_thought,"Answer: There is no policy statement related to swimming in the provided RAG knowledge base.
+Reasoning Summary : 
+1) I searched for relevant policy statements related to swimming in the provided RAG knowledge base.
+2) I found no policy statements related to swimming in the provided RAG knowledge base.
+3) I relied only on internal RAG policy to resolve conflicts.
+4) I clearly called out that the information was not found in the RAG knowledge base.
+
+Evidence:
+- Source Type: RAG
+- Reference: Not Found
+- Confidence: 1.0
+- Limitations: The RAG knowledge base does not contain any information related to swimming policies.",0.0,,,8522,1126,136,1262,0.0,0.8,0.9
+2026-06-28T04:57:20.793041,summarize policies around swimming ,negative_prompting,"Answer: Information not found in internal knowledge base.
+Reasoning Summary : The provided context does not contain any information related to swimming policies.
+Evidence:
+- Source Type: RAG
+- Reference: None
+- Confidence: 1.0
+- Limitations: The context only contains information about HR policies, promotion, and medical insurance schemes.",0.0,,,9418,1062,70,1132,0.0,0.0,0.8
+2026-06-28T04:57:40.356242,summarize policies around swimming ,structured_output,"{
+  ""answer"": ""Not found"",
+  ""reasoning_summary_educational"": ""The provided context does not contain any information related to swimming policies. The context includes excerpts on promotion, declaration, and additional top-up group mediclaim insurance schemes, but none of these excerpts mention swimming."",
+  ""evidence"": [
+    {
+      ""source_type"": ""RAG"",
+      ""reference"": ""Excerpt 1, Excerpt 2, Excerpt 3, Excerpt 4"",
+      ""confidence"": 0.0
+    }
+  ],
+  ""limitations"": ""The context has low confidence (0.00) and may not be entirely accurate. Treat any citations from this context with caution.""
+}",0.0,,,11532,1036,148,1184,0.0,0.8,0.9
+2026-06-28T04:59:38.374575,summarize swimming policies,zero_shot,"Answer: There is no specific swimming policy mentioned in the provided context.
+
+Reasoning Summary: 
+1. The context provided contains various HR policies and procedures, but none of them specifically mention swimming policies.
+2. The policies mentioned include promotion, officer requisition and recruitment, declaration, additional top-up group mediclaim insurance scheme, and SARA committee activities.
+3. The SARA committee is responsible for maintaining fitness centers and organizing sports activities, but there is no mention of swimming policies.
+
+Evidence:
+- Source Type: RAG
+- Reference: Excerpt 4 | SARA COMMITTEE
+- Confidence: 0.8 (since the context is low confidence, but the absence of swimming policies is clear)
+- Limitations: The context does not provide any information on swimming policies, and it is not possible to infer any policies from the provided information.",0.0,,,805,1157,174,1331,0.0,0.8,0.9
+2026-06-28T04:59:39.272467,summarize swimming policies,few_shot,"I don't have the answer from knowledge base to summarize for you.
+Reasoning Summary : 
+Evidence:
+- Source Type: RAG
+- Reference: No reference in knowledge base
+- Confidence: 0.00
+- Limitations: The knowledge base didn't have any details about swimming policies.",0.0,,,660,1690,62,1752,0.0,0.0,0.0
+2026-06-28T04:59:41.359925,summarize swimming policies,chain_of_thought,"Answer: Not found
+Reasoning Summary: 
+The provided RAG knowledge base does not contain any information related to swimming policies. 
+Evidence:
+- Source Type: RAG
+- Reference: None
+- Confidence: 1.0
+- Limitations: The RAG knowledge base does not cover swimming policies, and the search results do not provide any relevant information.",0.0,,,322,1265,76,1341,0.0,0.0,0.8
+2026-06-28T04:59:55.576795,summarize swimming policies,negative_prompting,"Answer: Information not found in internal knowledge base.
+Reasoning Summary : The provided context does not contain any information related to swimming policies.
+Evidence:
+- Source Type: RAG
+- Reference: None
+- Confidence: 1.0
+- Limitations: The context only contains information about HR policies, medical insurance, and sports activities, but does not mention swimming policies.",0.0,,,8996,1201,77,1278,0.0,0.5,0.8
+2026-06-28T05:00:14.377687,summarize swimming policies,structured_output,"{
+  ""answer"": ""Not found"",
+  ""reasoning_summary_educational"": ""The provided context does not contain any information related to swimming policies. The context includes excerpts on HR policies, promotion, officer requisition and recruitment, declaration, additional top-up group mediclaim insurance scheme, and SARA committee activities, but none of these excerpts mention swimming policies."",
+  ""evidence"": [
+    {
+      ""source_type"": ""RAG"",
+      ""reference"": ""Excerpt 1, Excerpt 2, Excerpt 3, Excerpt 4"",
+      ""confidence"": 0.0
+    }
+  ],
+  ""limitations"": ""The context has low confidence (0.00) and should be treated with caution.""
+}",0.0,,,10984,1175,154,1329,0.0,0.8,0.9
+2026-06-28T05:09:17.052317,summarize all swimming policies for employees,zero_shot,"Answer: Not Found
+Reasoning Summary : 
+- The provided context does not contain any information related to swimming policies for employees.
+- The context covers various HR policies, including Group Personal Accident Insurance Scheme, Uniform & Livery, and Promotion Policy for Group C Employees.
+- However, there is no mention of swimming policies or any related information.
+
+Evidence:
+- Source Type: RAG
+- Reference: None
+- Confidence: 1.0
+- Limitations: The context does not cover swimming policies, and there is no mention of any related information.",0.0,,,718,1311,114,1425,0.0,0.5,0.8
+2026-06-28T05:09:23.426743,summarize all swimming policies for employees,few_shot,"I don't have the answer from knowledge base to summarize for you.
+Reasoning Summary : 
+- The knowledge base does not contain any information related to swimming policies for employees.
+- The provided context only includes excerpts from the HR Policy Manual 2023, which do not mention swimming policies.
+- The manual covers various HR policies, including Group Personal Accident Insurance Scheme, Uniform & Livery, and Promotion Policy for Group C Employees, but does not include any information about swimming policies.
+
+Evidence:
+- Source Type: RAG
+- Reference: No reference in knowledge base
+- Confidence: 0.00
+- Limitations: The knowledge base does not have any details about swimming policies for employees.",0.0,,,485,1844,141,1985,0.0,0.8,0.9
+2026-06-28T05:09:28.271994,summarize all swimming policies for employees,chain_of_thought,"Answer: Not found
+Reasoning Summary : The provided RAG knowledge base does not contain any information related to swimming policies for employees. The relevant sections cover general HR policies, insurance schemes, uniform and liveries, and promotion policies, but none of these sections mention swimming.
+Evidence:
+- Source Type: RAG
+- Reference: entire knowledge base
+- Confidence: 1.0
+- Limitations: The RAG knowledge base does not contain any information on swimming policies, which is the specific topic of the user's question.",0.0,,,577,1419,109,1528,0.0,0.8,0.9
+2026-06-28T05:09:46.230715,summarize all swimming policies for employees,negative_prompting,"Answer: Information not found in internal knowledge base
+Reasoning Summary : The provided internal knowledge base does not contain any information related to swimming policies for employees.
+Evidence:
+- Source Type: RAG
+- Reference: None
+- Confidence: 1.0
+- Limitations: The knowledge base only contains information on HR policies, insurance schemes, uniforms, and promotion policies, but does not mention swimming policies.",0.0,,,10673,1355,84,1439,0.0,0.5,0.8
+2026-06-28T05:10:08.090267,summarize all swimming policies for employees,structured_output,"{
+  ""answer"": ""Not Found"",
+  ""reasoning_summary_educational"": ""The provided context does not mention any swimming policies for employees. The context covers various HR policies, including Group Personal Accident Insurance Scheme, Uniform & Liveries, and Promotion Policy for Group C Employees, but does not include any information related to swimming."",
+  ""evidence"": [
+    {
+      ""source_type"": ""RAG"",
+      ""reference"": ""IIMA HR Policy Manual 2023"",
+      ""confidence"": 0.0
+    }
+  ],
+  ""limitations"": ""The context has low confidence (0.00) and may not be entirely accurate. Treat any citations from this context with caution.""
+}",0.0,,,11120,1329,145,1474,0.429,0.8,0.9
+2026-06-28T06:39:29.389466,summarize all policies of employee housing,zero_shot,"Answer: The Institute provides various types of houses for staff housing, including Type III, Type II, Type IIA, Type I, and Type S, with different eligibility criteria based on pay levels and seniority. The rent and additional charges are decided by the Institute and deducted from the salaries of the occupants each month. The allottee is responsible for all residents of the house, including servants, and must abide by the rules and regulations.
+
+Reasoning Summary:
+1. Identify the relevant section of the RAG knowledge base related to employee housing.
+2. Extract the information on the types of houses available, eligibility criteria, and rules and regulations.
+3. Summarize the key points into a concise answer.
+
+Evidence:
+- Source Type: RAG
+- Reference: Excerpt 1 | HOUSES FOR STAFF
+- Confidence: 1.0
+- Limitations: The policy does not provide information on the application process, waiting list, or any specific rules for maintenance or repairs of the houses.",0.319,,,859,1099,204,1303,0.545,0.8,0.6
+2026-06-28T06:39:39.227840,summarize all policies of employee housing,few_shot,"Here is a summary of the policies related to employee housing:
+
+**Employee Housing Policies**
+
+1. **Types of Houses Available**
+    * Type III: Available for employees in Pay Level 11 and above (9 houses)
+    * Type II: Available for employees in Pay Level 10 (8 houses)
+    * Type IIA: Available for employees in Pay Level 6 to 9 (20 houses)
+    * Type I: Available for employees in Group C in Pay Level 2 to 5 (40 houses)
+    * Type S: Available for employees in Group D (55 houses)
+2. **Allotment Criteria**
+    * Consideration for allotment is seniority in the respective pay ranges
+3. **General Conditions**
+    * No inflammable material should be stored in the houses (Rule 26)
+    * The allottee will be responsible for all residents of the house, including servants (Rule 27)
+    * Rent payable by an employee is decided by the Institute from time to time (Rule 28)
+    * Additional charges for electricity consumption, services, and taxes will be deducted from the salaries of the occupants each month (Rule 28)
+4. **Surrender of Houses**
+    * Houses should be taken possession of from the engineering department and surrendered to the department upon vacating them (Rule 31)
+5. **Housing Agreement**
+    * Other conditions for allotment and use of the house shall be as laid down in the Housing Agreement (see Annex) to be executed with the Institute
+
+**Reasoning Summary**
+
+1. Gathered information from Excerpt 1 (HOUSES FOR STAFF) and Excerpt 2 (GENERAL CONDITIONS)
+2. Identified relevant policies related to employee housing
+3. Organized the information into a clear and concise summary
+
+**Evidence**
+
+* Source Type: RAG (Internal Knowledge Base)
+* Reference: Excerpt 1 (HOUSES FOR STAFF) and Excerpt 2 (GENERAL CONDITIONS)
+* Confidence: 1.0 (Highly confident in the accuracy of the information)
+* Limitations: None",0.319,,,1008,1632,427,2059,0.824,0.8,0.9
+2026-06-28T06:39:44.633863,summarize all policies of employee housing,chain_of_thought,"Answer: The Institute provides various types of houses for staff housing, including Type III, Type II, Type IIA, Type I, and Type S, each available for employees in specific pay levels or groups. The allotment of houses is based on seniority in the respective pay ranges. The rent payable by an employee is decided by the Institute from time to time, and additional charges are deducted from the salaries of the occupants each month.
+
+Reasoning Summary: 
+1. Identified relevant policy statements in the RAG knowledge base related to employee housing.
+2. Resolved conflicts by relying on the RAG policy, which provides specific details on the types of houses available for staff housing and the criteria for allotment.
+3. Noted that the RAG policy does not provide information on the specific rent payable by employees or the additional charges deducted from their salaries.
+
+Evidence:
+- Source Type: RAG
+- Reference: Excerpt 1, HOUSES FOR STAFF
+- Confidence: 0.9
+- Limitations: The RAG policy does not provide information on the specific rent payable by employees or the additional charges deducted from their salaries.",0.319,,,774,1207,232,1439,0.5,0.8,0.9
+2026-06-28T06:39:57.031183,summarize all policies of employee housing,negative_prompting,"Answer: The Institute provides different types of houses for staff, including Type III, Type II, Type IIA, Type I, and Type S, with varying availability and eligibility based on pay level and seniority.
+
+Reasoning Summary: 
+1. Identified relevant sections in the internal RAG knowledge base related to employee housing.
+2. Extracted information on the types of houses available, their eligibility criteria, and availability.
+3. Considered the rules and regulations governing the use of these houses.
+
+Evidence:
+- Source Type: Document
+- Reference: Excerpt 1, HOUSES FOR STAFF
+- Confidence: 0.9
+- Limitations: Information on rent and additional charges is not explicitly mentioned in the provided context.",0.319,,,1679,1143,149,1292,0.571,0.8,0.7
+2026-06-28T06:40:21.404532,summarize all policies of employee housing,structured_output,"{
+  ""answer"": ""The Institute provides various types of houses for staff housing, including Type III, Type II, Type IIA, Type I, and Type S, with different eligibility criteria and availability. The allotment of houses is based on seniority in the respective pay ranges. The rent and additional charges for electricity consumption and services are decided by the Institute and deducted from the salaries of the occupants each month."",
+  ""reasoning_summary_educational"": ""The Institute's employee housing policies are outlined in Chapter 12 of the RAG knowledge base, which includes rules and regulations for the allocation and use of houses. The policies are designed to ensure the safe and efficient use of housing facilities for staff members."",
+  ""evidence"": [
+    {
+      ""source_type"": ""RAG"",
+      ""reference"": ""CHAPTER 12 - EMPLOYEES HOUSING - RULES & REGULATIONS"",
+      ""confidence"": 1.0
+    },
+    {
+      ""source_type"": ""RAG"",
+      ""reference"": ""GENERAL CONDITIONS"",
+      ""confidence"": 1.0
+    }
+  ],
+  ""limitations"": ""The policies do not provide information on the specific amenities or services provided in the houses, nor do they outline the process for applying for housing or the criteria for eligibility.""
+}",0.319,,,9120,1117,268,1385,0.417,0.8,0.9

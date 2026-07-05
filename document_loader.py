@@ -81,9 +81,15 @@ class DocumentLoader:
     def _load_pdf(self, path: Path) -> List[Document]:
         """Convert PDF to Markdown via docling and split by headers first.
         Character-based chunking is applied in load() via self.splitter."""
+        import os
         from docling.document_converter import DocumentConverter
+        from docling.datamodel.pipeline_options import PdfPipelineOptions
+        from docling.datamodel.base_models import InputFormat
+        from docling.document_converter import PdfFormatOption
 
-        converter = DocumentConverter()
+        do_ocr = os.getenv("ENABLE_PDF_OCR", "false").strip().lower() == "true"
+        opts = PdfPipelineOptions(do_ocr=do_ocr)
+        converter = DocumentConverter(format_options={InputFormat.PDF: PdfFormatOption(pipeline_options=opts)})
         result = converter.convert(str(path))
         md_text = result.document.export_to_markdown()
 
